@@ -1,9 +1,9 @@
-# Diorama Yarrick
+# Mes projets
 
-Page de suivi du diorama Warhammer 40K autour de Yarrick (Death Korps de Krieg contre Orks), pensée pour un iPad au mur de l’atelier.
+Pages de suivi des projets de l’atelier (dioramas, figurines), pensées pour un iPad au mur.
 
-- `index.html` : la page (À faire par zone, Photos, Conseils, Matériaux).
-- `donnees.json` : tâches, photos, conseils et peintures.
-- `photos/` : photos du chantier.
+- `index.html` + `projets.json` : page d’accueil avec la liste des projets.
+- `yarrick/` : Diorama Yarrick (À faire par zone, Photos, Conseils, Matériaux). Données dans `donnees.json`, photos dans `photos/`.
 
+Pour ajouter un projet : un nouveau dossier sur le modèle de `yarrick/`, plus une entrée dans `projets.json`.
 Les coches sont enregistrées dans le navigateur de l’appareil.
