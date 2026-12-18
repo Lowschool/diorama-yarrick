@@ -20,12 +20,13 @@ h1{font:700 30px/1.1 var(--font-display);margin:0}
 .bar{flex:1;height:10px;border-radius:5px;background:var(--surface-2);overflow:hidden}
 .bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
 .progress b{font:600 16px var(--font-display);white-space:nowrap}
-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
 nav button{min-height:52px;border:1px solid var(--line);border-radius:10px;background:var(--surface);font-weight:600;font-size:17px;padding:6px 8px}
 nav button[aria-selected="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 nav small{font-weight:500;opacity:.75;margin-left:4px}
 main{padding-top:20px;min-height:50vh}
 h2{font:700 21px var(--font-display);margin:28px 0 12px}
+.etitle{display:block;color:var(--fg);font:700 20px var(--font-display);margin-bottom:6px}
 .empty{border:1px dashed var(--line);border-radius:12px;padding:28px 20px;color:var(--muted)}
 .check{width:56px;height:56px;border-radius:50%;border:3px solid var(--muted);background:transparent;display:flex;align-items:center;justify-content:center;padding:0;flex:none}
 .check svg{width:28px;height:28px;stroke:var(--bg);stroke-width:3.5;fill:none;opacity:0}
@@ -119,7 +120,7 @@ h2{font:700 21px var(--font-display);margin:28px 0 12px}
 <script>
 var DATA = {tasks:[],photos:[],advice:[],materials:[]};
 var KEY = "diorama-yarrick-etat-v1";
-var TABS = [{id:"taches",label:"À faire"},{id:"photos",label:"Photos"},{id:"conseils",label:"Conseils"},{id:"materiaux",label:"Matériaux"}];
+var TABS = [{id:"taches",label:"À faire"},{id:"recettes",label:"Recettes"},{id:"photos",label:"Photos"},{id:"conseils",label:"Conseils"},{id:"materiaux",label:"Matériaux"}];
 var STATUS = {todo:"À faire",doing:"En cours",done:"Fait"};
 var NEXT = {todo:"doing",doing:"done",done:"todo"};
 var ZONES = [["Terrain","#9a7b4f"],["Roche du bas","#6b6e73"],["Figurines","#5b8a3c"],["Décor","#d2642a"],["Général","#87909a"]];
@@ -157,7 +158,7 @@ function renderHeader() {
   var total = DATA.tasks.length, done = DATA.tasks.filter(function (t) { return t.status === "done"; }).length;
   $("barfill").style.width = total ? Math.round(done / total * 100) + "%" : "0%";
   $("barlabel").textContent = done + " / " + total + " tâches faites";
-  var counts = {taches: total - done, photos: DATA.photos.length, conseils: DATA.advice.length, materiaux: DATA.materials.length};
+  var counts = {taches: total - done, recettes: (DATA.recipes || []).length, photos: DATA.photos.length, conseils: DATA.advice.length, materiaux: DATA.materials.length};
   var nav = $("tabs"); nav.innerHTML = "";
   TABS.forEach(function (t) { nav.appendChild(h("button", {type:"button", role:"tab", "aria-selected": String(tab === t.id), onclick: function () { location.hash = t.id; }}, t.label, h("small", {}, counts[t.id]))); });
 }
@@ -208,6 +209,13 @@ function viewPhotos() {
     h("div", {class: "grid"}, photoList().map(function (p, i) { return h("button", {class: "shot", type: "button", onclick: function () { openLb(i); }}, h("img", {src: p.thumb, alt: p.title || "", loading: "lazy"}), h("span", {class: "tag"}, p.code)); }))
   ];
 }
+function viewRecipes() {
+  var l = (DATA.recipes || []).slice().sort(byOrder);
+  if (!l.length) return h("div", {class: "empty"}, h("strong", {class: "etitle"}, "Aucune fiche pour l'instant"), "Ici viendront les recettes : comment le terrain a été fait, les peintures des Orks, des Krieg…");
+  return h("div", {class: "cols"}, l.map(function (r) {
+    return h("div", {class: "card"}, r.category ? h("div", {class: "meta"}, r.category) : null, h("h3", {}, r.title || ""), r.body ? h("p", {}, r.body) : null);
+  }));
+}
 function viewAdvice() {
   var l = DATA.advice.slice().sort(byOrder), cats = [];
   l.forEach(function (a) { var c = a.category || "Divers"; if (cats.indexOf(c) < 0) cats.push(c); });
@@ -245,7 +253,7 @@ function viewMaterials() {
 }
 function render() {
   renderHeader();
-  var fn = {taches: viewTasks, photos: viewPhotos, conseils: viewAdvice, materiaux: viewMaterials}[tab];
+  var fn = {taches: viewTasks, recettes: viewRecipes, photos: viewPhotos, conseils: viewAdvice, materiaux: viewMaterials}[tab];
   var keep = window.scrollY, v = $("view"); v.innerHTML = "";
   [].concat(fn()).forEach(function add(x) { if (Array.isArray(x)) x.forEach(add); else if (x) v.appendChild(x); });
   window.scrollTo(0, keep);
