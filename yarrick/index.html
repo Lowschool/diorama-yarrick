@@ -33,6 +33,13 @@ h2{font:700 21px var(--font-display);margin:28px 0 12px}
 .rsw{flex:none;width:48px;height:48px;border-radius:10px;border:1px solid var(--line);background:var(--surface)}
 .rtxt{font-size:17px;line-height:1.3}
 .rpaint{font-size:13.5px;color:var(--muted);margin-top:2px}
+.rpick{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 14px}
+.rpl{font-size:14px;color:var(--muted);font-weight:600}
+.chip.small{min-height:40px;padding:0 14px;font-size:15px}
+.paint{position:relative;transition:opacity .25s,box-shadow .25s}
+.pfams.hlon .paint{opacity:.25}
+.pfams.hlon .paint.hl{opacity:1;box-shadow:0 0 0 2.5px var(--accent);border-color:var(--accent)}
+.hlnum{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:20px;height:20px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:700 11px var(--font-display);display:flex;align-items:center;justify-content:center}
 .etitle{display:block;color:var(--fg);font:700 20px var(--font-display);margin-bottom:6px}
 .empty{border:1px dashed var(--line);border-radius:12px;padding:28px 20px;color:var(--muted)}
 .check{width:56px;height:56px;border-radius:50%;border:3px solid var(--muted);background:transparent;display:flex;align-items:center;justify-content:center;padding:0;flex:none}
@@ -240,10 +247,11 @@ function viewAdvice() {
   return cats.map(function (c) { return [h("h2", {}, c), h("div", {class: "cols"}, l.filter(function (a) { return (a.category || "Divers") === c; }).map(function (a) {
     return h("div", {class: "card"}, a.date ? h("div", {class: "meta"}, fmtDate(a.date)) : null, h("h3", {}, a.title || ""), h("p", {}, a.body || "")); }))]; });
 }
-function paintCard(p) {
+function paintCard(p, step) {
   var hex = /^#[0-9a-fA-F]{6}$/.test(p.hex || "") ? p.hex : null;
-  return h("li", {class: "paint"}, h("span", {class: "swatch", style: hex ? "background:" + hex : null}), h("div", {class: "pinfo"}, h("div", {class: "pref"}, p.ref || ""), h("div", {class: "pname"}, p.name || "")));
+  return h("li", {class: "paint" + (step ? " hl" : "")}, step ? h("span", {class: "hlnum"}, step) : null, h("span", {class: "swatch", style: hex ? "background:" + hex : null}), h("div", {class: "pinfo"}, h("div", {class: "pref"}, p.ref || ""), h("div", {class: "pname"}, p.name || "")));
 }
+var hlRecipe = null;
 var OPEN_KEY = KEY + "-sections", openSecs = {};
 try { openSecs = JSON.parse(localStorage.getItem(OPEN_KEY) || "{}") || {}; } catch (e) { openSecs = {}; }
 function chevron() {
@@ -279,8 +287,13 @@ function viewMaterials() {
       try { localStorage.setItem(OPEN_KEY, JSON.stringify(openSecs)); } catch (e) {}
     }}, h("span", {}, s), h("small", {}, items.length), h("i", {}), chevron());
     sec.appendChild(head);
-    sec.appendChild(h("div", {class: "mbody"}, h("div", {}, h("div", {class: "minner"},
-      paints.length ? h("div", {class: "pfams"}, fams.map(function (f) { return h("div", {}, h("div", {class: "pfname"}, f), h("ul", {class: "pcol"}, paints.filter(function (p) { return (p.family || "Autres") === f; }).map(paintCard))); })) : null,
+    var recs = (DATA.recipes || []).slice().sort(byOrder), hl = {};
+    var sel = recs.filter(function (r) { return r.id === hlRecipe; })[0];
+    if (sel) (sel.steps || []).forEach(function (st, i) { if (!(st.ref in hl)) hl[st.ref] = i + 1; });
+    var picker = paints.length && recs.length ? h("div", {class: "rpick"}, h("span", {class: "rpl"}, "Recette :"),
+      recs.map(function (r) { return h("button", {type: "button", class: "chip small", "aria-pressed": String(r.id === hlRecipe), onclick: function () { hlRecipe = hlRecipe === r.id ? null : r.id; render(); }}, r.title); })) : null;
+    sec.appendChild(h("div", {class: "mbody"}, h("div", {}, h("div", {class: "minner"}, picker,
+      paints.length ? h("div", {class: "pfams" + (sel ? " hlon" : "")}, fams.map(function (f) { return h("div", {}, h("div", {class: "pfname"}, f), h("ul", {class: "pcol"}, paints.filter(function (p) { return (p.family || "Autres") === f; }).map(function (p) { return paintCard(p, hl[p.ref]); }))); })) : null,
       others.length ? h("ul", {class: "mlist"}, others.map(function (m) { return h("li", {class: "mrow"}, h("div", {class: "mname"}, m.name || ""), m.usage ? h("p", {class: "musage"}, m.usage) : null); })) : null))));
     return sec;
   });
