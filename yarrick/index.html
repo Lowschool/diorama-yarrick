@@ -62,10 +62,17 @@ h2{font:700 21px var(--font-display);margin:28px 0 12px}
 .meta{font-size:14px;color:var(--muted);margin-bottom:8px}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;align-items:start}
 .cols .card{margin:0}
-.msec{margin-bottom:32px}
-.mhead{display:flex;align-items:center;gap:10px;margin-bottom:14px;font:600 14px var(--font-body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.mhead small{font:500 13px var(--font-body);background:var(--surface-2);border-radius:999px;padding:1px 9px;letter-spacing:0}
-.mhead i{flex:1;height:1px;background:var(--line)}
+.msec{margin-bottom:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.mhead{width:100%;display:flex;align-items:center;gap:12px;min-height:64px;padding:0 18px;border:0;background:none;text-align:left;font:700 19px var(--font-display);color:var(--fg)}
+.mhead small{font:500 14px var(--font-body);background:var(--surface-2);color:var(--muted);border-radius:999px;padding:2px 10px}
+.mhead i{flex:1}
+.chev{width:22px;height:22px;flex:none;transition:transform .3s ease;stroke:var(--muted);stroke-width:2.5;fill:none}
+.msec.open .chev{transform:rotate(180deg)}
+.mbody{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+.msec.open .mbody{grid-template-rows:1fr}
+.mbody>div{overflow:hidden;min-height:0}
+.minner{padding:4px 18px 20px}
+@media (prefers-reduced-motion:reduce){.mbody,.chev{transition:none}}
 .pfams{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px 12px;align-items:start}
 .pfname{font:600 13px var(--font-body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 2px 8px}
 .pcol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
@@ -211,6 +218,12 @@ function paintCard(p) {
   var hex = /^#[0-9a-fA-F]{6}$/.test(p.hex || "") ? p.hex : null;
   return h("li", {class: "paint"}, h("span", {class: "swatch", style: hex ? "background:" + hex : null}), h("div", {class: "pinfo"}, h("div", {class: "pref"}, p.ref || ""), h("div", {class: "pname"}, p.name || "")));
 }
+var OPEN_KEY = KEY + "-sections", openSecs = {};
+try { openSecs = JSON.parse(localStorage.getItem(OPEN_KEY) || "{}") || {}; } catch (e) { openSecs = {}; }
+function chevron() {
+  var s = document.createElementNS("http://www.w3.org/2000/svg", "svg"); s.setAttribute("viewBox", "0 0 24 24"); s.setAttribute("class", "chev");
+  var p = document.createElementNS("http://www.w3.org/2000/svg", "path"); p.setAttribute("d", "M6 9l6 6 6-6"); s.appendChild(p); return s;
+}
 function viewMaterials() {
   var l = DATA.materials.slice().sort(byOrder), sections = [];
   l.forEach(function (m) { var s = m.section || "Autres"; if (sections.indexOf(s) < 0) sections.push(s); });
@@ -218,10 +231,16 @@ function viewMaterials() {
     var items = l.filter(function (m) { return (m.section || "Autres") === s; });
     var paints = items.filter(function (m) { return m.ref; }), others = items.filter(function (m) { return !m.ref; });
     var fams = []; paints.forEach(function (p) { var f = p.family || "Autres"; if (fams.indexOf(f) < 0) fams.push(f); });
-    return h("section", {class: "msec"},
-      h("div", {class: "mhead"}, h("span", {}, s), h("small", {}, items.length), h("i", {})),
+    var sec = h("section", {class: "msec" + (openSecs[s] ? " open" : "")});
+    var head = h("button", {type: "button", class: "mhead", "aria-expanded": String(!!openSecs[s]), onclick: function () {
+      openSecs[s] = !openSecs[s]; sec.className = "msec" + (openSecs[s] ? " open" : ""); head.setAttribute("aria-expanded", String(openSecs[s]));
+      try { localStorage.setItem(OPEN_KEY, JSON.stringify(openSecs)); } catch (e) {}
+    }}, h("span", {}, s), h("small", {}, items.length), h("i", {}), chevron());
+    sec.appendChild(head);
+    sec.appendChild(h("div", {class: "mbody"}, h("div", {}, h("div", {class: "minner"},
       paints.length ? h("div", {class: "pfams"}, fams.map(function (f) { return h("div", {}, h("div", {class: "pfname"}, f), h("ul", {class: "pcol"}, paints.filter(function (p) { return (p.family || "Autres") === f; }).map(paintCard))); })) : null,
-      others.length ? h("ul", {class: "mlist"}, others.map(function (m) { return h("li", {class: "mrow"}, h("div", {class: "mname"}, m.name || ""), m.usage ? h("p", {class: "musage"}, m.usage) : null); })) : null);
+      others.length ? h("ul", {class: "mlist"}, others.map(function (m) { return h("li", {class: "mrow"}, h("div", {class: "mname"}, m.name || ""), m.usage ? h("p", {class: "musage"}, m.usage) : null); })) : null))));
+    return sec;
   });
 }
 function render() {
