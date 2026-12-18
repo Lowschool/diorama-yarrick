@@ -666,6 +666,28 @@
    "status": "todo",
    "title": "Choix des couleurs des Krieg",
    "zone": "Figurines"
+  },
+  {
+   "id": "t10",
+   "title": "Amélioration du site",
+   "notes": "Ajouter des fiches dans Recettes.",
+   "zone": "Général",
+   "category": "Site",
+   "order": 10,
+   "origin": "Ta demande",
+   "status": "todo",
+   "doneAt": null
+  },
+  {
+   "id": "t11",
+   "title": "Surligner les couleurs en section Peintures pour chaque fiche",
+   "notes": "Quand on ouvre une fiche de Recettes, mettre en évidence ses peintures dans Matériaux > Peintures.",
+   "zone": "Général",
+   "category": "Site",
+   "order": 11,
+   "origin": "Ta demande",
+   "status": "todo",
+   "doneAt": null
   }
  ],
  "recipes": []
