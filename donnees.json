@@ -1,0 +1,671 @@
+{
+ "photos": [
+  {
+   "id": "p01",
+   "code": "P01",
+   "date": "2026-09-22",
+   "desc": "Recherche de placement du sujet principal sur les paliers en mousse.",
+   "full": "photos/P01.jpg",
+   "order": 1,
+   "phase": "Conception",
+   "thumb": "photos/P01-mini.jpg",
+   "title": "Placement de Yarrick"
+  },
+  {
+   "id": "p02",
+   "code": "P02",
+   "date": "2026-09-23",
+   "desc": "Recherche du placement des autres figurines autour de Yarrick.",
+   "full": "photos/P02.jpg",
+   "order": 2,
+   "phase": "Conception",
+   "thumb": "photos/P02-mini.jpg",
+   "title": "Placement des acteurs"
+  },
+  {
+   "id": "p03",
+   "code": "P03",
+   "date": "2026-09-27",
+   "desc": "Début de la sculpture dans la mousse, collage de morceaux de liège et de structures décoratives.",
+   "full": "photos/P03.jpg",
+   "order": 3,
+   "phase": "Terrain",
+   "thumb": "photos/P03-mini.jpg",
+   "title": "Mise en forme du terrain"
+  },
+  {
+   "id": "p04",
+   "code": "P04",
+   "date": "2026-10-29",
+   "desc": "Poursuite de la sculpture et pose de la couche d'argile pour former le terrain définitif.",
+   "full": "photos/P04.jpg",
+   "order": 4,
+   "phase": "Terrain",
+   "thumb": "photos/P04-mini.jpg",
+   "title": "Couche d'argile"
+  },
+  {
+   "id": "p05",
+   "code": "P05",
+   "date": "2026-10-31",
+   "desc": "Continuation de la pose de l'argile, test avec quelques figurines pour prendre des empreintes.",
+   "full": "photos/P05.jpg",
+   "order": 5,
+   "phase": "Terrain",
+   "thumb": "photos/P05-mini.jpg",
+   "title": "Argile et empreintes"
+  },
+  {
+   "id": "p06",
+   "code": "P06",
+   "date": "2026-12-03",
+   "desc": "Finition de la réalisation de la roche de la partie inférieure du diorama.",
+   "full": "photos/P06.jpg",
+   "order": 6,
+   "phase": "Terrain",
+   "thumb": "photos/P06-mini.jpg",
+   "title": "Roche inférieure"
+  },
+  {
+   "id": "p07",
+   "code": "P07",
+   "date": "2026-12-04",
+   "desc": "Pose de l'argile finie.",
+   "full": "photos/P07.jpg",
+   "order": 7,
+   "phase": "Terrain",
+   "thumb": "photos/P07-mini.jpg",
+   "title": "Argile terminée"
+  },
+  {
+   "id": "p08",
+   "code": "P08",
+   "date": "2026-12-05",
+   "desc": "Début de la pose de la pâte de texture effet terre.",
+   "full": "photos/P08.jpg",
+   "order": 8,
+   "phase": "Terrain",
+   "thumb": "photos/P08-mini.jpg",
+   "title": "Texture terre"
+  },
+  {
+   "id": "p09",
+   "code": "P09",
+   "date": "2026-12-07",
+   "desc": "Étape de la texture du terrain finie, plus pose de roches.",
+   "full": "photos/P09.jpg",
+   "order": 9,
+   "phase": "Terrain",
+   "thumb": "photos/P09-mini.jpg",
+   "title": "Texture finie et roches"
+  },
+  {
+   "id": "p10",
+   "code": "P10",
+   "date": "2026-12-08",
+   "desc": "Pose de la couche de primer sur le terrain.",
+   "full": "photos/P10.jpg",
+   "order": 10,
+   "phase": "Terrain",
+   "thumb": "photos/P10-mini.jpg",
+   "title": "Primer noir"
+  },
+  {
+   "id": "p11",
+   "code": "P11",
+   "date": "2026-12-08",
+   "desc": "Test avec l'ensemble des figurines dans leur pose définitive : Yarrick au sommet, trois Orks à gauche, quatre Krieg à droite.",
+   "full": "photos/P11.jpg",
+   "order": 11,
+   "phase": "Conception",
+   "thumb": "photos/P11-mini.jpg",
+   "title": "Test des poses définitives"
+  },
+  {
+   "id": "p12",
+   "code": "P12",
+   "date": "2026-12-08",
+   "desc": "Tests de peinture pour le terrain et la partie inférieure rocheuse, sur plaquettes et morceaux de liège.",
+   "full": "photos/P12.jpg",
+   "order": 12,
+   "phase": "Peinture",
+   "thumb": "photos/P12-mini.jpg",
+   "title": "Tests de peinture"
+  },
+  {
+   "id": "p13",
+   "code": "P13",
+   "date": "2026-12-09",
+   "desc": "Couche de base sur l'ensemble, premier dry brush sur la partie droite.",
+   "full": "photos/P13.jpg",
+   "order": 13,
+   "phase": "Peinture",
+   "thumb": "photos/P13-mini.jpg",
+   "title": "Terrain : base et premier dry brush"
+  },
+  {
+   "id": "p14",
+   "code": "P14",
+   "date": "2026-12-09",
+   "desc": "Deuxième dry brush sur l'ensemble, teinte plus claire.",
+   "full": "photos/P14.jpg",
+   "order": 14,
+   "phase": "Peinture",
+   "thumb": "photos/P14-mini.jpg",
+   "title": "Terrain : deuxième dry brush"
+  },
+  {
+   "id": "p15",
+   "code": "P15",
+   "date": "2026-12-09",
+   "desc": "Pose du Grime AK et nettoyage partiel au white spirit.",
+   "full": "photos/P15.jpg",
+   "order": 15,
+   "phase": "Peinture",
+   "thumb": "photos/P15-mini.jpg",
+   "title": "Terrain : Grime AK"
+  },
+  {
+   "id": "p16",
+   "code": "P16",
+   "date": "2026-12-09",
+   "desc": "Mise en peinture de la partie inférieure rocheuse via plusieurs dry brush de plus en plus clairs.",
+   "full": "photos/P16.jpg",
+   "order": 16,
+   "phase": "Peinture",
+   "thumb": "photos/P16-mini.jpg",
+   "title": "Partie inférieure : dry brush"
+  },
+  {
+   "id": "p17",
+   "code": "P17",
+   "date": "2026-12-11",
+   "desc": "Pose de différents lavis sur l'ensemble, puis dernier dry brush pour éclaircir.",
+   "full": "photos/P17.jpg",
+   "order": 17,
+   "phase": "Peinture",
+   "thumb": "photos/P17-mini.jpg",
+   "title": "Lavis et dernier dry brush"
+  },
+  {
+   "id": "p18",
+   "code": "P18",
+   "date": "2026-12-12",
+   "desc": "Mise en peinture des éléments de décor.",
+   "full": "photos/P18.jpg",
+   "order": 18,
+   "phase": "Peinture",
+   "thumb": "photos/P18-mini.jpg",
+   "title": "Décor : mise en peinture"
+  },
+  {
+   "id": "p19",
+   "code": "P19",
+   "date": "2026-12-13",
+   "desc": "Éclaircis sur les éléments de décor.",
+   "full": "photos/P19.jpg",
+   "order": 19,
+   "phase": "Peinture",
+   "thumb": "photos/P19-mini.jpg",
+   "title": "Décor : éclaircis"
+  },
+  {
+   "id": "p20",
+   "code": "P20",
+   "date": "2026-12-13",
+   "desc": "Grime + white spirit, puis dry brush des éléments de décor.",
+   "full": "photos/P20.jpg",
+   "order": 20,
+   "phase": "Peinture",
+   "thumb": "photos/P20-mini.jpg",
+   "title": "Décor : grime et dry brush"
+  },
+  {
+   "id": "p21",
+   "code": "P21",
+   "date": "2026-12-14",
+   "desc": "Test d'éclairage avec la bande LED.",
+   "full": "photos/P21.jpg",
+   "order": 21,
+   "phase": "Éclairage",
+   "thumb": "photos/P21-mini.jpg",
+   "title": "Test bande LED"
+  },
+  {
+   "id": "p22",
+   "code": "P22",
+   "date": "2026-12-14",
+   "desc": "Dernière photo en date du décor, sans avancée supplémentaire à ce jour.",
+   "full": "photos/P22.jpg",
+   "order": 22,
+   "phase": "Peinture",
+   "thumb": "photos/P22-mini.jpg",
+   "title": "État actuel du décor"
+  }
+ ],
+ "materials": [
+  {
+   "id": "paint-72001",
+   "brand": "Vallejo Game Color",
+   "family": "Neutres",
+   "hex": "#f3f1ea",
+   "hexApprox": true,
+   "name": "Dead White",
+   "order": 101,
+   "ref": "72.001",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72003",
+   "brand": "Vallejo Game Color",
+   "family": "Chairs & oranges",
+   "hex": "#e1b99a",
+   "hexApprox": true,
+   "name": "Pale Flesh",
+   "order": 201,
+   "ref": "72.003",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72004",
+   "brand": "Vallejo Game Color",
+   "family": "Chairs & oranges",
+   "hex": "#c8884f",
+   "hexApprox": true,
+   "name": "Elf Skin Tone",
+   "order": 203,
+   "ref": "72.004",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72008",
+   "brand": "Vallejo Game Color",
+   "family": "Chairs & oranges",
+   "hex": "#e8821f",
+   "hexApprox": true,
+   "name": "Orange Fire",
+   "order": 204,
+   "ref": "72.008",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72009",
+   "brand": "Vallejo Game Color",
+   "family": "Chairs & oranges",
+   "hex": "#dd5f1f",
+   "hexApprox": true,
+   "name": "Hot Orange",
+   "order": 205,
+   "ref": "72.009",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72028",
+   "brand": "Vallejo Game Color",
+   "family": "Verts",
+   "hex": "#2f4a2c",
+   "hexApprox": true,
+   "name": "Dark Green",
+   "order": 504,
+   "ref": "72.028",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72031",
+   "brand": "Vallejo Game Color",
+   "family": "Verts",
+   "hex": "#5d6b3a",
+   "hexApprox": true,
+   "name": "Camouflage Green",
+   "order": 502,
+   "ref": "72.031",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72032",
+   "brand": "Vallejo Game Color",
+   "family": "Verts",
+   "hex": "#6d8f3e",
+   "hexApprox": true,
+   "name": "Scorpy Green",
+   "order": 501,
+   "ref": "72.032",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72042",
+   "brand": "Vallejo Game Color",
+   "family": "Bruns",
+   "hex": "#6e4a2e",
+   "hexApprox": true,
+   "name": "Parasite Brown",
+   "order": 304,
+   "ref": "72.042",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72043",
+   "brand": "Vallejo Game Color",
+   "family": "Bruns",
+   "hex": "#8b5b3b",
+   "hexApprox": true,
+   "name": "Beasty Brown",
+   "order": 302,
+   "ref": "72.043",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72044",
+   "brand": "Vallejo Game Color",
+   "family": "Bruns",
+   "hex": "#8a5a3c",
+   "hexApprox": true,
+   "name": "Dark Fleshtone",
+   "order": 301,
+   "ref": "72.044",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72045",
+   "brand": "Vallejo Game Color",
+   "family": "Bruns",
+   "hex": "#3d2d27",
+   "hexApprox": true,
+   "name": "Charred Brown",
+   "order": 305,
+   "ref": "72.045",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72047",
+   "brand": "Vallejo Game Color",
+   "family": "Neutres",
+   "hex": "#86909b",
+   "hexApprox": true,
+   "name": "Wolf Grey",
+   "order": 104,
+   "ref": "72.047",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72048",
+   "brand": "Vallejo Game Color",
+   "family": "Neutres",
+   "hex": "#6f7378",
+   "hexApprox": true,
+   "name": "Sombre Grey",
+   "order": 106,
+   "ref": "72.048",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72049",
+   "brand": "Vallejo Game Color",
+   "family": "Neutres",
+   "hex": "#8c8d8a",
+   "hexApprox": true,
+   "name": "Stonewall Grey",
+   "order": 105,
+   "ref": "72.049",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72050",
+   "brand": "Vallejo Game Color",
+   "family": "Neutres",
+   "hex": "#a3a4a2",
+   "hexApprox": true,
+   "name": "Neutral Grey",
+   "order": 103,
+   "ref": "72.050",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72061",
+   "brand": "Vallejo Game Color",
+   "family": "Jaunes",
+   "hex": "#9a7b4c",
+   "hexApprox": false,
+   "name": "Khaki",
+   "order": 401,
+   "ref": "72.061",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72062",
+   "brand": "Vallejo Game Color",
+   "family": "Bruns",
+   "hex": "#71563c",
+   "hexApprox": false,
+   "name": "Earth",
+   "order": 303,
+   "ref": "72.062",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72063",
+   "brand": "Vallejo Game Color",
+   "family": "Jaunes",
+   "hex": "#998843",
+   "hexApprox": false,
+   "name": "Desert Yellow",
+   "order": 402,
+   "ref": "72.063",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72067",
+   "brand": "Vallejo Game Color",
+   "family": "Verts",
+   "hex": "#4e6b3a",
+   "hexApprox": true,
+   "name": "Cayman Green",
+   "order": 503,
+   "ref": "72.067",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72095",
+   "brand": "Vallejo Game Color",
+   "family": "Bleu",
+   "hex": "#8fb1c9",
+   "hexApprox": true,
+   "name": "Glacier Blue",
+   "order": 601,
+   "ref": "72.095",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72098",
+   "brand": "Vallejo Game Color",
+   "family": "Chairs & oranges",
+   "hex": "#e4b894",
+   "hexApprox": true,
+   "name": "Elfic Flesh",
+   "order": 202,
+   "ref": "72.098",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72101",
+   "brand": "Vallejo Game Color",
+   "family": "Neutres",
+   "hex": "#e6dfcc",
+   "hexApprox": true,
+   "name": "Off-White",
+   "order": 102,
+   "ref": "72.101",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72155",
+   "brand": "Vallejo Game Color",
+   "family": "Neutres",
+   "hex": "#3b3d40",
+   "hexApprox": true,
+   "name": "Charcoal",
+   "order": 107,
+   "ref": "72.155",
+   "section": "Peintures"
+  }
+ ],
+ "advice": [
+  {
+   "id": "a01",
+   "body": "La colline forme un grand triangle qui mène l'œil vers lui : c'est le point fort de la composition.\nLimite : Orks à gauche, Krieg à droite et Yarrick au centre, c'est un peu statique. La grande face centrale de la colline est vide : ajouter des indices de combat (corps, armes abandonnées, fil barbelé, débris).",
+   "category": "Composition",
+   "date": "2026-12-17",
+   "order": 1,
+   "title": "Yarrick domine la scène"
+  },
+  {
+   "id": "a02",
+   "body": "Huit figurines tiennent bien dans le cadre (Yarrick, 3 Orks, 4 Krieg), mais la scène paraît un peu dispersée. Travailler avant-plan, milieu et arrière-plan pour regrouper l'action.\nLa moitié haute du cadre est vide : un fond travaillé (ciel enfumé, silhouettes de ruines, lueur d'incendie) donnerait de la profondeur. C'est un bonus, pas un préalable.",
+   "category": "Composition",
+   "date": "2026-12-17",
+   "order": 2,
+   "title": "Plans de profondeur"
+  },
+  {
+   "id": "a03",
+   "body": "La terre est d'un vert-brun olive de valeur moyenne. Avec des Orks verts et des Krieg gris-vert, tout risque de se fondre.\nAssombrir un peu la terre, ou jouer sur des accents de couleur : rouge de Yarrick, marquages Krieg, rouille.",
+   "category": "Peinture du terrain",
+   "date": "2026-12-17",
+   "order": 3,
+   "title": "Contraste avec les figurines"
+  },
+  {
+   "id": "a04",
+   "body": "Elle est claire et très texturée, donc elle attire l'œil vers le bas alors qu'on veut qu'il monte vers Yarrick. Un glacis sombre ou un assombrissement règle le problème.",
+   "category": "Peinture du terrain",
+   "date": "2026-12-17",
+   "order": 4,
+   "title": "Bande de roche du bas"
+  },
+  {
+   "id": "a05",
+   "body": "Base, dry brush, grime, lavis, puis éclaircis sur les décors : c'est le bon ordre. Les poutrelles rouillées et les blocs de maçonnerie clairs donnent des points d'accroche à l'œil.",
+   "category": "Peinture du terrain",
+   "date": "2026-12-17",
+   "order": 5,
+   "title": "Ordre de travail"
+  },
+  {
+   "id": "a06",
+   "body": "Privilégier une LED blanche chaude (environ 2700 à 3000 K), en spot ou petite bande, orientée sur Yarrick et cachée derrière le rebord de la barre supérieure.\nOption : une lumière orange ou rouge discrète au pied de la scène, derrière des gravats, pour simuler des feux. Elle réchauffe les Orks et laisse Yarrick plus froid et plus éclairé.\nPrévoir tôt le passage des câbles et l'alimentation.",
+   "category": "Éclairage",
+   "date": "2026-12-17",
+   "order": 6,
+   "title": "LED sur Yarrick"
+  },
+  {
+   "id": "a07",
+   "body": "Elle fixe la palette et dira si le terrain doit être ajusté. Mieux vaut corriger la terre maintenant que quand tout sera collé.",
+   "category": "Prochaine étape",
+   "date": "2026-12-17",
+   "order": 7,
+   "title": "Peindre une figurine Krieg en test"
+  }
+ ],
+ "tasks": [
+  {
+   "id": "t01",
+   "category": "Peinture terrain",
+   "doneAt": null,
+   "notes": "Assombrir la terre et prévoir des accents de couleur (rouge de Yarrick, marquages Krieg, rouille) pour que les figurines ressortent.",
+   "order": 1,
+   "origin": "Retour de Claude (P11)",
+   "status": "todo",
+   "title": "Contraste terrain / figurines",
+   "zone": "Terrain"
+  },
+  {
+   "id": "t02",
+   "category": "Peinture terrain",
+   "doneAt": null,
+   "notes": "Glacis sombre ou assombrissement : la roche claire attire l'œil vers le bas alors qu'il doit monter vers Yarrick.",
+   "order": 2,
+   "origin": "Retour de Claude (P17)",
+   "status": "todo",
+   "title": "Assombrir la bande de roche du bas",
+   "zone": "Roche du bas"
+  },
+  {
+   "id": "t03",
+   "category": "Décor",
+   "doneAt": null,
+   "notes": "",
+   "order": 3,
+   "origin": "Ta demande",
+   "status": "todo",
+   "title": "Fil barbelé",
+   "zone": "Décor"
+  },
+  {
+   "id": "t04",
+   "category": "Documentation",
+   "doneAt": null,
+   "notes": "À préciser : quelle fiche ? (par exemple une fiche détaillée par étape du projet)",
+   "order": 4,
+   "origin": "Ta demande",
+   "status": "todo",
+   "title": "Création fiche",
+   "zone": "Général"
+  },
+  {
+   "id": "t05",
+   "category": "Décor",
+   "doneAt": null,
+   "notes": "",
+   "order": 5,
+   "origin": "Ta demande",
+   "status": "todo",
+   "title": "Pancarte « terrain miné »",
+   "zone": "Décor"
+  },
+  {
+   "id": "t06",
+   "category": "Peinture terrain",
+   "doneAt": null,
+   "notes": "Poutrelles rouillées et éléments métalliques.",
+   "order": 6,
+   "origin": "Ta demande",
+   "status": "todo",
+   "title": "Highlights sur les parties ferreuses du terrain",
+   "zone": "Terrain"
+  },
+  {
+   "id": "t07",
+   "category": "Peinture terrain",
+   "doneAt": null,
+   "notes": "À tester sur une plaquette ou un morceau de liège avant le terrain.",
+   "order": 7,
+   "origin": "Ta demande",
+   "status": "todo",
+   "title": "Test de transition entre peintures (technique des pointillés)",
+   "zone": "Terrain"
+  },
+  {
+   "id": "t08",
+   "category": "Figurines",
+   "doneAt": null,
+   "notes": "À valider avec la palette du terrain (risque de fondre dans le décor).",
+   "order": 8,
+   "origin": "Ta demande",
+   "status": "todo",
+   "title": "Choix des couleurs des Orks",
+   "zone": "Figurines"
+  },
+  {
+   "id": "t09",
+   "category": "Figurines",
+   "doneAt": null,
+   "notes": "À valider avec la palette du terrain (risque de fondre dans le décor).",
+   "order": 9,
+   "origin": "Ta demande",
+   "status": "todo",
+   "title": "Choix des couleurs des Krieg",
+   "zone": "Figurines"
+  }
+ ]
+}
