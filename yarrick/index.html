@@ -227,7 +227,7 @@ function viewPhotos() {
     h("div", {class: "grid"}, photoList().map(function (p, i) { return h("button", {class: "shot", type: "button", onclick: function () { openLb(i); }}, h("img", {src: p.thumb, alt: p.title || "", loading: "lazy"}), h("span", {class: "tag"}, p.code)); }))
   ];
 }
-function paintByRef(ref) { return DATA.materials.filter(function (m) { return m.ref === ref; })[0] || null; }
+function paintByRef(ref) { return DATA.materials.filter(function (m) { return m.ref === ref || m.id === ref; })[0] || null; }
 function recipeCard(r) {
   var steps = (r.steps || []).map(function (s, i) {
     var p = paintByRef(s.ref), hex = p && /^#[0-9a-fA-F]{6}$/.test(p.hex || "") ? p.hex : null;
@@ -306,7 +306,7 @@ function viewMaterials() {
     var picker = paints.length && recs.length ? h("div", {class: "rpick"}, h("span", {class: "rpl"}, "Recette :"),
       recs.map(function (r) { return h("button", {type: "button", class: "chip small", "aria-pressed": String(r.id === hlRecipe), onclick: function () { hlRecipe = hlRecipe === r.id ? null : r.id; render(); }}, r.title); })) : null;
     sec.appendChild(h("div", {class: "mbody"}, h("div", {}, h("div", {class: "minner"}, picker,
-      paints.length ? h("div", {class: "pfams" + (sel ? " hlon" : "")}, fams.map(function (f) { return h("div", {}, h("div", {class: "pfname"}, f), h("ul", {class: "pcol"}, paints.filter(function (p) { return (p.family || "Autres") === f; }).map(function (p) { return paintCard(p, hl[p.ref]); }))); })) : null,
+      paints.length ? h("div", {class: "pfams" + (sel ? " hlon" : "")}, fams.map(function (f) { return h("div", {}, h("div", {class: "pfname"}, f), h("ul", {class: "pcol"}, paints.filter(function (p) { return (p.family || "Autres") === f; }).map(function (p) { return paintCard(p, hl[p.id] || (p.ref ? hl[p.ref] : 0)); }))); })) : null,
       others.length ? h("ul", {class: "mlist"}, others.map(function (m) { return h("li", {class: "mrow"}, h("div", {class: "mname"}, m.name || ""), m.usage ? h("p", {class: "musage"}, m.usage) : null); })) : null))));
     return sec;
   });
