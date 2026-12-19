@@ -167,6 +167,7 @@ html{box-shadow:inset 0 0 0 5px #3a0806,inset 0 0 0 6px #e0b53e,inset 0 0 0 7px 
 <style id="titre-grave">@font-face{font-family:"CinzelT";src:url("../polices/cinzel-latin-700-normal.woff2?v=202612192224") format("woff2");font-weight:700;font-display:swap}.t8w{display:flex;flex-direction:column;align-items:center;border-top:1px solid rgba(165,179,193,.5);border-bottom:1px solid rgba(165,179,193,.5);padding:10px 40px;margin:18px auto 0;width:fit-content;max-width:100%;box-sizing:border-box}.t11a{font:700 22px/1.2 "CinzelT",serif!important;letter-spacing:.55em;margin-right:-.55em;color:#f39223;text-transform:uppercase;text-shadow:2px 3px 0 rgba(0,0,0,.6),4px 6px 8px rgba(0,0,0,.85)}html body h1.t11b,html body .top h1{font:700 62px/1.1 "CinzelT",serif!important;letter-spacing:.1em!important;color:#e2e9f0!important;text-transform:uppercase;-webkit-text-stroke:0!important;text-shadow:3px 4px 0 rgba(0,0,0,.6),6px 9px 12px rgba(0,0,0,.85)!important;margin:4px 0 0!important}html body .top h1{font-size:44px!important}html body .bandeau .sub,html body .sub{color:#bcc6d0!important}@media (max-width:600px){.t8w{padding:8px 10px}.t11a{font-size:13px;letter-spacing:.4em;margin-right:-.4em}html body h1.t11b{font-size:clamp(28px,9vw,44px)!important}html body .top h1{font-size:30px!important}}</style>
 <style id="fond-unique">html body header{background:transparent!important;transition:background .2s;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-bottom:0!important;box-shadow:none!important}html body .board,html body .empty{background:transparent!important;border:0!important;box-shadow:none!important}html body .empty{text-align:center;color:#a5b3c1}html body .zhead{background:#10161c!important;border:1px solid #2b3540!important;color:#a2abb4!important;text-transform:uppercase;font-family:"InterM",sans-serif!important;font-weight:700!important;letter-spacing:.05em;font-size:15px!important}html body .zhead small{color:inherit!important;opacity:.75}html body .zstate{color:#cfd6dd!important;border-color:#42576c!important;background:#1f2a35!important}html body header.defile{background:rgba(12,18,25,.78)!important;-webkit-backdrop-filter:blur(14px)!important;backdrop-filter:blur(14px)!important;border-bottom:1px solid #2b3540!important}html body .znote,html body .zempty,html body .pref,html body .meta,html body .cap,html body .album .aname small{color:#bcc6d0!important}</style>
 <style id="tablette">@media (min-width:601px) and (hover:none) and (pointer:coarse){html{zoom:1.1}}</style>
+<style id="sections">.zbar{display:flex;flex-wrap:wrap;gap:6px;background:#10161c;border:1px solid #2b3540;border-radius:14px;padding:8px;margin:18px 0}html body .zbtn{flex:1 1 140px;border:0;background:transparent;color:#bcc6d0;text-transform:uppercase;font:700 15px/1.2 "InterM",sans-serif!important;letter-spacing:.05em;border-radius:9px;min-height:44px;padding:8px 10px;cursor:pointer}html body .zbtn small{opacity:.8;margin-left:6px;font-weight:600}html body .zbtn.on{background:linear-gradient(90deg,#f39223,#e0451c);color:#fff;box-shadow:0 4px 14px rgba(224,69,28,.35)}.zblocs{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start}.zbloc{background:rgba(255,255,255,.025);border:1px solid #2b3540;border-radius:14px;padding:12px;flex:0 1 auto;max-width:100%;box-sizing:border-box}.zbtitle{font:700 15px/1.2 "InterM",sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#eef2f6;margin:2px 4px 12px}.zgrid{display:grid;grid-template-columns:repeat(var(--n),minmax(0,240px));gap:12px}.zhint{text-align:center;color:#bcc6d0;padding:24px 8px}html body .tools{color:#bcc6d0!important}html body .check{border-color:#6c7f92!important}@media (max-width:600px){.zgrid{grid-template-columns:1fr}.zbloc{flex:1 1 100%}html body .zbtn{flex:1 1 40%}}html body #tabs,html body [role=tablist],html body .zbar,html body .zbloc,html body .zhead{border-color:#4f6479!important}html body .zcard,html body .msec{border-color:#6a849e!important}</style>
 </head><body>
 <div class="wrap">
   <header>
@@ -253,18 +254,25 @@ function copySummary() {
   if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function () { toast("Copié. Colle-le dans ta discussion avec Claude."); }, function () { prompt("Copie ce texte :", txt); });
   else prompt("Copie ce texte :", txt);
 }
+var openZones = (function () { try { return JSON.parse(sessionStorage.getItem("zonesOuvertes") || "[]") || []; } catch (e) { return []; } })();
+function toggleZone(n) { var i = openZones.indexOf(n); if (i < 0) openZones.push(n); else openZones.splice(i, 1); try { sessionStorage.setItem("zonesOuvertes", JSON.stringify(openZones)); } catch (e) {} render(); }
 function viewTasks() {
   var all = DATA.tasks.slice().sort(function (a, b) { return (a.status === "done") - (b.status === "done") || byOrder(a, b); });
   var known = ZONES.map(function (z) { return z[0]; });
   function zoneOf(t) { return known.indexOf(t.zone) >= 0 ? t.zone : "Général"; }
+  function itemsOf(z) { return all.filter(function (t) { return zoneOf(t) === z[0]; }); }
+  var bar = h("div", {class: "zbar", role: "group", "aria-label": "Sections"}, ZONES.map(function (z) {
+    var items = itemsOf(z), left = items.filter(function (t) { return t.status !== "done"; }).length, on = openZones.indexOf(z[0]) >= 0;
+    return h("button", {type: "button", class: "zbtn" + (on ? " on" : ""), "aria-pressed": String(on), onclick: function () { toggleZone(z[0]); }}, z[0], items.length ? h("small", {}, (items.length - left) + "/" + items.length) : null);
+  }));
+  var blocks = ZONES.filter(function (z) { return openZones.indexOf(z[0]) >= 0; }).map(function (z) {
+    var items = itemsOf(z), n = Math.max(1, Math.min(items.length, 3));
+    return h("div", {class: "zbloc", style: "--n:" + n}, h("div", {class: "zbtitle"}, z[0]),
+      items.length ? h("div", {class: "zgrid"}, items.map(function (t) { return zoneCard(t, z[1]); })) : h("div", {class: "zempty"}, "Rien ici"));
+  });
   return [
-    h("div", {class: "board"}, ZONES.map(function (z) {
-      var items = all.filter(function (t) { return zoneOf(t) === z[0]; });
-      var left = items.filter(function (t) { return t.status !== "done"; }).length;
-      return h("div", {class: "zcol"},
-        h("div", {class: "zhead", style: "background:" + z[1]}, z[0], items.length ? h("small", {}, (items.length - left) + "/" + items.length) : null),
-        items.length ? items.map(function (t) { return zoneCard(t, z[1]); }) : h("div", {class: "zempty"}, "Rien ici"));
-    })),
+    bar,
+    blocks.length ? h("div", {class: "zblocs"}, blocks) : h("div", {class: "zhint"}, "Touche une section pour afficher ses tâches."),
     h("div", {class: "tools"}, h("button", {type: "button", onclick: copySummary}, "Copier l'état des tâches"), "Tes coches sont enregistrées sur cet appareil.")
   ];
 }
