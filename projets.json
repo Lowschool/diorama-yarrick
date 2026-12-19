@@ -17,11 +17,12 @@
   "cleCoches": "death-guard-etat-v1"
  },
  {
-  "id": "trois-premiers",
-  "titre": "Les trois premiers",
+  "id": "the-beginning",
+  "titre": "The Beginning",
   "sousTitre": "",
-  "dossier": "trois-premiers/",
-  "statut": "À démarrer",
-  "cleCoches": "trois-premiers-etat-v1"
+  "dossier": "the-beginning/",
+  "couverture": "the-beginning/photos/P05-mini.jpg",
+  "statut": "Terminé",
+  "cleCoches": "the-beginning-etat-v1"
  }
 ]
