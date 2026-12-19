@@ -249,7 +249,7 @@ function viewAdvice() {
 }
 function paintCard(p, step) {
   var hex = /^#[0-9a-fA-F]{6}$/.test(p.hex || "") ? p.hex : null;
-  return h("li", {class: "paint" + (step ? " hl" : "")}, step ? h("span", {class: "hlnum"}, step) : null, h("span", {class: "swatch", style: hex ? "background:" + hex : null}), h("div", {class: "pinfo"}, h("div", {class: "pref"}, p.ref || ""), h("div", {class: "pname"}, p.name || "")));
+  return h("li", {class: "paint" + (step ? " hl" : "")}, step ? h("span", {class: "hlnum"}, step) : null, h("span", {class: "swatch", style: hex ? "background:" + hex : null}), h("div", {class: "pinfo"}, h("div", {class: "pref"}, p.ref || "\u00a0"), h("div", {class: "pname"}, p.name || "")));
 }
 var hlRecipe = null;
 var OPEN_KEY = KEY + "-sections", openSecs = {};
@@ -279,7 +279,7 @@ function viewMaterials() {
   l.forEach(function (m) { var s = m.section || "Autres"; if (sections.indexOf(s) < 0) sections.push(s); });
   return sections.map(function (s) {
     var items = l.filter(function (m) { return (m.section || "Autres") === s; });
-    var paints = items.filter(function (m) { return m.ref; }), others = items.filter(function (m) { return !m.ref; });
+    var isPaint = function (m) { return m.ref || m.hex; }; var paints = items.filter(isPaint), others = items.filter(function (m) { return !isPaint(m); });
     var fams = []; paints.forEach(function (p) { var f = p.family || "Autres"; if (fams.indexOf(f) < 0) fams.push(f); });
     var sec = h("section", {class: "msec" + (openSecs[s] ? " open" : "")});
     var head = h("button", {type: "button", class: "mhead", "aria-expanded": String(!!openSecs[s]), onclick: function () {

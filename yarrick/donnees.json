@@ -507,6 +507,50 @@
    "order": 107,
    "ref": "72.155",
    "section": "Peintures"
+  },
+  {
+   "id": "paint-gw-22-30",
+   "brand": "Citadel",
+   "family": "Verts",
+   "hex": "#6e8b3d",
+   "hexApprox": true,
+   "name": "Elysian Green",
+   "order": 505,
+   "ref": "Citadel 22-30",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-gw-21-27",
+   "brand": "Citadel",
+   "family": "Neutres",
+   "hex": "#9e9a8c",
+   "hexApprox": true,
+   "name": "Rakarth Flesh",
+   "order": 103.5,
+   "ref": "Citadel 21-27",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-ak11036",
+   "brand": "AK Interactive",
+   "family": "Jaunes",
+   "hex": "#f0e4a2",
+   "hexApprox": true,
+   "name": "Ice Yellow",
+   "order": 400,
+   "ref": "AK11036",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-noir",
+   "brand": "",
+   "family": "Neutres",
+   "hex": "#141414",
+   "hexApprox": true,
+   "name": "Noir",
+   "order": 108,
+   "ref": "",
+   "section": "Peintures"
   }
  ],
  "advice": [
