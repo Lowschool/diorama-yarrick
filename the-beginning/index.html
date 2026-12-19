@@ -147,11 +147,19 @@ nav button{min-height:46px;font-size:16px;white-space:nowrap}
 html{box-shadow:inset 0 0 0 5px #3a0806,inset 0 0 0 6px #c9a25a,inset 0 0 0 7px #3a0806}
 .top h1{font-size:32px!important}
 }
+/* Bannière (comme l'accueil) */
+@font-face{font-family:"Cardo";src:url("../polices/cardo-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+.top{display:block!important;text-align:center}
+.top h1{font-size:44px!important;margin:0}
+.bandeau{margin:8px auto 4px;max-width:760px;padding:6px 12px;background:linear-gradient(90deg,transparent,rgba(25,3,2,.8) 15%,rgba(25,3,2,.8) 85%,transparent);border-top:1.5px solid #c9a25a;border-bottom:1.5px solid #c9a25a;display:flex;align-items:center;justify-content:center;gap:14px}
+.bandeau .sub{font:700 21px/1.2 "Cardo",serif!important;color:#fff3dc!important;margin:0;text-align:center}
+.bandeau svg{flex:none}
+@media (max-width:600px){.top h1{font-size:32px!important}.bandeau .sub{font-size:17px!important}.bandeau svg{display:none}}
 </style></head><body>
 <div class="wrap">
   <header>
     <a class="back" href="../">‹ L’Ouvroir de l’Estoffeur</a>
-    <div class="top"><h1>The Beginning</h1><div class="sub"></div></div>
+    <div class="top"><h1>The Beginning</h1></div>
     <nav id="tabs" role="tablist" style="margin-top:16px"></nav>
   </header>
   <main id="view"></main>
