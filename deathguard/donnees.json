@@ -206,6 +206,54 @@
    "thumb": "photos/blightlord-terminators/P17-mini.jpg",
    "title": "Figurine 1 – trois vues",
    "album": "Blightlord Terminators"
+  },
+  {
+   "id": "p18",
+   "code": "P18",
+   "date": "2026-12-19",
+   "desc": "Les trois vues de la figurine 2 réunies : face, profil, dos.",
+   "full": "photos/blightlord-terminators/P18.jpg",
+   "order": 18,
+   "phase": "Figurine 2",
+   "thumb": "photos/blightlord-terminators/P18-mini.jpg",
+   "title": "Figurine 2 – trois vues",
+   "album": "Blightlord Terminators"
+  },
+  {
+   "id": "p19",
+   "code": "P19",
+   "date": "2026-12-19",
+   "desc": "Les trois vues de la figurine 3 réunies : face, dos, profil.",
+   "full": "photos/blightlord-terminators/P19.jpg",
+   "order": 19,
+   "phase": "Figurine 3",
+   "thumb": "photos/blightlord-terminators/P19-mini.jpg",
+   "title": "Figurine 3 – trois vues",
+   "album": "Blightlord Terminators"
+  },
+  {
+   "id": "p20",
+   "code": "P20",
+   "date": "2026-12-19",
+   "desc": "Les trois vues de la figurine 4 réunies : face, dos, profil.",
+   "full": "photos/blightlord-terminators/P20.jpg",
+   "order": 20,
+   "phase": "Figurine 4",
+   "thumb": "photos/blightlord-terminators/P20-mini.jpg",
+   "title": "Figurine 4 – trois vues",
+   "album": "Blightlord Terminators"
+  },
+  {
+   "id": "p21",
+   "code": "P21",
+   "date": "2026-12-19",
+   "desc": "Les trois vues de la figurine 5 réunies : face, dos, profil.",
+   "full": "photos/blightlord-terminators/P21.jpg",
+   "order": 21,
+   "phase": "Figurine 5",
+   "thumb": "photos/blightlord-terminators/P21-mini.jpg",
+   "title": "Figurine 5 – trois vues",
+   "album": "Blightlord Terminators"
   }
  ],
  "advice": [],
