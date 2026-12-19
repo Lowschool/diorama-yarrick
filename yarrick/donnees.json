@@ -542,14 +542,14 @@
    "section": "Peintures"
   },
   {
-   "id": "paint-noir",
-   "brand": "",
+   "id": "paint-72051",
+   "brand": "Vallejo Game Color",
    "family": "Neutres",
-   "hex": "#141414",
+   "hex": "#1a1a1a",
    "hexApprox": true,
-   "name": "Noir",
+   "name": "Black",
    "order": 108,
-   "ref": "",
+   "ref": "72.051",
    "section": "Peintures"
   }
  ],
