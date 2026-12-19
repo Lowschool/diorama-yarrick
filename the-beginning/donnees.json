@@ -90,7 +90,8 @@
    "id": "spaghetti",
    "name": "Spaghetti",
    "order": 11,
-   "section": "Décor et terrain"
+   "section": "Décor et terrain",
+   "image": "photos/spaghetti.jpg"
   },
   {
    "id": "peinture-acrylique",
