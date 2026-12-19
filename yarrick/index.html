@@ -289,7 +289,7 @@ function viewPhotos() {
   var phases = []; inAlbum.slice().sort(byOrder).forEach(function (p) { if (p.phase && phases.indexOf(p.phase) < 0) phases.push(p.phase); });
   return [
     names.length ? h("div", {class: "crumb"}, h("button", {class: "chip", type: "button", onclick: function () { album = null; phase = "all"; render(); }}, "‹ Dossiers"), h("strong", {}, album || "Autres photos")) : null,
-    h("div", {class: "chips"}, ["all"].concat(phases).map(function (p) { return h("button", {class: "chip", type: "button", "aria-pressed": String(phase === p), onclick: function () { phase = p; render(); }}, p === "all" ? "Toutes (" + inAlbum.length + ")" : p); })),
+    phases.length < 1 ? null : h("div", {class: "chips"}, ["all"].concat(phases).map(function (p) { return h("button", {class: "chip", type: "button", "aria-pressed": String(phase === p), onclick: function () { phase = p; render(); }}, p === "all" ? "Toutes (" + inAlbum.length + ")" : p); })),
     h("div", {class: "grid"}, photoList().map(function (p, i) { return h("button", {class: "shot", type: "button", onclick: function () { openLb(i); }}, h("img", {src: p.thumb, alt: p.title || "", loading: "lazy"}), h("span", {class: "tag"}, p.code)); }))
   ];
 }
