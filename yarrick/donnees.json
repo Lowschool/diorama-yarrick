@@ -241,17 +241,6 @@
    "phase": "Peinture",
    "thumb": "photos/P22-mini.jpg",
    "title": "État actuel du décor"
-  },
-  {
-   "id": "p23",
-   "code": "P23",
-   "date": "2026-12-19",
-   "desc": "Post Instagram 4:5 (1080 × 1350) : en grand la P02 (placement des acteurs), dessous la P03 (mousse et liège) et la P07 (argile terminée).",
-   "full": "photos/P23.jpg?v=20261219i",
-   "order": 23,
-   "phase": "Instagram",
-   "thumb": "photos/P23-mini.jpg?v=20261219i",
-   "title": "Post Instagram 1 – la construction"
   }
  ],
  "materials": [
