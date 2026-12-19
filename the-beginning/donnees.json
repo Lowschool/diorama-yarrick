@@ -79,6 +79,18 @@
    "name": "Spaghetti",
    "order": 11,
    "section": "Décor et terrain"
+  },
+  {
+   "id": "peinture-acrylique",
+   "name": "Peinture acrylique de base",
+   "order": 20,
+   "section": "Peintures et produits"
+  },
+  {
+   "id": "mousse-deco",
+   "name": "Mousse décorative",
+   "order": 12,
+   "section": "Décor et terrain"
   }
  ]
 }
