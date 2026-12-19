@@ -1,12 +1,12 @@
 [
  {
-  "id": "yarrick",
-  "titre": "Diorama Yarrick",
-  "sousTitre": "Fight for Armageddon",
-  "dossier": "yarrick/",
-  "couverture": "yarrick/photos/couverture.jpg",
-  "statut": "En cours",
-  "cleCoches": "diorama-yarrick-etat-v1"
+  "id": "the-beginning",
+  "titre": "The Beginning",
+  "sousTitre": "",
+  "dossier": "the-beginning/",
+  "couverture": "the-beginning/photos/couverture.jpg",
+  "statut": "Terminé",
+  "cleCoches": "the-beginning-etat-v1"
  },
  {
   "id": "deathguard",
@@ -18,12 +18,12 @@
   "couverture": "deathguard/photos/couverture.jpg"
  },
  {
-  "id": "the-beginning",
-  "titre": "The Beginning",
-  "sousTitre": "",
-  "dossier": "the-beginning/",
-  "couverture": "the-beginning/photos/couverture.jpg",
-  "statut": "Terminé",
-  "cleCoches": "the-beginning-etat-v1"
+  "id": "yarrick",
+  "titre": "Diorama Yarrick",
+  "sousTitre": "Fight for Armageddon",
+  "dossier": "yarrick/",
+  "couverture": "yarrick/photos/couverture.jpg",
+  "statut": "En cours",
+  "cleCoches": "diorama-yarrick-etat-v1"
  }
 ]
