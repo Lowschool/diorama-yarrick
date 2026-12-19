@@ -56,6 +56,17 @@
    "order": 5,
    "phase": "",
    "title": "Sous la cloche"
+  },
+  {
+   "id": "p06",
+   "code": "P06",
+   "date": "2026-12-19",
+   "desc": "Post Instagram 4:5 (1080 × 1350).",
+   "full": "photos/P06.jpg?v=20261219pro",
+   "order": 6,
+   "phase": "",
+   "thumb": "photos/P06-mini.jpg?v=20261219pro",
+   "title": "Post Instagram"
   }
  ],
  "advice": [],
