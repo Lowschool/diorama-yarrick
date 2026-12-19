@@ -7,176 +7,193 @@
    "code": "P01",
    "date": "2026-12-19",
    "desc": "Épée en os et cape bordeaux.",
-   "full": "photos/P01.jpg",
+   "full": "photos/blightlord-terminators/P01.jpg",
    "order": 1,
    "phase": "Figurine 1",
-   "thumb": "photos/P01-mini.jpg",
-   "title": "Figurine 1 – face"
+   "thumb": "photos/blightlord-terminators/P01-mini.jpg",
+   "title": "Figurine 1 – face",
+   "album": "Blightlord Terminators",
+   "cover": true
   },
   {
    "id": "p02",
    "code": "P02",
    "date": "2026-12-19",
    "desc": "Épée en os et cape bordeaux.",
-   "full": "photos/P02.jpg",
+   "full": "photos/blightlord-terminators/P02.jpg",
    "order": 2,
    "phase": "Figurine 1",
-   "thumb": "photos/P02-mini.jpg",
-   "title": "Figurine 1 – dos"
+   "thumb": "photos/blightlord-terminators/P02-mini.jpg",
+   "title": "Figurine 1 – dos",
+   "album": "Blightlord Terminators"
   },
   {
    "id": "p03",
    "code": "P03",
    "date": "2026-12-19",
    "desc": "Épée en os et cape bordeaux.",
-   "full": "photos/P03.jpg",
+   "full": "photos/blightlord-terminators/P03.jpg",
    "order": 3,
    "phase": "Figurine 1",
-   "thumb": "photos/P03-mini.jpg",
-   "title": "Figurine 1 – profil"
+   "thumb": "photos/blightlord-terminators/P03-mini.jpg",
+   "title": "Figurine 1 – profil",
+   "album": "Blightlord Terminators"
   },
   {
    "id": "p04",
    "code": "P04",
    "date": "2026-12-19",
    "desc": "Hache, épines bleues et cape bordeaux.",
-   "full": "photos/P04.jpg",
+   "full": "photos/blightlord-terminators/P04.jpg",
    "order": 4,
    "phase": "Figurine 2",
-   "thumb": "photos/P04-mini.jpg",
-   "title": "Figurine 2 – face"
+   "thumb": "photos/blightlord-terminators/P04-mini.jpg",
+   "title": "Figurine 2 – face",
+   "album": "Blightlord Terminators"
   },
   {
    "id": "p05",
    "code": "P05",
    "date": "2026-12-19",
    "desc": "Hache, épines bleues et cape bordeaux.",
-   "full": "photos/P05.jpg",
+   "full": "photos/blightlord-terminators/P05.jpg",
    "order": 5,
    "phase": "Figurine 2",
-   "thumb": "photos/P05-mini.jpg",
-   "title": "Figurine 2 – profil"
+   "thumb": "photos/blightlord-terminators/P05-mini.jpg",
+   "title": "Figurine 2 – profil",
+   "album": "Blightlord Terminators"
   },
   {
    "id": "p06",
    "code": "P06",
    "date": "2026-12-19",
    "desc": "Hache, épines bleues et cape bordeaux.",
-   "full": "photos/P06.jpg",
+   "full": "photos/blightlord-terminators/P06.jpg",
    "order": 6,
    "phase": "Figurine 2",
-   "thumb": "photos/P06-mini.jpg",
-   "title": "Figurine 2 – dos"
+   "thumb": "photos/blightlord-terminators/P06-mini.jpg",
+   "title": "Figurine 2 – dos",
+   "album": "Blightlord Terminators"
   },
   {
    "id": "p07",
    "code": "P07",
    "date": "2026-12-19",
    "desc": "Chaîne, gros fusil et chair rose.",
-   "full": "photos/P07.jpg",
+   "full": "photos/blightlord-terminators/P07.jpg",
    "order": 7,
    "phase": "Figurine 3",
-   "thumb": "photos/P07-mini.jpg",
-   "title": "Figurine 3 – face"
+   "thumb": "photos/blightlord-terminators/P07-mini.jpg",
+   "title": "Figurine 3 – face",
+   "album": "Blightlord Terminators"
   },
   {
    "id": "p08",
    "code": "P08",
    "date": "2026-12-19",
    "desc": "Chaîne, gros fusil et chair rose.",
-   "full": "photos/P08.jpg",
+   "full": "photos/blightlord-terminators/P08.jpg",
    "order": 8,
    "phase": "Figurine 3",
-   "thumb": "photos/P08-mini.jpg",
-   "title": "Figurine 3 – dos"
+   "thumb": "photos/blightlord-terminators/P08-mini.jpg",
+   "title": "Figurine 3 – dos",
+   "album": "Blightlord Terminators"
   },
   {
    "id": "p09",
    "code": "P09",
    "date": "2026-12-19",
    "desc": "Chaîne, gros fusil et chair rose.",
-   "full": "photos/P09.jpg",
+   "full": "photos/blightlord-terminators/P09.jpg",
    "order": 9,
    "phase": "Figurine 3",
-   "thumb": "photos/P09-mini.jpg",
-   "title": "Figurine 3 – profil"
+   "thumb": "photos/blightlord-terminators/P09-mini.jpg",
+   "title": "Figurine 3 – profil",
+   "album": "Blightlord Terminators"
   },
   {
    "id": "p10",
    "code": "P10",
    "date": "2026-12-19",
    "desc": "Cornes dorées, cape bordeaux et lame.",
-   "full": "photos/P10.jpg",
+   "full": "photos/blightlord-terminators/P10.jpg",
    "order": 10,
    "phase": "Figurine 4",
-   "thumb": "photos/P10-mini.jpg",
-   "title": "Figurine 4 – face"
+   "thumb": "photos/blightlord-terminators/P10-mini.jpg",
+   "title": "Figurine 4 – face",
+   "album": "Blightlord Terminators"
   },
   {
    "id": "p11",
    "code": "P11",
    "date": "2026-12-19",
    "desc": "Cornes dorées, cape bordeaux et lame.",
-   "full": "photos/P11.jpg",
+   "full": "photos/blightlord-terminators/P11.jpg",
    "order": 11,
    "phase": "Figurine 4",
-   "thumb": "photos/P11-mini.jpg",
-   "title": "Figurine 4 – dos"
+   "thumb": "photos/blightlord-terminators/P11-mini.jpg",
+   "title": "Figurine 4 – dos",
+   "album": "Blightlord Terminators"
   },
   {
    "id": "p12",
    "code": "P12",
    "date": "2026-12-19",
    "desc": "Cornes dorées, cape bordeaux et lame.",
-   "full": "photos/P12.jpg",
+   "full": "photos/blightlord-terminators/P12.jpg",
    "order": 12,
    "phase": "Figurine 4",
-   "thumb": "photos/P12-mini.jpg",
-   "title": "Figurine 4 – profil"
+   "thumb": "photos/blightlord-terminators/P12-mini.jpg",
+   "title": "Figurine 4 – profil",
+   "album": "Blightlord Terminators"
   },
   {
    "id": "p13",
    "code": "P13",
    "date": "2026-12-19",
    "desc": "Chair violette et gros fusil.",
-   "full": "photos/P13.jpg",
+   "full": "photos/blightlord-terminators/P13.jpg",
    "order": 13,
    "phase": "Figurine 5",
-   "thumb": "photos/P13-mini.jpg",
-   "title": "Figurine 5 – face"
+   "thumb": "photos/blightlord-terminators/P13-mini.jpg",
+   "title": "Figurine 5 – face",
+   "album": "Blightlord Terminators"
   },
   {
    "id": "p14",
    "code": "P14",
    "date": "2026-12-19",
    "desc": "Chair violette et gros fusil.",
-   "full": "photos/P14.jpg",
+   "full": "photos/blightlord-terminators/P14.jpg",
    "order": 14,
    "phase": "Figurine 5",
-   "thumb": "photos/P14-mini.jpg",
-   "title": "Figurine 5 – dos"
+   "thumb": "photos/blightlord-terminators/P14-mini.jpg",
+   "title": "Figurine 5 – dos",
+   "album": "Blightlord Terminators"
   },
   {
    "id": "p15",
    "code": "P15",
    "date": "2026-12-19",
    "desc": "Chair violette et gros fusil.",
-   "full": "photos/P15.jpg",
+   "full": "photos/blightlord-terminators/P15.jpg",
    "order": 15,
    "phase": "Figurine 5",
-   "thumb": "photos/P15-mini.jpg",
-   "title": "Figurine 5 – profil"
+   "thumb": "photos/blightlord-terminators/P15-mini.jpg",
+   "title": "Figurine 5 – profil",
+   "album": "Blightlord Terminators"
   },
   {
    "id": "p16",
    "code": "P16",
    "date": "2026-12-19",
    "desc": "Photo de groupe des cinq figurines terminées.",
-   "full": "photos/P16.jpg",
+   "full": "photos/blightlord-terminators/P16.jpg",
    "order": 16,
    "phase": "Groupe",
-   "thumb": "photos/P16-mini.jpg",
-   "title": "Les 5 figurines"
+   "thumb": "photos/blightlord-terminators/P16-mini.jpg",
+   "title": "Les 5 figurines",
+   "album": "Blightlord Terminators"
   }
  ],
  "advice": [],

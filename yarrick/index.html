@@ -70,6 +70,9 @@ h2{font:700 21px var(--font-display);margin:28px 0 12px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px}
 .shot{position:relative;padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface);display:block;width:100%;padding-top:133%}
 .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.album .aname{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 10px;background:linear-gradient(transparent,rgba(10,12,13,.85));color:#f2efe8;text-align:left;display:flex;flex-direction:column;gap:2px}
+.album .aname strong{font:600 17px/1.2 var(--font-display)}.album .aname small{font-size:14px;opacity:.85}
+.crumb{display:flex;align-items:center;gap:12px;margin-bottom:12px;font-size:18px}
 .shot .tag{position:absolute;left:8px;bottom:8px;background:rgba(10,12,13,.78);color:#f2efe8;font:600 14px var(--font-display);padding:3px 9px;border-radius:6px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px}
 .card h3{font:600 19px/1.3 var(--font-body);margin:0 0 6px}
@@ -141,7 +144,7 @@ var TABS = [{id:"taches",label:"À faire"},{id:"recettes",label:"Recettes"},{id:
 var STATUS = {todo:"À faire",doing:"En cours",done:"Fait"};
 var NEXT = {todo:"doing",doing:"done",done:"todo"};
 var ZONES = [["Terrain","#9a7b4f"],["Roche du bas","#6b6e73"],["Figurines","#5b8a3c"],["Décor","#d2642a"],["Général","#87909a"]];
-var tab = "taches", phase = "all", lbIndex = 0, saved = {};
+var tab = "taches", phase = "all", album = null, lbIndex = 0, saved = {};
 try { saved = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { saved = {}; }
 function applySaved() { DATA.tasks.forEach(function (t) { var s = saved[t.id]; if (s && STATUS[s.status]) { t.status = s.status; t.doneAt = s.doneAt || null; } }); }
 
@@ -215,15 +218,33 @@ function viewTasks() {
     h("div", {class: "tools"}, h("button", {type: "button", onclick: copySummary}, "Copier l'état des tâches"), "Tes coches sont enregistrées sur cet appareil.")
   ];
 }
-function photoList() {
-  var l = DATA.photos.slice().sort(function (a, b) { return (a.code || "").localeCompare(b.code || ""); });
+function photoList() {  var l = DATA.photos.slice().sort(function (a, b) { return (a.code || "").localeCompare(b.code || ""); });
+  if (albumNames().length) l = l.filter(function (p) { return (p.album || "") === album; });
   return phase === "all" ? l : l.filter(function (p) { return p.phase === phase; });
+}
+function albumNames() {
+  var a = []; DATA.photos.slice().sort(byOrder).forEach(function (p) { if (p.album && a.indexOf(p.album) < 0) a.push(p.album); });
+  return a;
+}
+function viewAlbums(names) {
+  var loose = DATA.photos.filter(function (p) { return !p.album; }).length;
+  return h("div", {class: "grid"}, names.concat(loose ? [""] : []).map(function (n) {
+    var ps = DATA.photos.filter(function (p) { return (p.album || "") === n; }).sort(byOrder);
+    var cover = ps.filter(function (p) { return p.cover; })[0] || ps[ps.length - 1];
+    return h("button", {class: "shot album", type: "button", onclick: function () { album = n; phase = "all"; render(); }},
+      h("img", {src: cover.thumb, alt: "", loading: "lazy"}),
+      h("span", {class: "aname"}, h("strong", {}, n || "Autres photos"), h("small", {}, ps.length + " photo" + (ps.length > 1 ? "s" : ""))));
+  }));
 }
 function viewPhotos() {
   if (!DATA.photos.length) return h("div", {class: "empty"}, h("strong", {class: "etitle"}, "Aucune photo pour l'instant"), "Les photos des étapes viendront ici.");
-  var phases = []; DATA.photos.slice().sort(byOrder).forEach(function (p) { if (p.phase && phases.indexOf(p.phase) < 0) phases.push(p.phase); });
+  var names = albumNames();
+  if (names.length && album === null) return viewAlbums(names);
+  var inAlbum = DATA.photos.filter(function (p) { return !names.length || (p.album || "") === album; });
+  var phases = []; inAlbum.slice().sort(byOrder).forEach(function (p) { if (p.phase && phases.indexOf(p.phase) < 0) phases.push(p.phase); });
   return [
-    h("div", {class: "chips"}, ["all"].concat(phases).map(function (p) { return h("button", {class: "chip", type: "button", "aria-pressed": String(phase === p), onclick: function () { phase = p; render(); }}, p === "all" ? "Toutes (" + DATA.photos.length + ")" : p); })),
+    names.length ? h("div", {class: "crumb"}, h("button", {class: "chip", type: "button", onclick: function () { album = null; phase = "all"; render(); }}, "‹ Dossiers"), h("strong", {}, album || "Autres photos")) : null,
+    h("div", {class: "chips"}, ["all"].concat(phases).map(function (p) { return h("button", {class: "chip", type: "button", "aria-pressed": String(phase === p), onclick: function () { phase = p; render(); }}, p === "all" ? "Toutes (" + inAlbum.length + ")" : p); })),
     h("div", {class: "grid"}, photoList().map(function (p, i) { return h("button", {class: "shot", type: "button", onclick: function () { openLb(i); }}, h("img", {src: p.thumb, alt: p.title || "", loading: "lazy"}), h("span", {class: "tag"}, p.code)); }))
   ];
 }
