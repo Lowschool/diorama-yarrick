@@ -254,6 +254,66 @@
    "thumb": "photos/blightlord-terminators/P21-mini.jpg",
    "title": "Figurine 5 – trois vues",
    "album": "Blightlord Terminators"
+  },
+  {
+   "id": "p22",
+   "code": "P22",
+   "date": "2026-12-19",
+   "desc": "Post Instagram 4:5 (1080 × 1350) de la figurine 1 : face en grand, deux autres vues en dessous.",
+   "full": "photos/blightlord-terminators/P22.jpg",
+   "order": 22,
+   "phase": "Figurine 1",
+   "thumb": "photos/blightlord-terminators/P22-mini.jpg",
+   "title": "Figurine 1 – post Instagram",
+   "album": "Blightlord Terminators"
+  },
+  {
+   "id": "p23",
+   "code": "P23",
+   "date": "2026-12-19",
+   "desc": "Post Instagram 4:5 (1080 × 1350) de la figurine 2 : face en grand, deux autres vues en dessous.",
+   "full": "photos/blightlord-terminators/P23.jpg",
+   "order": 23,
+   "phase": "Figurine 2",
+   "thumb": "photos/blightlord-terminators/P23-mini.jpg",
+   "title": "Figurine 2 – post Instagram",
+   "album": "Blightlord Terminators"
+  },
+  {
+   "id": "p24",
+   "code": "P24",
+   "date": "2026-12-19",
+   "desc": "Post Instagram 4:5 (1080 × 1350) de la figurine 3 : face en grand, deux autres vues en dessous.",
+   "full": "photos/blightlord-terminators/P24.jpg",
+   "order": 24,
+   "phase": "Figurine 3",
+   "thumb": "photos/blightlord-terminators/P24-mini.jpg",
+   "title": "Figurine 3 – post Instagram",
+   "album": "Blightlord Terminators"
+  },
+  {
+   "id": "p25",
+   "code": "P25",
+   "date": "2026-12-19",
+   "desc": "Post Instagram 4:5 (1080 × 1350) de la figurine 4 : face en grand, deux autres vues en dessous.",
+   "full": "photos/blightlord-terminators/P25.jpg",
+   "order": 25,
+   "phase": "Figurine 4",
+   "thumb": "photos/blightlord-terminators/P25-mini.jpg",
+   "title": "Figurine 4 – post Instagram",
+   "album": "Blightlord Terminators"
+  },
+  {
+   "id": "p26",
+   "code": "P26",
+   "date": "2026-12-19",
+   "desc": "Post Instagram 4:5 (1080 × 1350) de la figurine 5 : face en grand, deux autres vues en dessous.",
+   "full": "photos/blightlord-terminators/P26.jpg",
+   "order": 26,
+   "phase": "Figurine 5",
+   "thumb": "photos/blightlord-terminators/P26-mini.jpg",
+   "title": "Figurine 5 – post Instagram",
+   "album": "Blightlord Terminators"
   }
  ],
  "advice": [],
