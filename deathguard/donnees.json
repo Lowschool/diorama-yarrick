@@ -1,5 +1,61 @@
 {
- "tasks": [],
+ "tasks": [
+  {
+   "id": "t01",
+   "category": "Peinture figurines",
+   "doneAt": null,
+   "notes": "",
+   "order": 1,
+   "origin": "Demande de Skw (19/12)",
+   "status": "todo",
+   "title": "Peindre Mortarion",
+   "zone": "Figurines"
+  },
+  {
+   "id": "t02",
+   "category": "Peinture figurines",
+   "doneAt": null,
+   "notes": "",
+   "order": 2,
+   "origin": "Demande de Skw (19/12)",
+   "status": "todo",
+   "title": "Peindre Typhus",
+   "zone": "Figurines"
+  },
+  {
+   "id": "t03",
+   "category": "Peinture figurines",
+   "doneAt": null,
+   "notes": "",
+   "order": 3,
+   "origin": "Demande de Skw (19/12)",
+   "status": "todo",
+   "title": "Peindre le Lord of Virulence",
+   "zone": "Figurines"
+  },
+  {
+   "id": "t04",
+   "category": "Peinture figurines",
+   "doneAt": null,
+   "notes": "",
+   "order": 4,
+   "origin": "Demande de Skw (19/12)",
+   "status": "todo",
+   "title": "Peindre les Deathshroud Bodyguard",
+   "zone": "Figurines"
+  },
+  {
+   "id": "t05",
+   "category": "Peinture figurines",
+   "doneAt": null,
+   "notes": "",
+   "order": 5,
+   "origin": "Demande de Skw (19/12)",
+   "status": "todo",
+   "title": "Peindre les Plague Marines",
+   "zone": "Figurines"
+  }
+ ],
  "recipes": [],
  "photos": [
   {
