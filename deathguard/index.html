@@ -1,5 +1,8 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8">
+<html lang="fr"><head>
+<!-- maj-auto --><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+<script>window.SITE_V="202612192001";fetch("../version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){if(j.v&&j.v!==window.SITE_V){var u=new URL(location.href);if(u.searchParams.get("v")!==j.v){u.searchParams.set("v",j.v);location.replace(u.toString());}}}).catch(function(){});</script><!-- /maj-auto -->
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>Death Guard</title>
@@ -118,12 +121,12 @@ h2{font:700 21px var(--font-display);margin:28px 0 12px}
 #lb .close{min-height:48px;min-width:48px;border-radius:10px;border:1px solid #555;background:transparent;color:#fff;padding:0 16px}
 #toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:12px 18px;border-radius:10px;z-index:40;max-width:90vw}
 @media (max-width:560px){h1{font-size:25px}nav button{font-size:15px}nav small{display:none}}
-@font-face{font-family:"UnifrakturCook";src:url("../polices/unifrakturcook-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"UnifrakturCook";src:url("../polices/unifrakturcook-latin-700-normal.woff2?v=202612192001") format("woff2");font-weight:700;font-display:swap}
 .top h1{font-family:"UnifrakturCook",serif!important;font-weight:700!important;font-size:38px!important}
-@font-face{font-family:"IM Fell English";src:url("../polices/im-fell-english-latin-400-normal.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"IM Fell English";src:url("../polices/im-fell-english-latin-400-normal.woff2?v=202612192001") format("woff2");font-display:swap}
 .top .sub{font-family:"IM Fell English",serif!important;font-size:19px!important}
 /* Habillage velours encadré or (comme l'accueil) */
-@font-face{font-family:"IM Fell English";src:url("../polices/im-fell-english-latin-400-normal.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"IM Fell English";src:url("../polices/im-fell-english-latin-400-normal.woff2?v=202612192001") format("woff2");font-display:swap}
 body{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(circle at 15% 8%,rgba(255,200,160,.35),rgba(255,160,120,.10) 25%,transparent 50%),radial-gradient(ellipse 110% 100% at 30% 20%,transparent 45%,rgba(0,0,0,.65) 100%),linear-gradient(150deg,#8e2a1c,#4e0d0a 60%,#1a0202);background-color:#4e0d0a;background-attachment:fixed;min-height:100vh}
 html{box-shadow:inset 0 0 0 10px #3a0806,inset 0 0 0 12px #e0b53e,inset 0 0 0 14px #3a0806;min-height:100%}
 header{background:rgba(58,10,7,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid #e0b53e;margin:0 calc(-50vw + 50% + 14px);padding-left:calc(50vw - 50% - 14px);padding-right:calc(50vw - 50% - 14px)}
@@ -149,7 +152,7 @@ html{box-shadow:inset 0 0 0 5px #3a0806,inset 0 0 0 6px #e0b53e,inset 0 0 0 7px 
 .top h1{font-size:32px!important}
 }
 /* Bannière (comme l'accueil) */
-@font-face{font-family:"Cardo";src:url("../polices/cardo-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Cardo";src:url("../polices/cardo-latin-700-normal.woff2?v=202612192001") format("woff2");font-weight:700;font-display:swap}
 .top{display:block!important;text-align:center}
 .top h1{font-size:44px!important;margin:0}
 .bandeau{margin:8px auto 4px;max-width:760px;padding:6px 12px;background:linear-gradient(90deg,transparent,rgba(25,3,2,.8) 15%,rgba(25,3,2,.8) 85%,transparent);border-top:1.5px solid #e0b53e;border-bottom:1.5px solid #e0b53e;display:flex;align-items:center;justify-content:center;gap:14px}
@@ -158,7 +161,7 @@ html{box-shadow:inset 0 0 0 5px #3a0806,inset 0 0 0 6px #e0b53e,inset 0 0 0 7px 
 @media (max-width:600px){.top h1{font-size:32px!important}.bandeau .sub{font-size:17px!important}.bandeau svg{display:none}}
 /* Titre gravé en relief (variante 7) */
 .top h1{color:#ffd96b!important;-webkit-text-stroke:0!important;text-shadow:2.0px 0.0px 0 #1a0202,1.9px 0.5px 0 #1a0202,1.7px 1.0px 0 #1a0202,1.4px 1.4px 0 #1a0202,1.0px 1.7px 0 #1a0202,0.5px 1.9px 0 #1a0202,0.0px 2.0px 0 #1a0202,-0.5px 1.9px 0 #1a0202,-1.0px 1.7px 0 #1a0202,-1.4px 1.4px 0 #1a0202,-1.7px 1.0px 0 #1a0202,-1.9px 0.5px 0 #1a0202,-2.0px 0.0px 0 #1a0202,-1.9px -0.5px 0 #1a0202,-1.7px -1.0px 0 #1a0202,-1.4px -1.4px 0 #1a0202,-1.0px -1.7px 0 #1a0202,-0.5px -1.9px 0 #1a0202,-0.0px -2.0px 0 #1a0202,0.5px -1.9px 0 #1a0202,1.0px -1.7px 0 #1a0202,1.4px -1.4px 0 #1a0202,1.7px -1.0px 0 #1a0202,1.9px -0.5px 0 #1a0202,-1px -1px 0 #fff6d0,0 6px 10px rgba(0,0,0,.8)!important}
-</style><style>/* sous-titres Fondamento */@font-face{font-family:"Fondamento";src:url("../polices/fondamento-latin-400-normal.woff2") format("woff2");font-display:swap}.bandeau .sub,.top .sub,.sub{font:400 27px/1.25 "Fondamento",serif!important}.info p,.back{font-family:"Fondamento",serif!important}@media (max-width:600px){.bandeau .sub,.top .sub,.sub{font-size:18px!important}}</style>
+</style><style>/* sous-titres Fondamento */@font-face{font-family:"Fondamento";src:url("../polices/fondamento-latin-400-normal.woff2?v=202612192001") format("woff2");font-display:swap}.bandeau .sub,.top .sub,.sub{font:400 27px/1.25 "Fondamento",serif!important}.info p,.back{font-family:"Fondamento",serif!important}@media (max-width:600px){.bandeau .sub,.top .sub,.sub{font-size:18px!important}}</style>
 </head><body>
 <div class="wrap">
   <header>
