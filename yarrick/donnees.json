@@ -736,27 +736,6 @@
  ],
  "recipes": [
   {
-   "id": "r01",
-   "title": "Fiche test",
-   "category": "Test",
-   "order": 1,
-   "intro": "Fiche d'essai avec trois peintures tirées au hasard.",
-   "steps": [
-    {
-     "ref": "72.044",
-     "text": "En premier, j'utilise la couleur Dark Fleshtone."
-    },
-    {
-     "ref": "72.009",
-     "text": "En deuxième, j'utilise la couleur Hot Orange."
-    },
-    {
-     "ref": "72.045",
-     "text": "En troisième, j'utilise la couleur Charred Brown."
-    }
-   ]
-  },
-  {
    "id": "r02",
    "title": "Terrain",
    "category": "Terrain",
