@@ -755,6 +755,31 @@
      "text": "En troisième, j'utilise la couleur Charred Brown."
     }
    ]
+  },
+  {
+   "id": "r02",
+   "title": "Terrain",
+   "category": "Terrain",
+   "order": 2,
+   "intro": "Peintures du terrain, dans l’ordre (liste à compléter).",
+   "steps": [
+    {
+     "ref": "72.062",
+     "text": ""
+    },
+    {
+     "ref": "72.061",
+     "text": ""
+    },
+    {
+     "ref": "72.063",
+     "text": ""
+    },
+    {
+     "ref": "72.004",
+     "text": ""
+    }
+   ]
   }
  ]
 }

@@ -87,6 +87,8 @@ h2{font:700 21px var(--font-display);margin:28px 0 12px}
 .msec.open .mbody{grid-template-rows:1fr}
 .mbody>div{overflow:hidden;min-height:0}
 .minner{padding:4px 18px 20px}
+.rcat{font:500 14px var(--font-body);color:var(--muted)}
+.rsec .rintro{margin:0 0 12px}
 @media (prefers-reduced-motion:reduce){.mbody,.chev{transition:none}}
 .pfams{display:flex;flex-wrap:wrap;gap:12px 6px;align-items:flex-start}
 .pfams>div{width:var(--pw,auto)}
@@ -116,7 +118,7 @@ h2{font:700 21px var(--font-display);margin:28px 0 12px}
 <div class="wrap">
   <header>
     <a class="back" href="../">‹ Mes projets</a>
-    <div class="top"><h1>Diorama Yarrick</h1><div class="sub">Death Korps de Krieg contre Orks · cadre IKEA avec LED</div></div>
+    <div class="top"><h1>Diorama Yarrick</h1><div class="sub">Fight for Armageddon</div></div>
     <div class="progress"><div class="bar"><i id="barfill"></i></div><b id="barlabel"></b></div>
     <nav id="tabs" role="tablist"></nav>
   </header>
@@ -231,15 +233,23 @@ function recipeCard(r) {
     return h("li", {class: "rstep"},
       h("span", {class: "rnum"}, i + 1),
       h("span", {class: "rsw", style: hex ? "background:" + hex : null}),
-      h("div", {class: "rtxt"}, h("div", {}, s.text || ""), p ? h("div", {class: "rpaint"}, p.ref + " · " + p.name + (p.brand ? " · " + p.brand : "")) : null));
+      h("div", {class: "rtxt"}, h("div", {}, s.text || (p ? p.name : s.ref)), p ? h("div", {class: "rpaint"}, s.text ? p.ref + " · " + p.name + (p.brand ? " · " + p.brand : "") : [p.ref, p.brand].filter(Boolean).join(" · ")) : null));
   });
-  return h("div", {class: "card rcard"}, r.category ? h("div", {class: "meta"}, r.category) : null, h("h3", {}, r.title || ""),
-    r.intro ? h("p", {class: "rintro"}, r.intro) : null, steps.length ? h("ol", {class: "rsteps"}, steps) : null, r.body ? h("p", {}, r.body) : null);
+  var key = "recette:" + r.id, open = !!openSecs[key];
+  var sec = h("section", {class: "msec rsec" + (open ? " open" : "")});
+  var head = h("button", {type: "button", class: "mhead", "aria-expanded": String(open), onclick: function () {
+    openSecs[key] = !openSecs[key]; sec.className = "msec rsec" + (openSecs[key] ? " open" : ""); head.setAttribute("aria-expanded", String(openSecs[key]));
+    try { localStorage.setItem(OPEN_KEY, JSON.stringify(openSecs)); } catch (e) {}
+  }}, h("span", {}, r.title || ""), h("small", {}, steps.length + (steps.length > 1 ? " peintures" : " peinture")), h("i", {}), r.category ? h("span", {class: "rcat"}, r.category) : null, chevron());
+  sec.appendChild(head);
+  sec.appendChild(h("div", {class: "mbody"}, h("div", {}, h("div", {class: "minner"},
+    r.intro ? h("p", {class: "rintro"}, r.intro) : null, steps.length ? h("ol", {class: "rsteps"}, steps) : null, r.body ? h("p", {}, r.body) : null))));
+  return sec;
 }
 function viewRecipes() {
   var l = (DATA.recipes || []).slice().sort(byOrder);
   if (!l.length) return h("div", {class: "empty"}, h("strong", {class: "etitle"}, "Aucune fiche pour l'instant"), "Ici viendront les recettes : comment le terrain a été fait, les peintures des Orks, des Krieg…");
-  return h("div", {class: "cols"}, l.map(recipeCard));
+  return l.map(recipeCard);
 }
 function viewAdvice() {
   var l = DATA.advice.slice().sort(byOrder), cats = [];
