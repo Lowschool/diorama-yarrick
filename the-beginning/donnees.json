@@ -82,9 +82,11 @@
   },
   {
    "id": "peinture-acrylique",
-   "name": "Peinture acrylique de base",
+   "name": "Liquitex Basics Acrylic – tubes 22 ml",
    "order": 20,
-   "section": "Peintures et produits"
+   "section": "Peintures et produits",
+   "usage": "Primary Yellow, Primary Red, Primary Blue, Green Deep Permanent, Mars Black, Titanium White.",
+   "image": "photos/liquitex-basics.jpg"
   },
   {
    "id": "mousse-deco",
