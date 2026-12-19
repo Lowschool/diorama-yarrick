@@ -24,9 +24,12 @@ h1{font:700 32px/1.1 var(--font-display);margin:0 0 4px}
 .bar{flex:1;height:8px;border-radius:4px;background:var(--surface-2);overflow:hidden}
 .bar i{display:block;height:100%;background:var(--accent)}
 .empty{border:1px dashed var(--line);border-radius:12px;padding:28px 20px;color:var(--muted)}
-@font-face{font-family:"UnifrakturMaguntia";src:url("polices/unifrakturmaguntia-latin-400-normal.woff2") format("woff2");font-display:swap}
-h1.titre{font:400 46px/1.05 "UnifrakturMaguntia",serif;margin:0 0 6px;letter-spacing:.5px}
+@font-face{font-family:"UnifrakturCook";src:url("polices/unifrakturcook-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+h1.titre{font:700 46px/1.1 "UnifrakturCook",serif;margin:0 0 6px;letter-spacing:.5px;color:#f3e3c0;text-shadow:0 2px 6px rgba(0,0,0,.45)}
 @media (max-width:560px){h1.titre{font-size:34px}}
+body{min-height:100vh;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(ellipse 90% 70% at 25% 15%,rgba(255,170,140,.16),transparent 60%),radial-gradient(ellipse 80% 60% at 85% 90%,rgba(0,0,0,.35),transparent 65%),linear-gradient(160deg,#7c1d16 0%,#6a1510 45%,#4f0e0b 100%);background-color:#6a1510;background-attachment:fixed}
+.sub{color:#e2c9a8}
+.empty{color:#e2c9a8;border-color:rgba(243,227,192,.35)}
 </style></head><body>
 <div class="wrap">
   <h1 class="titre">L’Ouvroir de l’Estoffeur</h1>
