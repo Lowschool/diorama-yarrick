@@ -226,7 +226,7 @@ function renderHeader() {
   if ($("barlabel")) $("barlabel").textContent = done + " / " + total + " tâches faites";
   var counts = {taches: total - done, recettes: (DATA.recipes || []).length, photos: DATA.photos.length, conseils: DATA.advice.length, materiaux: DATA.materials.length};
   var nav = $("tabs"); nav.innerHTML = "";
-  TABS.forEach(function (t) { nav.appendChild(h("button", {type:"button", role:"tab", "aria-selected": String(tab === t.id), onclick: function () { location.hash = t.id; }}, t.label, h("small", {}, counts[t.id]))); });
+  TABS.forEach(function (t) { nav.appendChild(h("button", {type:"button", role:"tab", "aria-selected": String(tab === t.id), onclick: function () { history.replaceState(history.state, "", "#" + t.id); route(); }}, t.label, h("small", {}, counts[t.id]))); });
 }
 function checkSvg() {
   var s = document.createElementNS("http://www.w3.org/2000/svg", "svg"); s.setAttribute("viewBox", "0 0 24 24");
@@ -414,4 +414,16 @@ tab = TABS.some(function (t) { return t.id === location.hash.replace("#", ""); }
 load();
 </script>
 <!-- fleurons --><style>.bandeau{max-width:900px!important}.bandeau .sub{text-wrap:balance}</style><script>(function(){function fit(){document.querySelectorAll(".bandeau .sub").forEach(function(e){e.style.width="";var r=document.createRange();r.selectNodeContents(e);var w=0;Array.prototype.forEach.call(r.getClientRects(),function(x){w=Math.max(w,x.width)});if(w)e.style.width=Math.ceil(w+2)+"px";});}window.addEventListener("load",fit);window.addEventListener("resize",fit);if(document.fonts)document.fonts.ready.then(fit);new MutationObserver(fit).observe(document.documentElement,{subtree:true,childList:true,characterData:true});})();</script><!-- /fleurons -->
+<!-- nav-arbo --><script>(function(){
+var _open=openLb,_close=closeLb,_r=render,lbP=false,alP=false;
+openLb=function(i){_open(i);if(!lbP){lbP=true;history.pushState({n:"lb"},"");}};
+closeLb=function(){if(lbP){lbP=false;history.back();return;}_close();};$("lbclose").removeEventListener("click",_close);$("lbclose").addEventListener("click",function(){closeLb();});
+render=function(){if(album!==null&&!alP){alP=true;history.pushState({n:"al"},"");}else if(album===null&&alP){alP=false;history.back();}_r();};
+if(!history.state||history.state.n!=="top"){history.replaceState({n:"root"},"");history.pushState({n:"top"},"");}
+window.addEventListener("popstate",function(e){var n=e.state&&e.state.n;
+if(n==="root"){location.replace("../");return;}
+if(!$("lb").hidden){lbP=false;_close();return;}
+if(album!==null){alP=false;album=null;phase="all";_r();return;}});
+var b=document.querySelector("a.back");if(b)b.addEventListener("click",function(ev){ev.preventDefault();location.replace("../");});
+})();</script><!-- /nav-arbo -->
 </body></html>
