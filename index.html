@@ -5,8 +5,8 @@
 <meta name="apple-mobile-web-app-title" content="Atelier">
 <title>L’Ouvroir de l’Estoffeur</title>
 <style>
-:root{--bg:#15181a;--surface:#1e2225;--surface-2:#272c30;--line:#363c41;--fg:#ebe8e1;--muted:#9ca3a8;--accent:#d1a64f;--font-display:"Avenir Next","Helvetica Neue",Arial,sans-serif;--font-body:-apple-system,system-ui,"Segoe UI",sans-serif;color-scheme:dark}
-@media (prefers-color-scheme:light){:root{--bg:#eceeef;--surface:#fff;--surface-2:#e2e5e7;--line:#cdd2d5;--fg:#1a1d1f;--muted:#5b6368;--accent:#8c6410;color-scheme:light}}
+:root{--bg:#15181a;--surface:#1e2225;--surface-2:#272c30;--line:#363c41;--fg:#ebe8e1;--muted:#9ca3a8;--accent:#e6b83a;--font-display:"Avenir Next","Helvetica Neue",Arial,sans-serif;--font-body:-apple-system,system-ui,"Segoe UI",sans-serif;color-scheme:dark}
+@media (prefers-color-scheme:light){:root{--bg:#eceeef;--surface:#fff;--surface-2:#e2e5e7;--line:#cdd2d5;--fg:#1a1d1f;--muted:#5b6368;--accent:#c4931a;color-scheme:light}}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:400 18px/1.45 var(--font-body);padding:calc(24px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 48px max(16px,env(safe-area-inset-left));-webkit-tap-highlight-color:transparent}
 .wrap{max-width:1040px;margin:0 auto}
@@ -40,23 +40,23 @@ h1.titre{text-shadow:0 3px 0 rgba(30,4,2,.55),0 6px 14px rgba(0,0,0,.6)!importan
 h1.titre{color:#fff6e2!important}
 .sub{color:#f4dcb8!important;text-shadow:0 1px 3px rgba(0,0,0,.5)}
 body{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(circle at 15% 8%,rgba(255,200,160,.35),rgba(255,160,120,.10) 25%,transparent 50%),radial-gradient(ellipse 110% 100% at 30% 20%,transparent 45%,rgba(0,0,0,.65) 100%),linear-gradient(150deg,#8e2a1c,#4e0d0a 60%,#1a0202)!important;background-color:#4e0d0a!important;background-attachment:fixed!important}
-html{box-shadow:inset 0 0 0 10px #3a0806,inset 0 0 0 12px #c9a25a,inset 0 0 0 14px #3a0806;min-height:100%}
-h1.titre{color:#f2d58f!important;-webkit-text-stroke:1px #3a0806;paint-order:stroke fill}
+html{box-shadow:inset 0 0 0 10px #3a0806,inset 0 0 0 12px #e0b53e,inset 0 0 0 14px #3a0806;min-height:100%}
+h1.titre{color:#ffd96b!important;-webkit-text-stroke:1px #3a0806;paint-order:stroke fill}
 .sub{color:#f7e3c2!important}
 .info h2{text-shadow:none!important}
-.proj{border:2px solid #c9a25a!important;box-shadow:6px 8px 14px rgba(0,0,0,.55),2px 3px 4px rgba(0,0,0,.35)}
+.proj{border:2px solid #e0b53e!important;box-shadow:6px 8px 14px rgba(0,0,0,.55),2px 3px 4px rgba(0,0,0,.35)}
 /* Bannière */
 @font-face{font-family:"Cardo";src:url("polices/cardo-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
 h1.titre{text-align:center;font-size:58px;margin:14px 0 0}
-.bandeau{margin:16px auto 30px;max-width:900px;padding:9px 12px;background:linear-gradient(90deg,transparent,rgba(25,3,2,.8) 15%,rgba(25,3,2,.8) 85%,transparent);border-top:1.5px solid #c9a25a;border-bottom:1.5px solid #c9a25a;display:flex;align-items:center;justify-content:center;gap:14px}
-.bandeau .sub{font:700 26px/1.2 "Cardo",serif!important;color:#fff3dc!important;margin:0;text-shadow:none!important;text-align:center}
+.bandeau{margin:16px auto 30px;max-width:900px;padding:9px 12px;background:linear-gradient(90deg,transparent,rgba(25,3,2,.8) 15%,rgba(25,3,2,.8) 85%,transparent);border-top:1.5px solid #e0b53e;border-bottom:1.5px solid #e0b53e;display:flex;align-items:center;justify-content:center;gap:14px}
+.bandeau .sub{font:700 26px/1.2 "Cardo",serif!important;color:#ffeeb8!important;margin:0;text-shadow:none!important;text-align:center}
 .bandeau svg{flex:none}
 @media (max-width:560px){h1.titre{font-size:38px}.bandeau .sub{font-size:19px!important}.bandeau svg{display:none}}
-@media (max-width:600px){html{box-shadow:inset 0 0 0 5px #3a0806,inset 0 0 0 6px #c9a25a,inset 0 0 0 7px #3a0806}}
+@media (max-width:600px){html{box-shadow:inset 0 0 0 5px #3a0806,inset 0 0 0 6px #e0b53e,inset 0 0 0 7px #3a0806}}
 </style></head><body>
 <div class="wrap">
   <h1 class="titre">L’Ouvroir de l’Estoffeur</h1>
-  <div class="bandeau"><svg width="40" height="20" viewBox="0 0 40 20" aria-hidden="true"><path d="M20 2 L26 10 L20 18 L14 10Z" fill="#c9a25a"/><circle cx="6" cy="10" r="2.5" fill="#c9a25a"/><circle cx="34" cy="10" r="2.5" fill="#c9a25a"/></svg><span class="sub">Céans se façonnent légendes en miniature</span><svg width="40" height="20" viewBox="0 0 40 20" aria-hidden="true"><path d="M20 2 L26 10 L20 18 L14 10Z" fill="#c9a25a"/><circle cx="6" cy="10" r="2.5" fill="#c9a25a"/><circle cx="34" cy="10" r="2.5" fill="#c9a25a"/></svg></div>
+  <div class="bandeau"><svg width="40" height="20" viewBox="0 0 40 20" aria-hidden="true"><path d="M20 2 L26 10 L20 18 L14 10Z" fill="#e0b53e"/><circle cx="6" cy="10" r="2.5" fill="#e0b53e"/><circle cx="34" cy="10" r="2.5" fill="#e0b53e"/></svg><span class="sub">Céans se façonnent légendes en miniature</span><svg width="40" height="20" viewBox="0 0 40 20" aria-hidden="true"><path d="M20 2 L26 10 L20 18 L14 10Z" fill="#e0b53e"/><circle cx="6" cy="10" r="2.5" fill="#e0b53e"/><circle cx="34" cy="10" r="2.5" fill="#e0b53e"/></svg></div>
   <p><a href="carnet/carnet-georges.pdf" style="display:inline-block;padding:12px 18px;border-radius:10px;background:var(--accent);color:#111;font-weight:600;text-decoration:none">Carnet de Georges (PDF)</a></p>
   <div class="grid" id="grid"></div>
 </div>
