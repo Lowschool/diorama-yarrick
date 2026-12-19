@@ -1,0 +1,63 @@
+{
+ "tasks": [],
+ "recipes": [],
+ "photos": [
+  {
+   "id": "p01",
+   "code": "P01",
+   "date": "2026-12-19",
+   "desc": "",
+   "full": "photos/P01.jpg",
+   "thumb": "photos/P01-mini.jpg",
+   "order": 1,
+   "phase": "",
+   "title": "Vue de face"
+  },
+  {
+   "id": "p02",
+   "code": "P02",
+   "date": "2026-12-19",
+   "desc": "",
+   "full": "photos/P02.jpg",
+   "thumb": "photos/P02-mini.jpg",
+   "order": 2,
+   "phase": "",
+   "title": "Vue de trois quarts"
+  },
+  {
+   "id": "p03",
+   "code": "P03",
+   "date": "2026-12-19",
+   "desc": "",
+   "full": "photos/P03.jpg",
+   "thumb": "photos/P03-mini.jpg",
+   "order": 3,
+   "phase": "",
+   "title": "Gros plan"
+  },
+  {
+   "id": "p04",
+   "code": "P04",
+   "date": "2026-12-19",
+   "desc": "",
+   "full": "photos/P04.jpg",
+   "thumb": "photos/P04-mini.jpg",
+   "order": 4,
+   "phase": "",
+   "title": "Vue d'ensemble"
+  },
+  {
+   "id": "p05",
+   "code": "P05",
+   "date": "2026-12-19",
+   "desc": "",
+   "full": "photos/P05.jpg",
+   "thumb": "photos/P05-mini.jpg",
+   "order": 5,
+   "phase": "",
+   "title": "Sous la cloche"
+  }
+ ],
+ "advice": [],
+ "materials": []
+}

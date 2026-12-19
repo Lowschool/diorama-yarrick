@@ -15,5 +15,14 @@
   "dossier": "deathguard/",
   "statut": "À démarrer",
   "cleCoches": "death-guard-etat-v1"
+ },
+ {
+  "id": "the-beginning",
+  "titre": "The Beginning",
+  "sousTitre": "",
+  "dossier": "the-beginning/",
+  "couverture": "the-beginning/photos/P05-mini.jpg",
+  "statut": "Terminé",
+  "cleCoches": "the-beginning-etat-v1"
  }
 ]
