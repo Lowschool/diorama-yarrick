@@ -59,5 +59,26 @@
   }
  ],
  "advice": [],
- "materials": []
+ "materials": [
+  {
+   "id": "kit-starter-9e",
+   "name": "Starter Pack de la 9e édition",
+   "usage": "Space Marines : Assault Intercessors + Paints Set (Warhammer 40,000).",
+   "image": "photos/starter-pack-9e.jpg",
+   "order": 1,
+   "section": "Boîtes et kits"
+  },
+  {
+   "id": "mousse-fleurs",
+   "name": "Mousse à fleurs",
+   "order": 10,
+   "section": "Décor et terrain"
+  },
+  {
+   "id": "spaghetti",
+   "name": "Spaghetti",
+   "order": 11,
+   "section": "Décor et terrain"
+  }
+ ]
 }
