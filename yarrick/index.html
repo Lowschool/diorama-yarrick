@@ -220,6 +220,7 @@ function photoList() {
   return phase === "all" ? l : l.filter(function (p) { return p.phase === phase; });
 }
 function viewPhotos() {
+  if (!DATA.photos.length) return h("div", {class: "empty"}, h("strong", {class: "etitle"}, "Aucune photo pour l'instant"), "Les photos des étapes viendront ici.");
   var phases = []; DATA.photos.slice().sort(byOrder).forEach(function (p) { if (p.phase && phases.indexOf(p.phase) < 0) phases.push(p.phase); });
   return [
     h("div", {class: "chips"}, ["all"].concat(phases).map(function (p) { return h("button", {class: "chip", type: "button", "aria-pressed": String(phase === p), onclick: function () { phase = p; render(); }}, p === "all" ? "Toutes (" + DATA.photos.length + ")" : p); })),
@@ -252,6 +253,7 @@ function viewRecipes() {
   return l.map(recipeCard);
 }
 function viewAdvice() {
+  if (!DATA.advice.length) return h("div", {class: "empty"}, h("strong", {class: "etitle"}, "Aucun conseil pour l'instant"), "Les conseils et leçons apprises viendront ici.");
   var l = DATA.advice.slice().sort(byOrder), cats = [];
   l.forEach(function (a) { var c = a.category || "Divers"; if (cats.indexOf(c) < 0) cats.push(c); });
   return cats.map(function (c) { return [h("h2", {}, c), h("div", {class: "cols"}, l.filter(function (a) { return (a.category || "Divers") === c; }).map(function (a) {
@@ -285,6 +287,7 @@ function sizePaints() {
   }
 }
 function viewMaterials() {
+  if (!DATA.materials.length) return h("div", {class: "empty"}, h("strong", {class: "etitle"}, "Aucun matériau pour l'instant"), "Les peintures et matériaux utilisés viendront ici.");
   var l = DATA.materials.slice().sort(byOrder), sections = [];
   l.forEach(function (m) { var s = m.section || "Autres"; if (sections.indexOf(s) < 0) sections.push(s); });
   return sections.map(function (s) {

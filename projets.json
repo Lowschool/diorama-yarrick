@@ -7,5 +7,13 @@
   "couverture": "yarrick/photos/P22-mini.jpg",
   "statut": "En cours",
   "cleCoches": "diorama-yarrick-etat-v1"
+ },
+ {
+  "id": "deathguard",
+  "titre": "Death Guard",
+  "sousTitre": "Armée Warhammer 40K",
+  "dossier": "deathguard/",
+  "statut": "À démarrer",
+  "cleCoches": "death-guard-etat-v1"
  }
 ]
