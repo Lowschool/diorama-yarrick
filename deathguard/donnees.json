@@ -194,6 +194,18 @@
    "thumb": "photos/blightlord-terminators/P16-mini.jpg",
    "title": "Les 5 figurines",
    "album": "Blightlord Terminators"
+  },
+  {
+   "id": "p17",
+   "code": "P17",
+   "date": "2026-12-19",
+   "desc": "Les trois vues de la figurine 1 réunies : face, dos, profil.",
+   "full": "photos/blightlord-terminators/P17.jpg",
+   "order": 17,
+   "phase": "Figurine 1",
+   "thumb": "photos/blightlord-terminators/P17-mini.jpg",
+   "title": "Figurine 1 – trois vues",
+   "album": "Blightlord Terminators"
   }
  ],
  "advice": [],
