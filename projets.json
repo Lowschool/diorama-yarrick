@@ -15,5 +15,13 @@
   "dossier": "deathguard/",
   "statut": "À démarrer",
   "cleCoches": "death-guard-etat-v1"
+ },
+ {
+  "id": "trois-premiers",
+  "titre": "Les trois premiers",
+  "sousTitre": "",
+  "dossier": "trois-premiers/",
+  "statut": "À démarrer",
+  "cleCoches": "trois-premiers-etat-v1"
  }
 ]
