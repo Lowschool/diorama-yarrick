@@ -83,7 +83,8 @@
    "id": "mousse-fleurs",
    "name": "Mousse à fleurs",
    "order": 10,
-   "section": "Décor et terrain"
+   "section": "Décor et terrain",
+   "image": "photos/mousse-fleurs.jpg"
   },
   {
    "id": "spaghetti",
