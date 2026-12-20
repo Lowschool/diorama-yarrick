@@ -287,7 +287,7 @@ function viewTasks() {
   return [
     bar,
     blocks.length ? h("div", {class: "zblocs" + (compact ? " compact" : "")}, blocks) : h("div", {class: "zhint"}, "Touche une section pour afficher ses tâches."),
-    h("div", {class: "tools"}, h("button", {type: "button", onclick: copySummary}, "Copier l'état des tâches"), "Tes coches sont enregistrées sur cet appareil.")
+    h("div", {class: "tools"}, h("button", {type: "button", onclick: copySummary}, "Copier l'état des tâches"), (window.Synchro&&Synchro.actif?"Tes coches sont synchronisées entre tes appareils.":"Tes coches sont enregistrées sur cet appareil."))
   ];
 }
 function photoList() {  var l = DATA.photos.slice().sort(function (a, b) { return (a.code || "").localeCompare(b.code || ""); });
@@ -439,6 +439,13 @@ document.addEventListener("visibilitychange", function () { if (!document.hidden
 tab = TABS.some(function (t) { return t.id === location.hash.replace("#", ""); }) ? location.hash.replace("#", "") : "taches";
 load();
 </script>
+<!-- synchro --><script src="../synchro.js?v=202612200120"></script><script>(function(){if(!window.Synchro)return;
+var etatAt=Synchro.lireLocal(KEY),load0=load,save0=save;
+function appliquer(m){saved=m;etatAt=m;if(DATA.tasks&&DATA.tasks.length){applySaved();render();}}
+load=function(){Synchro.recuperer(KEY).then(function(m){saved=m;etatAt=m;load0();});};
+save=function(){save0();var loc=Synchro.lireLocal(KEY),now=Date.now(),out={};Object.keys(loc).forEach(function(id){var n=loc[id],o=etatAt[id]||{};var pareil=o.status===n.status&&(Number(o.pct)||0)===(Number(n.pct)||0);n.at=pareil||(!etatAt[id]&&n.status==="todo"&&!n.pct)?(Number(o.at)||0):now;out[id]=n;});etatAt=out;saved=out;Synchro.ecrireLocal(KEY,out);Synchro.envoyer(KEY).then(function(m){if(m&&JSON.stringify(m)!==JSON.stringify(out))appliquer(m);});};
+if(Synchro.actif){Synchro.recuperer(KEY).then(appliquer);setInterval(function(){if(!document.hidden)Synchro.recuperer(KEY).then(function(m){if(JSON.stringify(m)!==JSON.stringify(etatAt))appliquer(m);});},90000);}
+})();</script><!-- /synchro -->
 <!-- fleurons --><style>.bandeau{max-width:900px!important}.bandeau .sub{text-wrap:balance}</style><script>(function(){function fit(){document.querySelectorAll(".bandeau .sub").forEach(function(e){e.style.width="";var r=document.createRange();r.selectNodeContents(e);var w=0;Array.prototype.forEach.call(r.getClientRects(),function(x){w=Math.max(w,x.width)});if(w)e.style.width=Math.ceil(w+2)+"px";});}window.addEventListener("load",fit);window.addEventListener("resize",fit);if(document.fonts)document.fonts.ready.then(fit);new MutationObserver(fit).observe(document.documentElement,{subtree:true,childList:true,characterData:true});})();</script><!-- /fleurons -->
 <!-- nav-arbo --><script>(function(){
 var _open=openLb,_close=closeLb,_r=render,lbP=false,alP=false;

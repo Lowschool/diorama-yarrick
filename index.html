@@ -77,10 +77,11 @@ h1.titre{color:#ffd96b!important;-webkit-text-stroke:0!important;text-shadow:2.5
   <div class="grid" id="grid"></div>
   <a class="memoires" href="carnet/carnet-georges.pdf"><svg width="40" height="20" viewBox="0 0 40 20" aria-hidden="true"><path d="M20 2 L26 10 L20 18 L14 10Z" fill="#7a1a12"/><circle cx="6" cy="10" r="2.5" fill="#e0b53e"/><circle cx="34" cy="10" r="2.5" fill="#e0b53e"/></svg><span>Les mémoires de Georges Jacquet</span><svg width="40" height="20" viewBox="0 0 40 20" aria-hidden="true"><path d="M20 2 L26 10 L20 18 L14 10Z" fill="#7a1a12"/><circle cx="6" cy="10" r="2.5" fill="#e0b53e"/><circle cx="34" cy="10" r="2.5" fill="#e0b53e"/></svg></a>
 </div>
+<script src="synchro.js?v=202612200120"></script>
 <script>
 function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 function progress(p) {
-  return fetch(p.dossier + "donnees.json?v=" + Date.now(), {cache: "no-store"}).then(function (r) { return r.json(); }).then(function (d) {
+  return (window.Synchro ? Synchro.recuperer(p.cleCoches) : Promise.resolve()).then(function () { return fetch(p.dossier + "donnees.json?v=" + Date.now(), {cache: "no-store"}); }).then(function (r) { return r.json(); }).then(function (d) {
     var saved = {}; try { saved = JSON.parse(localStorage.getItem(p.cleCoches) || "{}") || {}; } catch (e) {}
     var total = d.tasks.length, done = d.tasks.filter(function (t) { var s = saved[t.id]; return (s ? s.status : t.status) === "done"; }).length;
     return {total: total, done: done};
