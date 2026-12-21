@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Blightlord Terminator — fiche recette</title>
 <style>
-@font-face{font-family:Cinzel;src:url(../../polices/cinzel-latin-700-normal.woff2?v=202612212135);font-weight:700}
-@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-400-normal.woff2?v=202612212135)}
-@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-700-normal.woff2?v=202612212135);font-weight:700}
-@font-face{font-family:Barlow;src:url(../../polices/barlow-latin-700-normal.woff2?v=202612212135);font-weight:700}
+@font-face{font-family:Cinzel;src:url(../../polices/cinzel-latin-700-normal.woff2?v=202612212145);font-weight:700}
+@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-400-normal.woff2?v=202612212145)}
+@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-700-normal.woff2?v=202612212145);font-weight:700}
+@font-face{font-family:Barlow;src:url(../../polices/barlow-latin-700-normal.woff2?v=202612212145);font-weight:700}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#06090d;padding:56px 0 90px;display:flex;flex-direction:column;align-items:center;gap:18px;-webkit-text-size-adjust:100%}
 .sheet{box-shadow:0 10px 30px rgba(0,0,0,.6)}
@@ -40,6 +40,12 @@ body{padding:58px 0 90px;gap:12px}
 .sheet [style*="letter-spacing:7px"]{letter-spacing:3px!important;font-size:11px!important}
 #barre{font-size:10.5px;padding:8px 9px;gap:7px;max-width:calc(100vw - 16px)}
 }
+.sec>div:first-child{display:flex;align-items:center;gap:7px}
+.plie{margin-left:auto;flex:none;font:700 11px Barlow,sans-serif;letter-spacing:1px;color:#e2e9f0;background:#35495d;border:1px solid #4a6178;border-radius:6px;padding:4px 9px 4px 8px;cursor:pointer;display:flex;align-items:center;gap:6px}
+.plie i{display:inline-block;width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translate(-1px,-1px);transition:transform .2s}
+.sec:not(.ferme) .plie i{transform:rotate(-135deg) translate(-1px,-1px)}
+.sec.ferme .step{display:none}.sec.ferme>div:first-child{margin-bottom:0!important}
+.toutes{display:flex;gap:8px;margin:-2px 0 10px}.toutes button{font:700 11px Barlow,sans-serif;letter-spacing:1px;color:#bcc6d0;background:rgba(35,49,64,.8);border:1px solid #42576c;border-radius:6px;padding:5px 10px;cursor:pointer}
 #barre .go{background:linear-gradient(90deg,#f39223,#e0451c);color:#fff}#barre .x{background:#35495d;color:#e2e9f0}
 .sheet{width:794px;height:1123px;position:relative;overflow:hidden;color:#e2e9f0;font:12.5px "JetBrains Mono","Liberation Mono",monospace;padding:34px;
  background:radial-gradient(ellipse 80% 45% at 0% 0%,rgba(52,98,145,.55),transparent 70%),linear-gradient(160deg,#1b2b3c 0%,#111a24 45%,#090d12 100%)}
@@ -160,6 +166,9 @@ function sel(sec){const pl=document.getElementById("plist"),bar=document.getElem
  bar.style.display=(r.bottom<0||r.top>innerHeight)?"flex":"none"}
 addEventListener("scroll",()=>{const pl=document.getElementById("plist");if(!pl.classList.contains("hlon"))return;const r=pl.getBoundingClientRect();document.getElementById("barre").style.display=(r.bottom<0||r.top>innerHeight)?"flex":"none"},{passive:true});
 document.querySelectorAll(".sec").forEach(e=>e.addEventListener("click",()=>sel(e)));
+document.querySelectorAll(".sec").forEach(e=>{e.classList.add("ferme");const n=e.querySelectorAll(".step").length;const b=document.createElement("button");b.type="button";b.className="plie";b.innerHTML=n+" ÉTAPES <i></i>";b.addEventListener("click",ev=>{ev.stopPropagation();e.classList.toggle("ferme")});e.firstElementChild.appendChild(b)});
+document.querySelectorAll(".sheet").forEach(sh=>{const pr=[...sh.querySelectorAll("div")].find(d=>d.nextElementSibling&&d.nextElementSibling.classList.contains("sec")&&!d.classList.contains("sec"));if(pr)pr.insertAdjacentHTML("afterend",'<div class="toutes"><button type="button" data-a="0">TOUT DÉPLIER</button><button type="button" data-a="1">TOUT REPLIER</button></div>')});
+document.querySelectorAll(".toutes button").forEach(b=>b.addEventListener("click",()=>{const f=b.dataset.a==="1";b.closest(".sheet").querySelectorAll(".sec").forEach(e=>e.classList.toggle("ferme",f))}));
 document.querySelector("#barre .go").addEventListener("click",()=>{document.getElementById("plist").scrollIntoView({behavior:"smooth",block:"center"});document.getElementById("barre").style.display="none"});
 document.querySelector("#barre .x").addEventListener("click",()=>sel(null));
 function fit(){const w=document.documentElement.clientWidth;const z=w<=600?1:Math.min(1.25,(w-16)/794);document.querySelectorAll(".sheet").forEach(s=>s.style.zoom=z)}
