@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Blightlord Terminator — fiche recette</title>
 <style>
-@font-face{font-family:Cinzel;src:url(../../polices/cinzel-latin-700-normal.woff2?v=202612212300);font-weight:700}
-@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-400-normal.woff2?v=202612212300)}
-@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-700-normal.woff2?v=202612212300);font-weight:700}
-@font-face{font-family:Barlow;src:url(../../polices/barlow-latin-700-normal.woff2?v=202612212300);font-weight:700}
+@font-face{font-family:Cinzel;src:url(../../polices/cinzel-latin-700-normal.woff2?v=202612212310);font-weight:700}
+@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-400-normal.woff2?v=202612212310)}
+@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-700-normal.woff2?v=202612212310);font-weight:700}
+@font-face{font-family:Barlow;src:url(../../polices/barlow-latin-700-normal.woff2?v=202612212310);font-weight:700}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#06090d;padding:56px 0 90px;display:flex;flex-direction:column;align-items:center;gap:18px;-webkit-text-size-adjust:100%}
 .sheet{box-shadow:0 10px 30px rgba(0,0,0,.6)}
@@ -47,7 +47,7 @@ body{padding:58px 0 90px;gap:12px}
 .sec.ferme .step{display:none}.sec.ferme>div:first-child{margin-bottom:0!important}
 .toutes{display:flex;gap:8px;margin:-2px 0 10px}.toutes button{font:700 11px Barlow,sans-serif;letter-spacing:1px;color:#bcc6d0;background:rgba(35,49,64,.8);border:1px solid #42576c;border-radius:6px;padding:5px 10px;cursor:pointer}
 #barre .go{background:linear-gradient(90deg,#f39223,#e0451c);color:#fff}#barre .x{background:#35495d;color:#e2e9f0}
-.sheet{width:794px;height:1123px;position:relative;overflow:hidden;color:#e2e9f0;font:12.5px "JetBrains Mono","Liberation Mono",monospace;padding:34px;
+.sheet{width:794px;min-height:1123px;padding-bottom:70px!important;position:relative;overflow:hidden;color:#e2e9f0;font:12.5px "JetBrains Mono","Liberation Mono",monospace;padding:34px;
  background:radial-gradient(ellipse 80% 45% at 0% 0%,rgba(52,98,145,.55),transparent 70%),linear-gradient(160deg,#1b2b3c 0%,#111a24 45%,#090d12 100%)}
 .sheet:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(transparent 0 2px,rgba(255,255,255,.035) 2px 3px);pointer-events:none}
 .logo{display:inline-block;flex:none;-webkit-mask:var(--L) center/contain no-repeat;mask:var(--L) center/contain no-repeat}
@@ -134,7 +134,7 @@ function page1(mx,split){return `<div class="sheet">
  <div class="hint">▸ Touchez une ou plusieurs sections du journal pour surligner leurs peintures ici.</div><div id="plist" style="display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:repeat(${Math.ceil(LIST.length/2)},19.6px);column-gap:12px">
  ${LIST.map((n,i)=>`<div class="prow" data-p="${n}" style="display:flex;align-items:center;gap:6px;font-size:10.8px;border-bottom:1px solid rgba(165,179,193,.16)">${sw(n,11)}<span class="dim" style="opacity:.7">${String(i).padStart(2,"0")}</span><span>${n.toUpperCase()}</span></div>`).join("")}</div></div></div>
 <div style="margin-top:24px">${prompt("JOURNAL DES PROCÉDURES")}${R.slice(0,split).map((s,i)=>secHTML(s,i,mx)).join("")}</div>
-</div>`}
+<div style="position:absolute;bottom:22px;right:34px;font-size:11px;letter-spacing:1px;color:#bcc6d0">LA PESTE EST UN DON<span class="cur"></span></div></div>`}
 function page2(mx,split){return `<div class="sheet">
 <div style="display:flex;align-items:center;gap:14px;border-bottom:1px solid rgba(165,179,193,.4);padding-bottom:10px">${logo(44)}<div><div class="or" style="font:700 11px Cinzel;letter-spacing:5px">THE PLAGUE OF MORTARION</div><div style="font:700 22px Cinzel;letter-spacing:2px">BLIGHTLORD TERMINATOR</div></div><div class="dim" style="margin-left:auto;font-size:11px">DG-001 :: 2/2</div></div>
 <div style="margin-top:16px">${prompt("JOURNAL DES PROCÉDURES /SUITE",false)}${R.slice(split).map((s,i)=>secHTML(s,i+split,mx)).join("")}</div>
@@ -142,7 +142,7 @@ function page2(mx,split){return `<div class="sheet">
 const SPLIT=2;
 document.body.style.setProperty("--L","url(logo-dg.png?v=20261221a)");
 const only="1";
-document.getElementById("out").outerHTML=MIXERS.filter((m,i)=>only==null||+only==i).map(m=>page1(m,SPLIT)+page2(m,SPLIT)).join("");
+document.getElementById("out").outerHTML=MIXERS.filter((m,i)=>only==null||+only==i).map(m=>page1(m,R.length)).join("");
 
 document.body.insertAdjacentHTML("afterbegin",'<a id="retour" href="../index.html#recettes">‹ RETOUR</a><div id="barre"><span id="btxt"></span><button class="go" type="button">VOIR LA LISTE</button><button class="x" type="button">✕</button></div>');
 const VUES=[["P01","face"],["P02","dos"],["P03","profil"]];
