@@ -59,7 +59,7 @@
  "recipes": [
   {
    "id": "r-dg001",
-   "title": "Blightlord Terminator – Figurine I",
+   "title": "DG-001",
    "category": "Figurines",
    "order": 1,
    "intro": "Fiche DG-001 : 8 sections, de Green Armor à Rocky Base. Touchez une page pour ouvrir la fiche, puis touchez une section pour surligner ses peintures.",
@@ -237,7 +237,7 @@
   },
   {
    "id": "r-dg002",
-   "title": "Blightlord Terminator – Figurine II",
+   "title": "DG-002",
    "category": "Figurines",
    "order": 2,
    "intro": "Fiche DG-002 : 8 sections, de Green Armor à Rocky Base. Touchez une page pour ouvrir la fiche, puis touchez une section pour surligner ses peintures.",
