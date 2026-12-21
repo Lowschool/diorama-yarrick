@@ -233,7 +233,7 @@
    "unit": "Blightlord Terminators",
    "name": "DG-001",
    "subtitle": "Blightlord Terminator · 8 sections",
-   "photo": "recettes/DG-001-photo.jpg?v=20261221a"
+   "photo": "recettes/DG-001-photo.jpg?v=20261221b"
   },
   {
    "id": "r-dg002",
@@ -411,7 +411,500 @@
    "unit": "Blightlord Terminators",
    "name": "DG-002",
    "subtitle": "Blightlord Terminator · 8 sections",
-   "photo": "recettes/DG-002-photo.jpg?v=20261221a"
+   "photo": "recettes/DG-002-photo.jpg?v=20261221b"
+  },
+  {
+   "id": "r-dg003",
+   "title": "DG-003",
+   "category": "Figurines",
+   "order": 3,
+   "intro": "Fiche DG-003 : 8 sections, de Green Armor à Rocky Base. Touchez une page pour ouvrir la fiche, puis touchez une section pour surligner ses peintures.",
+   "images": [],
+   "steps": [
+    {
+     "ref": "paint-death-guard-green",
+     "text": ""
+    },
+    {
+     "ref": "paint-rhinox-hide",
+     "text": ""
+    },
+    {
+     "ref": "paint-castellan-green",
+     "text": ""
+    },
+    {
+     "ref": "paint-ogryn-camo",
+     "text": ""
+    },
+    {
+     "ref": "paint-krieg-khaki",
+     "text": ""
+    },
+    {
+     "ref": "paint-white-scar",
+     "text": ""
+    },
+    {
+     "ref": "paint-khorne-red",
+     "text": ""
+    },
+    {
+     "ref": "paint-doombull-brown",
+     "text": ""
+    },
+    {
+     "ref": "paint-abaddon-black",
+     "text": ""
+    },
+    {
+     "ref": "paint-jokaero-orange",
+     "text": ""
+    },
+    {
+     "ref": "paint-hashut-copper",
+     "text": ""
+    },
+    {
+     "ref": "paint-agrax-earthshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-liberator-gold",
+     "text": ""
+    },
+    {
+     "ref": "paint-stormhost-silver",
+     "text": ""
+    },
+    {
+     "ref": "paint-nihilakh-oxide",
+     "text": ""
+    },
+    {
+     "ref": "paint-leadbelcher",
+     "text": ""
+    },
+    {
+     "ref": "paint-nuln-oil",
+     "text": ""
+    },
+    {
+     "ref": "paint-ironbreaker",
+     "text": ""
+    },
+    {
+     "ref": "paint-ushabti-bone",
+     "text": ""
+    },
+    {
+     "ref": "paint-skeleton-horde",
+     "text": ""
+    },
+    {
+     "ref": "paint-contrast-medium",
+     "text": ""
+    },
+    {
+     "ref": "paint-xv-88",
+     "text": ""
+    },
+    {
+     "ref": "paint-mournfang-brown",
+     "text": ""
+    },
+    {
+     "ref": "paint-karak-stone",
+     "text": ""
+    },
+    {
+     "ref": "paint-reikland-fleshshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-steel-legion-drab",
+     "text": ""
+    },
+    {
+     "ref": "paint-screaming-skull",
+     "text": ""
+    },
+    {
+     "ref": "paint-screamer-pink",
+     "text": ""
+    },
+    {
+     "ref": "paint-cadian-fleshtone",
+     "text": ""
+    },
+    {
+     "ref": "paint-druchii-violet",
+     "text": ""
+    },
+    {
+     "ref": "paint-pink-horror",
+     "text": ""
+    },
+    {
+     "ref": "paint-kislev-flesh",
+     "text": ""
+    },
+    {
+     "ref": "paint-berserker-bloodshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-mephiston-red",
+     "text": ""
+    },
+    {
+     "ref": "paint-evil-sunz-scarlet",
+     "text": ""
+    },
+    {
+     "ref": "paint-wild-rider-red",
+     "text": ""
+    },
+    {
+     "ref": "paint-iyanden-yellow",
+     "text": ""
+    },
+    {
+     "ref": "paint-flash-gitz-yellow",
+     "text": ""
+    }
+   ],
+   "page": "recettes/DG-003.html?v=20261221e",
+   "unit": "Blightlord Terminators",
+   "name": "DG-003",
+   "subtitle": "Blightlord Terminator · 8 sections",
+   "photo": "recettes/DG-003-photo.jpg?v=20261221b"
+  },
+  {
+   "id": "r-dg004",
+   "title": "DG-004",
+   "category": "Figurines",
+   "order": 4,
+   "intro": "Fiche DG-004 : 8 sections, de Green Armor à Rocky Base. Touchez une page pour ouvrir la fiche, puis touchez une section pour surligner ses peintures.",
+   "images": [],
+   "steps": [
+    {
+     "ref": "paint-death-guard-green",
+     "text": ""
+    },
+    {
+     "ref": "paint-rhinox-hide",
+     "text": ""
+    },
+    {
+     "ref": "paint-castellan-green",
+     "text": ""
+    },
+    {
+     "ref": "paint-ogryn-camo",
+     "text": ""
+    },
+    {
+     "ref": "paint-krieg-khaki",
+     "text": ""
+    },
+    {
+     "ref": "paint-white-scar",
+     "text": ""
+    },
+    {
+     "ref": "paint-khorne-red",
+     "text": ""
+    },
+    {
+     "ref": "paint-doombull-brown",
+     "text": ""
+    },
+    {
+     "ref": "paint-abaddon-black",
+     "text": ""
+    },
+    {
+     "ref": "paint-jokaero-orange",
+     "text": ""
+    },
+    {
+     "ref": "paint-hashut-copper",
+     "text": ""
+    },
+    {
+     "ref": "paint-agrax-earthshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-liberator-gold",
+     "text": ""
+    },
+    {
+     "ref": "paint-stormhost-silver",
+     "text": ""
+    },
+    {
+     "ref": "paint-nihilakh-oxide",
+     "text": ""
+    },
+    {
+     "ref": "paint-leadbelcher",
+     "text": ""
+    },
+    {
+     "ref": "paint-nuln-oil",
+     "text": ""
+    },
+    {
+     "ref": "paint-ironbreaker",
+     "text": ""
+    },
+    {
+     "ref": "paint-ushabti-bone",
+     "text": ""
+    },
+    {
+     "ref": "paint-skeleton-horde",
+     "text": ""
+    },
+    {
+     "ref": "paint-contrast-medium",
+     "text": ""
+    },
+    {
+     "ref": "paint-xv-88",
+     "text": ""
+    },
+    {
+     "ref": "paint-mournfang-brown",
+     "text": ""
+    },
+    {
+     "ref": "paint-karak-stone",
+     "text": ""
+    },
+    {
+     "ref": "paint-reikland-fleshshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-steel-legion-drab",
+     "text": ""
+    },
+    {
+     "ref": "paint-screaming-skull",
+     "text": ""
+    },
+    {
+     "ref": "paint-screamer-pink",
+     "text": ""
+    },
+    {
+     "ref": "paint-cadian-fleshtone",
+     "text": ""
+    },
+    {
+     "ref": "paint-druchii-violet",
+     "text": ""
+    },
+    {
+     "ref": "paint-pink-horror",
+     "text": ""
+    },
+    {
+     "ref": "paint-kislev-flesh",
+     "text": ""
+    },
+    {
+     "ref": "paint-berserker-bloodshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-mephiston-red",
+     "text": ""
+    },
+    {
+     "ref": "paint-evil-sunz-scarlet",
+     "text": ""
+    },
+    {
+     "ref": "paint-wild-rider-red",
+     "text": ""
+    },
+    {
+     "ref": "paint-iyanden-yellow",
+     "text": ""
+    },
+    {
+     "ref": "paint-flash-gitz-yellow",
+     "text": ""
+    }
+   ],
+   "page": "recettes/DG-004.html?v=20261221e",
+   "unit": "Blightlord Terminators",
+   "name": "DG-004",
+   "subtitle": "Blightlord Terminator · 8 sections",
+   "photo": "recettes/DG-004-photo.jpg?v=20261221b"
+  },
+  {
+   "id": "r-dg005",
+   "title": "DG-005",
+   "category": "Figurines",
+   "order": 5,
+   "intro": "Fiche DG-005 : 8 sections, de Green Armor à Rocky Base. Touchez une page pour ouvrir la fiche, puis touchez une section pour surligner ses peintures.",
+   "images": [],
+   "steps": [
+    {
+     "ref": "paint-death-guard-green",
+     "text": ""
+    },
+    {
+     "ref": "paint-rhinox-hide",
+     "text": ""
+    },
+    {
+     "ref": "paint-castellan-green",
+     "text": ""
+    },
+    {
+     "ref": "paint-ogryn-camo",
+     "text": ""
+    },
+    {
+     "ref": "paint-krieg-khaki",
+     "text": ""
+    },
+    {
+     "ref": "paint-white-scar",
+     "text": ""
+    },
+    {
+     "ref": "paint-khorne-red",
+     "text": ""
+    },
+    {
+     "ref": "paint-doombull-brown",
+     "text": ""
+    },
+    {
+     "ref": "paint-abaddon-black",
+     "text": ""
+    },
+    {
+     "ref": "paint-jokaero-orange",
+     "text": ""
+    },
+    {
+     "ref": "paint-hashut-copper",
+     "text": ""
+    },
+    {
+     "ref": "paint-agrax-earthshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-liberator-gold",
+     "text": ""
+    },
+    {
+     "ref": "paint-stormhost-silver",
+     "text": ""
+    },
+    {
+     "ref": "paint-nihilakh-oxide",
+     "text": ""
+    },
+    {
+     "ref": "paint-leadbelcher",
+     "text": ""
+    },
+    {
+     "ref": "paint-nuln-oil",
+     "text": ""
+    },
+    {
+     "ref": "paint-ironbreaker",
+     "text": ""
+    },
+    {
+     "ref": "paint-ushabti-bone",
+     "text": ""
+    },
+    {
+     "ref": "paint-skeleton-horde",
+     "text": ""
+    },
+    {
+     "ref": "paint-contrast-medium",
+     "text": ""
+    },
+    {
+     "ref": "paint-xv-88",
+     "text": ""
+    },
+    {
+     "ref": "paint-mournfang-brown",
+     "text": ""
+    },
+    {
+     "ref": "paint-karak-stone",
+     "text": ""
+    },
+    {
+     "ref": "paint-reikland-fleshshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-steel-legion-drab",
+     "text": ""
+    },
+    {
+     "ref": "paint-screaming-skull",
+     "text": ""
+    },
+    {
+     "ref": "paint-thunderhawk-blue",
+     "text": ""
+    },
+    {
+     "ref": "paint-drakenhof-nightshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-blue-horror",
+     "text": ""
+    },
+    {
+     "ref": "paint-berserker-bloodshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-mephiston-red",
+     "text": ""
+    },
+    {
+     "ref": "paint-evil-sunz-scarlet",
+     "text": ""
+    },
+    {
+     "ref": "paint-wild-rider-red",
+     "text": ""
+    },
+    {
+     "ref": "paint-iyanden-yellow",
+     "text": ""
+    },
+    {
+     "ref": "paint-flash-gitz-yellow",
+     "text": ""
+    }
+   ],
+   "page": "recettes/DG-005.html?v=20261221e",
+   "unit": "Blightlord Terminators",
+   "name": "DG-005",
+   "subtitle": "Blightlord Terminator · 8 sections",
+   "photo": "recettes/DG-005-photo.jpg?v=20261221b"
   }
  ],
  "photos": [
