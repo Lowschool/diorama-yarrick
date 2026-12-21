@@ -230,6 +230,180 @@
     }
    ],
    "page": "recettes/DG-001.html?v=20261221a"
+  },
+  {
+   "id": "r-dg002",
+   "title": "Blightlord Terminator – Figurine II",
+   "category": "Figurines",
+   "order": 2,
+   "intro": "Fiche DG-002 : 8 sections, de Green Armor à Rocky Base. Touchez une page pour ouvrir la fiche, puis touchez une section pour surligner ses peintures.",
+   "images": [
+    {
+     "full": "recettes/DG-002-p1.jpg?v=20261221a",
+     "thumb": "recettes/DG-002-p1-mini.jpg?v=20261221a",
+     "label": "Page 1/2"
+    },
+    {
+     "full": "recettes/DG-002-p2.jpg?v=20261221a",
+     "thumb": "recettes/DG-002-p2-mini.jpg?v=20261221a",
+     "label": "Page 2/2"
+    }
+   ],
+   "steps": [
+    {
+     "ref": "paint-death-guard-green",
+     "text": ""
+    },
+    {
+     "ref": "paint-rhinox-hide",
+     "text": ""
+    },
+    {
+     "ref": "paint-castellan-green",
+     "text": ""
+    },
+    {
+     "ref": "paint-ogryn-camo",
+     "text": ""
+    },
+    {
+     "ref": "paint-krieg-khaki",
+     "text": ""
+    },
+    {
+     "ref": "paint-white-scar",
+     "text": ""
+    },
+    {
+     "ref": "paint-khorne-red",
+     "text": ""
+    },
+    {
+     "ref": "paint-doombull-brown",
+     "text": ""
+    },
+    {
+     "ref": "paint-abaddon-black",
+     "text": ""
+    },
+    {
+     "ref": "paint-jokaero-orange",
+     "text": ""
+    },
+    {
+     "ref": "paint-hashut-copper",
+     "text": ""
+    },
+    {
+     "ref": "paint-agrax-earthshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-liberator-gold",
+     "text": ""
+    },
+    {
+     "ref": "paint-stormhost-silver",
+     "text": ""
+    },
+    {
+     "ref": "paint-nihilakh-oxide",
+     "text": ""
+    },
+    {
+     "ref": "paint-leadbelcher",
+     "text": ""
+    },
+    {
+     "ref": "paint-nuln-oil",
+     "text": ""
+    },
+    {
+     "ref": "paint-ironbreaker",
+     "text": ""
+    },
+    {
+     "ref": "paint-ushabti-bone",
+     "text": ""
+    },
+    {
+     "ref": "paint-skeleton-horde",
+     "text": ""
+    },
+    {
+     "ref": "paint-contrast-medium",
+     "text": ""
+    },
+    {
+     "ref": "paint-xv-88",
+     "text": ""
+    },
+    {
+     "ref": "paint-mournfang-brown",
+     "text": ""
+    },
+    {
+     "ref": "paint-karak-stone",
+     "text": ""
+    },
+    {
+     "ref": "paint-reikland-fleshshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-steel-legion-drab",
+     "text": ""
+    },
+    {
+     "ref": "paint-screaming-skull",
+     "text": ""
+    },
+    {
+     "ref": "paint-screamer-pink",
+     "text": ""
+    },
+    {
+     "ref": "paint-cadian-fleshtone",
+     "text": ""
+    },
+    {
+     "ref": "paint-druchii-violet",
+     "text": ""
+    },
+    {
+     "ref": "paint-pink-horror",
+     "text": ""
+    },
+    {
+     "ref": "paint-kislev-flesh",
+     "text": ""
+    },
+    {
+     "ref": "paint-berserker-bloodshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-mephiston-red",
+     "text": ""
+    },
+    {
+     "ref": "paint-evil-sunz-scarlet",
+     "text": ""
+    },
+    {
+     "ref": "paint-wild-rider-red",
+     "text": ""
+    },
+    {
+     "ref": "paint-iyanden-yellow",
+     "text": ""
+    },
+    {
+     "ref": "paint-flash-gitz-yellow",
+     "text": ""
+    }
+   ],
+   "page": "recettes/DG-002.html?v=20261221a"
   }
  ],
  "photos": [
