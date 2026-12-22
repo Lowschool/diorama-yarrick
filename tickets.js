@@ -28,7 +28,7 @@ function tkCharger(cle, taches) {
 
 /* ---- synchro entre appareils ---- */
 // Adresse /exec du script Google de Skw (synchro/script-google.gs). Vide = pas de synchro.
-var TK_SYNC = "";
+var TK_SYNC = "https://script.google.com/macros/s/AKfycbwhMSY6QOPZJPDFGhI34Aruz7CpXkko0jEmDO3MFQVqUiCMfFvmGKU2Z704-EIGk-0lcA/exec";
 function tkScore(f) { return f.deleted ? 1000 : (f.subs || []).filter(function (s) { return s.done; }).length + (f.done ? 100 : f.pct || 0); }
 // À dates égales (coches d'avant les tickets, at = 0), la fiche la plus avancée gagne. Même règle dans le script Google.
 function tkPlusRecente(a, b) { var d = (Number(a.at) || 0) - (Number(b.at) || 0); return d ? d > 0 : tkScore(a) > tkScore(b); }
