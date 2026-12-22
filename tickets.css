@@ -37,7 +37,8 @@ html body .btn.or{border:0;background:linear-gradient(90deg,#43bfae,#17777a);col
 .none{color:#bcc6d0;margin:0;padding:10px 4px}
 .tlist{display:flex;flex-direction:column;gap:8px}
 .tlist .tb{min-height:58px}
-.quick{margin:0 0 12px}
+.tznew{border-color:#43bfae}.filt{flex-wrap:wrap}
+html body .znew:not(.on){color:#8fded1}
 .filt{display:flex;gap:6px;margin:0 0 12px}
 html body .filt button{min-height:44px;padding:0 16px;border-radius:9px;border:1px solid #4f6479;background:#10161c;color:#bcc6d0;font-weight:700;font-size:15px}
 html body .filt button[aria-pressed=true]{border-color:#43bfae;color:#fff;background:#183a3f}
