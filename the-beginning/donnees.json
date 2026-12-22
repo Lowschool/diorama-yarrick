@@ -103,8 +103,10 @@
   {
    "id": "mousse-deco",
    "name": "Mousse décorative",
+   "usage": "Lichen",
    "order": 12,
-   "section": "Décor et terrain"
+   "section": "Décor et terrain",
+   "image": "photos/lichen-orange.jpg"
   }
  ]
 }
