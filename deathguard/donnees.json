@@ -77,27 +77,11 @@
    ],
    "steps": [
     {
-     "ref": "paint-death-guard-green",
-     "text": ""
-    },
-    {
      "ref": "paint-rhinox-hide",
      "text": ""
     },
     {
-     "ref": "paint-castellan-green",
-     "text": ""
-    },
-    {
-     "ref": "paint-ogryn-camo",
-     "text": ""
-    },
-    {
-     "ref": "paint-krieg-khaki",
-     "text": ""
-    },
-    {
-     "ref": "paint-white-scar",
+     "ref": "paint-mephiston-red",
      "text": ""
     },
     {
@@ -105,111 +89,7 @@
      "text": ""
     },
     {
-     "ref": "paint-doombull-brown",
-     "text": ""
-    },
-    {
-     "ref": "paint-abaddon-black",
-     "text": ""
-    },
-    {
-     "ref": "paint-jokaero-orange",
-     "text": ""
-    },
-    {
-     "ref": "paint-hashut-copper",
-     "text": ""
-    },
-    {
-     "ref": "paint-agrax-earthshade",
-     "text": ""
-    },
-    {
-     "ref": "paint-liberator-gold",
-     "text": ""
-    },
-    {
-     "ref": "paint-stormhost-silver",
-     "text": ""
-    },
-    {
-     "ref": "paint-nihilakh-oxide",
-     "text": ""
-    },
-    {
-     "ref": "paint-leadbelcher",
-     "text": ""
-    },
-    {
-     "ref": "paint-nuln-oil",
-     "text": ""
-    },
-    {
-     "ref": "paint-ironbreaker",
-     "text": ""
-    },
-    {
-     "ref": "paint-ushabti-bone",
-     "text": ""
-    },
-    {
-     "ref": "paint-skeleton-horde",
-     "text": ""
-    },
-    {
-     "ref": "paint-contrast-medium",
-     "text": ""
-    },
-    {
-     "ref": "paint-xv-88",
-     "text": ""
-    },
-    {
-     "ref": "paint-mournfang-brown",
-     "text": ""
-    },
-    {
-     "ref": "paint-karak-stone",
-     "text": ""
-    },
-    {
-     "ref": "paint-reikland-fleshshade",
-     "text": ""
-    },
-    {
-     "ref": "paint-steel-legion-drab",
-     "text": ""
-    },
-    {
-     "ref": "paint-screaming-skull",
-     "text": ""
-    },
-    {
-     "ref": "paint-screamer-pink",
-     "text": ""
-    },
-    {
-     "ref": "paint-cadian-fleshtone",
-     "text": ""
-    },
-    {
-     "ref": "paint-druchii-violet",
-     "text": ""
-    },
-    {
-     "ref": "paint-pink-horror",
-     "text": ""
-    },
-    {
-     "ref": "paint-kislev-flesh",
-     "text": ""
-    },
-    {
      "ref": "paint-berserker-bloodshade",
-     "text": ""
-    },
-    {
-     "ref": "paint-mephiston-red",
      "text": ""
     },
     {
@@ -221,15 +101,135 @@
      "text": ""
     },
     {
+     "ref": "paint-jokaero-orange",
+     "text": ""
+    },
+    {
+     "ref": "paint-doombull-brown",
+     "text": ""
+    },
+    {
+     "ref": "paint-reikland-fleshshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-cadian-fleshtone",
+     "text": ""
+    },
+    {
+     "ref": "paint-mournfang-brown",
+     "text": ""
+    },
+    {
+     "ref": "paint-hashut-copper",
+     "text": ""
+    },
+    {
+     "ref": "paint-xv-88",
+     "text": ""
+    },
+    {
+     "ref": "paint-agrax-earthshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-kislev-flesh",
+     "text": ""
+    },
+    {
+     "ref": "paint-karak-stone",
+     "text": ""
+    },
+    {
+     "ref": "paint-skeleton-horde",
+     "text": ""
+    },
+    {
+     "ref": "paint-liberator-gold",
+     "text": ""
+    },
+    {
+     "ref": "paint-steel-legion-drab",
+     "text": ""
+    },
+    {
      "ref": "paint-iyanden-yellow",
+     "text": ""
+    },
+    {
+     "ref": "paint-krieg-khaki",
      "text": ""
     },
     {
      "ref": "paint-flash-gitz-yellow",
      "text": ""
+    },
+    {
+     "ref": "paint-ushabti-bone",
+     "text": ""
+    },
+    {
+     "ref": "paint-screaming-skull",
+     "text": ""
+    },
+    {
+     "ref": "paint-ogryn-camo",
+     "text": ""
+    },
+    {
+     "ref": "paint-death-guard-green",
+     "text": ""
+    },
+    {
+     "ref": "paint-castellan-green",
+     "text": ""
+    },
+    {
+     "ref": "paint-nihilakh-oxide",
+     "text": ""
+    },
+    {
+     "ref": "paint-druchii-violet",
+     "text": ""
+    },
+    {
+     "ref": "paint-pink-horror",
+     "text": ""
+    },
+    {
+     "ref": "paint-screamer-pink",
+     "text": ""
+    },
+    {
+     "ref": "paint-white-scar",
+     "text": ""
+    },
+    {
+     "ref": "paint-contrast-medium",
+     "text": ""
+    },
+    {
+     "ref": "paint-stormhost-silver",
+     "text": ""
+    },
+    {
+     "ref": "paint-ironbreaker",
+     "text": ""
+    },
+    {
+     "ref": "paint-leadbelcher",
+     "text": ""
+    },
+    {
+     "ref": "paint-nuln-oil",
+     "text": ""
+    },
+    {
+     "ref": "paint-abaddon-black",
+     "text": ""
     }
    ],
-   "page": "recettes/DG-001.html?v=20261222b",
+   "page": "recettes/DG-001.html?v=20261222c",
    "unit": "Blightlord Terminators",
    "name": "DG-001",
    "subtitle": "Blightlord Terminator · 8 sections",
@@ -255,27 +255,11 @@
    ],
    "steps": [
     {
-     "ref": "paint-death-guard-green",
-     "text": ""
-    },
-    {
      "ref": "paint-rhinox-hide",
      "text": ""
     },
     {
-     "ref": "paint-castellan-green",
-     "text": ""
-    },
-    {
-     "ref": "paint-ogryn-camo",
-     "text": ""
-    },
-    {
-     "ref": "paint-krieg-khaki",
-     "text": ""
-    },
-    {
-     "ref": "paint-white-scar",
+     "ref": "paint-mephiston-red",
      "text": ""
     },
     {
@@ -283,111 +267,7 @@
      "text": ""
     },
     {
-     "ref": "paint-doombull-brown",
-     "text": ""
-    },
-    {
-     "ref": "paint-abaddon-black",
-     "text": ""
-    },
-    {
-     "ref": "paint-jokaero-orange",
-     "text": ""
-    },
-    {
-     "ref": "paint-hashut-copper",
-     "text": ""
-    },
-    {
-     "ref": "paint-agrax-earthshade",
-     "text": ""
-    },
-    {
-     "ref": "paint-liberator-gold",
-     "text": ""
-    },
-    {
-     "ref": "paint-stormhost-silver",
-     "text": ""
-    },
-    {
-     "ref": "paint-nihilakh-oxide",
-     "text": ""
-    },
-    {
-     "ref": "paint-leadbelcher",
-     "text": ""
-    },
-    {
-     "ref": "paint-nuln-oil",
-     "text": ""
-    },
-    {
-     "ref": "paint-ironbreaker",
-     "text": ""
-    },
-    {
-     "ref": "paint-ushabti-bone",
-     "text": ""
-    },
-    {
-     "ref": "paint-skeleton-horde",
-     "text": ""
-    },
-    {
-     "ref": "paint-contrast-medium",
-     "text": ""
-    },
-    {
-     "ref": "paint-xv-88",
-     "text": ""
-    },
-    {
-     "ref": "paint-mournfang-brown",
-     "text": ""
-    },
-    {
-     "ref": "paint-karak-stone",
-     "text": ""
-    },
-    {
-     "ref": "paint-reikland-fleshshade",
-     "text": ""
-    },
-    {
-     "ref": "paint-steel-legion-drab",
-     "text": ""
-    },
-    {
-     "ref": "paint-screaming-skull",
-     "text": ""
-    },
-    {
-     "ref": "paint-screamer-pink",
-     "text": ""
-    },
-    {
-     "ref": "paint-cadian-fleshtone",
-     "text": ""
-    },
-    {
-     "ref": "paint-druchii-violet",
-     "text": ""
-    },
-    {
-     "ref": "paint-pink-horror",
-     "text": ""
-    },
-    {
-     "ref": "paint-kislev-flesh",
-     "text": ""
-    },
-    {
      "ref": "paint-berserker-bloodshade",
-     "text": ""
-    },
-    {
-     "ref": "paint-mephiston-red",
      "text": ""
     },
     {
@@ -399,15 +279,135 @@
      "text": ""
     },
     {
+     "ref": "paint-jokaero-orange",
+     "text": ""
+    },
+    {
+     "ref": "paint-doombull-brown",
+     "text": ""
+    },
+    {
+     "ref": "paint-reikland-fleshshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-cadian-fleshtone",
+     "text": ""
+    },
+    {
+     "ref": "paint-mournfang-brown",
+     "text": ""
+    },
+    {
+     "ref": "paint-hashut-copper",
+     "text": ""
+    },
+    {
+     "ref": "paint-xv-88",
+     "text": ""
+    },
+    {
+     "ref": "paint-agrax-earthshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-kislev-flesh",
+     "text": ""
+    },
+    {
+     "ref": "paint-karak-stone",
+     "text": ""
+    },
+    {
+     "ref": "paint-skeleton-horde",
+     "text": ""
+    },
+    {
+     "ref": "paint-liberator-gold",
+     "text": ""
+    },
+    {
+     "ref": "paint-steel-legion-drab",
+     "text": ""
+    },
+    {
      "ref": "paint-iyanden-yellow",
+     "text": ""
+    },
+    {
+     "ref": "paint-krieg-khaki",
      "text": ""
     },
     {
      "ref": "paint-flash-gitz-yellow",
      "text": ""
+    },
+    {
+     "ref": "paint-ushabti-bone",
+     "text": ""
+    },
+    {
+     "ref": "paint-screaming-skull",
+     "text": ""
+    },
+    {
+     "ref": "paint-ogryn-camo",
+     "text": ""
+    },
+    {
+     "ref": "paint-death-guard-green",
+     "text": ""
+    },
+    {
+     "ref": "paint-castellan-green",
+     "text": ""
+    },
+    {
+     "ref": "paint-nihilakh-oxide",
+     "text": ""
+    },
+    {
+     "ref": "paint-druchii-violet",
+     "text": ""
+    },
+    {
+     "ref": "paint-pink-horror",
+     "text": ""
+    },
+    {
+     "ref": "paint-screamer-pink",
+     "text": ""
+    },
+    {
+     "ref": "paint-white-scar",
+     "text": ""
+    },
+    {
+     "ref": "paint-contrast-medium",
+     "text": ""
+    },
+    {
+     "ref": "paint-stormhost-silver",
+     "text": ""
+    },
+    {
+     "ref": "paint-ironbreaker",
+     "text": ""
+    },
+    {
+     "ref": "paint-leadbelcher",
+     "text": ""
+    },
+    {
+     "ref": "paint-nuln-oil",
+     "text": ""
+    },
+    {
+     "ref": "paint-abaddon-black",
+     "text": ""
     }
    ],
-   "page": "recettes/DG-002.html?v=20261222b",
+   "page": "recettes/DG-002.html?v=20261222c",
    "unit": "Blightlord Terminators",
    "name": "DG-002",
    "subtitle": "Blightlord Terminator · 8 sections",
@@ -422,27 +422,11 @@
    "images": [],
    "steps": [
     {
-     "ref": "paint-death-guard-green",
-     "text": ""
-    },
-    {
      "ref": "paint-rhinox-hide",
      "text": ""
     },
     {
-     "ref": "paint-castellan-green",
-     "text": ""
-    },
-    {
-     "ref": "paint-ogryn-camo",
-     "text": ""
-    },
-    {
-     "ref": "paint-krieg-khaki",
-     "text": ""
-    },
-    {
-     "ref": "paint-white-scar",
+     "ref": "paint-mephiston-red",
      "text": ""
     },
     {
@@ -450,111 +434,7 @@
      "text": ""
     },
     {
-     "ref": "paint-doombull-brown",
-     "text": ""
-    },
-    {
-     "ref": "paint-abaddon-black",
-     "text": ""
-    },
-    {
-     "ref": "paint-jokaero-orange",
-     "text": ""
-    },
-    {
-     "ref": "paint-hashut-copper",
-     "text": ""
-    },
-    {
-     "ref": "paint-agrax-earthshade",
-     "text": ""
-    },
-    {
-     "ref": "paint-liberator-gold",
-     "text": ""
-    },
-    {
-     "ref": "paint-stormhost-silver",
-     "text": ""
-    },
-    {
-     "ref": "paint-nihilakh-oxide",
-     "text": ""
-    },
-    {
-     "ref": "paint-leadbelcher",
-     "text": ""
-    },
-    {
-     "ref": "paint-nuln-oil",
-     "text": ""
-    },
-    {
-     "ref": "paint-ironbreaker",
-     "text": ""
-    },
-    {
-     "ref": "paint-ushabti-bone",
-     "text": ""
-    },
-    {
-     "ref": "paint-skeleton-horde",
-     "text": ""
-    },
-    {
-     "ref": "paint-contrast-medium",
-     "text": ""
-    },
-    {
-     "ref": "paint-xv-88",
-     "text": ""
-    },
-    {
-     "ref": "paint-mournfang-brown",
-     "text": ""
-    },
-    {
-     "ref": "paint-karak-stone",
-     "text": ""
-    },
-    {
-     "ref": "paint-reikland-fleshshade",
-     "text": ""
-    },
-    {
-     "ref": "paint-steel-legion-drab",
-     "text": ""
-    },
-    {
-     "ref": "paint-screaming-skull",
-     "text": ""
-    },
-    {
-     "ref": "paint-screamer-pink",
-     "text": ""
-    },
-    {
-     "ref": "paint-cadian-fleshtone",
-     "text": ""
-    },
-    {
-     "ref": "paint-druchii-violet",
-     "text": ""
-    },
-    {
-     "ref": "paint-pink-horror",
-     "text": ""
-    },
-    {
-     "ref": "paint-kislev-flesh",
-     "text": ""
-    },
-    {
      "ref": "paint-berserker-bloodshade",
-     "text": ""
-    },
-    {
-     "ref": "paint-mephiston-red",
      "text": ""
     },
     {
@@ -566,15 +446,135 @@
      "text": ""
     },
     {
+     "ref": "paint-jokaero-orange",
+     "text": ""
+    },
+    {
+     "ref": "paint-doombull-brown",
+     "text": ""
+    },
+    {
+     "ref": "paint-reikland-fleshshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-cadian-fleshtone",
+     "text": ""
+    },
+    {
+     "ref": "paint-mournfang-brown",
+     "text": ""
+    },
+    {
+     "ref": "paint-hashut-copper",
+     "text": ""
+    },
+    {
+     "ref": "paint-xv-88",
+     "text": ""
+    },
+    {
+     "ref": "paint-agrax-earthshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-kislev-flesh",
+     "text": ""
+    },
+    {
+     "ref": "paint-karak-stone",
+     "text": ""
+    },
+    {
+     "ref": "paint-skeleton-horde",
+     "text": ""
+    },
+    {
+     "ref": "paint-liberator-gold",
+     "text": ""
+    },
+    {
+     "ref": "paint-steel-legion-drab",
+     "text": ""
+    },
+    {
      "ref": "paint-iyanden-yellow",
+     "text": ""
+    },
+    {
+     "ref": "paint-krieg-khaki",
      "text": ""
     },
     {
      "ref": "paint-flash-gitz-yellow",
      "text": ""
+    },
+    {
+     "ref": "paint-ushabti-bone",
+     "text": ""
+    },
+    {
+     "ref": "paint-screaming-skull",
+     "text": ""
+    },
+    {
+     "ref": "paint-ogryn-camo",
+     "text": ""
+    },
+    {
+     "ref": "paint-death-guard-green",
+     "text": ""
+    },
+    {
+     "ref": "paint-castellan-green",
+     "text": ""
+    },
+    {
+     "ref": "paint-nihilakh-oxide",
+     "text": ""
+    },
+    {
+     "ref": "paint-druchii-violet",
+     "text": ""
+    },
+    {
+     "ref": "paint-pink-horror",
+     "text": ""
+    },
+    {
+     "ref": "paint-screamer-pink",
+     "text": ""
+    },
+    {
+     "ref": "paint-white-scar",
+     "text": ""
+    },
+    {
+     "ref": "paint-contrast-medium",
+     "text": ""
+    },
+    {
+     "ref": "paint-stormhost-silver",
+     "text": ""
+    },
+    {
+     "ref": "paint-ironbreaker",
+     "text": ""
+    },
+    {
+     "ref": "paint-leadbelcher",
+     "text": ""
+    },
+    {
+     "ref": "paint-nuln-oil",
+     "text": ""
+    },
+    {
+     "ref": "paint-abaddon-black",
+     "text": ""
     }
    ],
-   "page": "recettes/DG-003.html?v=20261222b",
+   "page": "recettes/DG-003.html?v=20261222c",
    "unit": "Blightlord Terminators",
    "name": "DG-003",
    "subtitle": "Blightlord Terminator · 8 sections",
@@ -589,27 +589,11 @@
    "images": [],
    "steps": [
     {
-     "ref": "paint-death-guard-green",
-     "text": ""
-    },
-    {
      "ref": "paint-rhinox-hide",
      "text": ""
     },
     {
-     "ref": "paint-castellan-green",
-     "text": ""
-    },
-    {
-     "ref": "paint-ogryn-camo",
-     "text": ""
-    },
-    {
-     "ref": "paint-krieg-khaki",
-     "text": ""
-    },
-    {
-     "ref": "paint-white-scar",
+     "ref": "paint-mephiston-red",
      "text": ""
     },
     {
@@ -617,111 +601,7 @@
      "text": ""
     },
     {
-     "ref": "paint-doombull-brown",
-     "text": ""
-    },
-    {
-     "ref": "paint-abaddon-black",
-     "text": ""
-    },
-    {
-     "ref": "paint-jokaero-orange",
-     "text": ""
-    },
-    {
-     "ref": "paint-hashut-copper",
-     "text": ""
-    },
-    {
-     "ref": "paint-agrax-earthshade",
-     "text": ""
-    },
-    {
-     "ref": "paint-liberator-gold",
-     "text": ""
-    },
-    {
-     "ref": "paint-stormhost-silver",
-     "text": ""
-    },
-    {
-     "ref": "paint-nihilakh-oxide",
-     "text": ""
-    },
-    {
-     "ref": "paint-leadbelcher",
-     "text": ""
-    },
-    {
-     "ref": "paint-nuln-oil",
-     "text": ""
-    },
-    {
-     "ref": "paint-ironbreaker",
-     "text": ""
-    },
-    {
-     "ref": "paint-ushabti-bone",
-     "text": ""
-    },
-    {
-     "ref": "paint-skeleton-horde",
-     "text": ""
-    },
-    {
-     "ref": "paint-contrast-medium",
-     "text": ""
-    },
-    {
-     "ref": "paint-xv-88",
-     "text": ""
-    },
-    {
-     "ref": "paint-mournfang-brown",
-     "text": ""
-    },
-    {
-     "ref": "paint-karak-stone",
-     "text": ""
-    },
-    {
-     "ref": "paint-reikland-fleshshade",
-     "text": ""
-    },
-    {
-     "ref": "paint-steel-legion-drab",
-     "text": ""
-    },
-    {
-     "ref": "paint-screaming-skull",
-     "text": ""
-    },
-    {
-     "ref": "paint-screamer-pink",
-     "text": ""
-    },
-    {
-     "ref": "paint-cadian-fleshtone",
-     "text": ""
-    },
-    {
-     "ref": "paint-druchii-violet",
-     "text": ""
-    },
-    {
-     "ref": "paint-pink-horror",
-     "text": ""
-    },
-    {
-     "ref": "paint-kislev-flesh",
-     "text": ""
-    },
-    {
      "ref": "paint-berserker-bloodshade",
-     "text": ""
-    },
-    {
-     "ref": "paint-mephiston-red",
      "text": ""
     },
     {
@@ -733,15 +613,135 @@
      "text": ""
     },
     {
+     "ref": "paint-jokaero-orange",
+     "text": ""
+    },
+    {
+     "ref": "paint-doombull-brown",
+     "text": ""
+    },
+    {
+     "ref": "paint-reikland-fleshshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-cadian-fleshtone",
+     "text": ""
+    },
+    {
+     "ref": "paint-mournfang-brown",
+     "text": ""
+    },
+    {
+     "ref": "paint-hashut-copper",
+     "text": ""
+    },
+    {
+     "ref": "paint-xv-88",
+     "text": ""
+    },
+    {
+     "ref": "paint-agrax-earthshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-kislev-flesh",
+     "text": ""
+    },
+    {
+     "ref": "paint-karak-stone",
+     "text": ""
+    },
+    {
+     "ref": "paint-skeleton-horde",
+     "text": ""
+    },
+    {
+     "ref": "paint-liberator-gold",
+     "text": ""
+    },
+    {
+     "ref": "paint-steel-legion-drab",
+     "text": ""
+    },
+    {
      "ref": "paint-iyanden-yellow",
+     "text": ""
+    },
+    {
+     "ref": "paint-krieg-khaki",
      "text": ""
     },
     {
      "ref": "paint-flash-gitz-yellow",
      "text": ""
+    },
+    {
+     "ref": "paint-ushabti-bone",
+     "text": ""
+    },
+    {
+     "ref": "paint-screaming-skull",
+     "text": ""
+    },
+    {
+     "ref": "paint-ogryn-camo",
+     "text": ""
+    },
+    {
+     "ref": "paint-death-guard-green",
+     "text": ""
+    },
+    {
+     "ref": "paint-castellan-green",
+     "text": ""
+    },
+    {
+     "ref": "paint-nihilakh-oxide",
+     "text": ""
+    },
+    {
+     "ref": "paint-druchii-violet",
+     "text": ""
+    },
+    {
+     "ref": "paint-pink-horror",
+     "text": ""
+    },
+    {
+     "ref": "paint-screamer-pink",
+     "text": ""
+    },
+    {
+     "ref": "paint-white-scar",
+     "text": ""
+    },
+    {
+     "ref": "paint-contrast-medium",
+     "text": ""
+    },
+    {
+     "ref": "paint-stormhost-silver",
+     "text": ""
+    },
+    {
+     "ref": "paint-ironbreaker",
+     "text": ""
+    },
+    {
+     "ref": "paint-leadbelcher",
+     "text": ""
+    },
+    {
+     "ref": "paint-nuln-oil",
+     "text": ""
+    },
+    {
+     "ref": "paint-abaddon-black",
+     "text": ""
     }
    ],
-   "page": "recettes/DG-004.html?v=20261222b",
+   "page": "recettes/DG-004.html?v=20261222c",
    "unit": "Blightlord Terminators",
    "name": "DG-004",
    "subtitle": "Blightlord Terminator · 8 sections",
@@ -756,27 +756,11 @@
    "images": [],
    "steps": [
     {
-     "ref": "paint-death-guard-green",
-     "text": ""
-    },
-    {
      "ref": "paint-rhinox-hide",
      "text": ""
     },
     {
-     "ref": "paint-castellan-green",
-     "text": ""
-    },
-    {
-     "ref": "paint-ogryn-camo",
-     "text": ""
-    },
-    {
-     "ref": "paint-krieg-khaki",
-     "text": ""
-    },
-    {
-     "ref": "paint-white-scar",
+     "ref": "paint-mephiston-red",
      "text": ""
     },
     {
@@ -784,103 +768,7 @@
      "text": ""
     },
     {
-     "ref": "paint-doombull-brown",
-     "text": ""
-    },
-    {
-     "ref": "paint-abaddon-black",
-     "text": ""
-    },
-    {
-     "ref": "paint-jokaero-orange",
-     "text": ""
-    },
-    {
-     "ref": "paint-hashut-copper",
-     "text": ""
-    },
-    {
-     "ref": "paint-agrax-earthshade",
-     "text": ""
-    },
-    {
-     "ref": "paint-liberator-gold",
-     "text": ""
-    },
-    {
-     "ref": "paint-stormhost-silver",
-     "text": ""
-    },
-    {
-     "ref": "paint-nihilakh-oxide",
-     "text": ""
-    },
-    {
-     "ref": "paint-leadbelcher",
-     "text": ""
-    },
-    {
-     "ref": "paint-nuln-oil",
-     "text": ""
-    },
-    {
-     "ref": "paint-ironbreaker",
-     "text": ""
-    },
-    {
-     "ref": "paint-ushabti-bone",
-     "text": ""
-    },
-    {
-     "ref": "paint-skeleton-horde",
-     "text": ""
-    },
-    {
-     "ref": "paint-contrast-medium",
-     "text": ""
-    },
-    {
-     "ref": "paint-xv-88",
-     "text": ""
-    },
-    {
-     "ref": "paint-mournfang-brown",
-     "text": ""
-    },
-    {
-     "ref": "paint-karak-stone",
-     "text": ""
-    },
-    {
-     "ref": "paint-reikland-fleshshade",
-     "text": ""
-    },
-    {
-     "ref": "paint-steel-legion-drab",
-     "text": ""
-    },
-    {
-     "ref": "paint-screaming-skull",
-     "text": ""
-    },
-    {
-     "ref": "paint-thunderhawk-blue",
-     "text": ""
-    },
-    {
-     "ref": "paint-drakenhof-nightshade",
-     "text": ""
-    },
-    {
-     "ref": "paint-blue-horror",
-     "text": ""
-    },
-    {
      "ref": "paint-berserker-bloodshade",
-     "text": ""
-    },
-    {
-     "ref": "paint-mephiston-red",
      "text": ""
     },
     {
@@ -892,15 +780,127 @@
      "text": ""
     },
     {
+     "ref": "paint-jokaero-orange",
+     "text": ""
+    },
+    {
+     "ref": "paint-doombull-brown",
+     "text": ""
+    },
+    {
+     "ref": "paint-reikland-fleshshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-mournfang-brown",
+     "text": ""
+    },
+    {
+     "ref": "paint-hashut-copper",
+     "text": ""
+    },
+    {
+     "ref": "paint-xv-88",
+     "text": ""
+    },
+    {
+     "ref": "paint-agrax-earthshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-karak-stone",
+     "text": ""
+    },
+    {
+     "ref": "paint-skeleton-horde",
+     "text": ""
+    },
+    {
+     "ref": "paint-liberator-gold",
+     "text": ""
+    },
+    {
+     "ref": "paint-steel-legion-drab",
+     "text": ""
+    },
+    {
      "ref": "paint-iyanden-yellow",
+     "text": ""
+    },
+    {
+     "ref": "paint-krieg-khaki",
      "text": ""
     },
     {
      "ref": "paint-flash-gitz-yellow",
      "text": ""
+    },
+    {
+     "ref": "paint-ushabti-bone",
+     "text": ""
+    },
+    {
+     "ref": "paint-screaming-skull",
+     "text": ""
+    },
+    {
+     "ref": "paint-ogryn-camo",
+     "text": ""
+    },
+    {
+     "ref": "paint-death-guard-green",
+     "text": ""
+    },
+    {
+     "ref": "paint-castellan-green",
+     "text": ""
+    },
+    {
+     "ref": "paint-nihilakh-oxide",
+     "text": ""
+    },
+    {
+     "ref": "paint-thunderhawk-blue",
+     "text": ""
+    },
+    {
+     "ref": "paint-blue-horror",
+     "text": ""
+    },
+    {
+     "ref": "paint-drakenhof-nightshade",
+     "text": ""
+    },
+    {
+     "ref": "paint-white-scar",
+     "text": ""
+    },
+    {
+     "ref": "paint-contrast-medium",
+     "text": ""
+    },
+    {
+     "ref": "paint-stormhost-silver",
+     "text": ""
+    },
+    {
+     "ref": "paint-ironbreaker",
+     "text": ""
+    },
+    {
+     "ref": "paint-leadbelcher",
+     "text": ""
+    },
+    {
+     "ref": "paint-nuln-oil",
+     "text": ""
+    },
+    {
+     "ref": "paint-abaddon-black",
+     "text": ""
     }
    ],
-   "page": "recettes/DG-005.html?v=20261222b",
+   "page": "recettes/DG-005.html?v=20261222c",
    "unit": "Blightlord Terminators",
    "name": "DG-005",
    "subtitle": "Blightlord Terminator · 8 sections",
