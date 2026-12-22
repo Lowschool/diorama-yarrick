@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Blightlord Terminator — fiche recette</title>
 <style>
-@font-face{font-family:Cinzel;src:url(../../polices/cinzel-latin-700-normal.woff2?v=202612220130);font-weight:700}
-@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-400-normal.woff2?v=202612220130)}
-@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-700-normal.woff2?v=202612220130);font-weight:700}
-@font-face{font-family:Barlow;src:url(../../polices/barlow-latin-700-normal.woff2?v=202612220130);font-weight:700}
+@font-face{font-family:Cinzel;src:url(../../polices/cinzel-latin-700-normal.woff2?v=202612220140);font-weight:700}
+@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-400-normal.woff2?v=202612220140)}
+@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-700-normal.woff2?v=202612220140);font-weight:700}
+@font-face{font-family:Barlow;src:url(../../polices/barlow-latin-700-normal.woff2?v=202612220140);font-weight:700}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#06090d;padding:56px 0 90px;display:flex;flex-direction:column;align-items:center;gap:18px;-webkit-text-size-adjust:100%}
 .sheet{box-shadow:0 10px 30px rgba(0,0,0,.6)}
@@ -145,7 +145,7 @@ document.body.style.setProperty("--L","url(logo-dg.png?v=20261221a)");
 const only="1";
 document.getElementById("out").outerHTML=MIXERS.filter((m,i)=>only==null||+only==i).map(m=>page1(m,R.length)).join("");
 
-document.body.insertAdjacentHTML("afterbegin",'<a id="blason" href="../../" aria-label="Retour à l’accueil"><img src="../../blason.svg?v=202612220130" alt=""></a><a id="retour" href="../index.html#recettes">‹ RETOUR</a><div id="barre"><span id="btxt"></span><button class="go" type="button">VOIR LA LISTE</button><button class="x" type="button">✕</button></div>');
+document.body.insertAdjacentHTML("afterbegin",'<a id="blason" href="../../" aria-label="Retour à l’accueil"><img src="../../blason.svg?v=202612220140" alt=""></a><a id="retour" href="../index.html#recettes">‹ RETOUR</a><div id="barre"><span id="btxt"></span><button class="go" type="button">VOIR LA LISTE</button><button class="x" type="button">✕</button></div>');
 const VUES=[["P10","face"],["P11","dos"],["P12","profil"]];
 document.body.insertAdjacentHTML("beforeend",'<div id="lb"><button class="close" type="button">FERMER ✕</button><button class="nav prev" type="button">‹</button><img class="big" alt=""><div class="cap"></div><div class="th">'+VUES.map((v,i)=>'<img data-i="'+i+'" src="../photos/blightlord-terminators/'+v[0]+'-mini.jpg?v=20261219b" alt="'+v[1]+'">').join("")+'</div><button class="nav next" type="button">›</button></div>');
 const lb=document.getElementById("lb");let vi=0;
@@ -157,8 +157,8 @@ lb.querySelectorAll(".th img").forEach(t=>t.addEventListener("click",()=>vue(+t.
 lb.addEventListener("click",e=>{if(e.target===lb)lb.classList.remove("on")});
 addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="Escape")lb.classList.remove("on");if(e.key==="ArrowLeft")vue(vi-1);if(e.key==="ArrowRight")vue(vi+1)});
 let tx=null;lb.addEventListener("touchstart",e=>{tx=e.touches[0].clientX},{passive:true});lb.addEventListener("touchend",e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)vue(vi+(d<0?1:-1));tx=null});
-function sel(sec){const pl=document.getElementById("plist"),bar=document.getElementById("barre");
- if(sec)sec.classList.toggle("on");else document.querySelectorAll(".sec.on").forEach(e=>e.classList.remove("on"));
+function sel(sec,force){const pl=document.getElementById("plist"),bar=document.getElementById("barre");
+ if(sec)sec.classList.toggle("on",force);else document.querySelectorAll(".sec.on").forEach(e=>e.classList.remove("on"));
  const on=[...document.querySelectorAll(".sec.on")],ps=new Set();on.forEach(e=>e.dataset.paints.split("|").forEach(x=>ps.add(x)));
  document.querySelectorAll(".prow").forEach(r=>r.classList.toggle("on",ps.has(r.dataset.p)));
  pl.classList.toggle("hlon",on.length>0);
@@ -168,7 +168,7 @@ function sel(sec){const pl=document.getElementById("plist"),bar=document.getElem
  bar.style.display=(r.bottom<0||r.top>innerHeight)?"flex":"none"}
 addEventListener("scroll",()=>{const pl=document.getElementById("plist");if(!pl.classList.contains("hlon"))return;const r=pl.getBoundingClientRect();document.getElementById("barre").style.display=(r.bottom<0||r.top>innerHeight)?"flex":"none"},{passive:true});
 document.querySelectorAll(".sec").forEach(e=>e.addEventListener("click",()=>sel(e)));
-document.querySelectorAll(".sec").forEach(e=>{e.classList.add("ferme");const n=e.querySelectorAll(".step").length;const b=document.createElement("button");b.type="button";b.className="plie";b.innerHTML=n+" ÉTAPES <i></i>";b.addEventListener("click",ev=>{ev.stopPropagation();e.classList.toggle("ferme")});e.firstElementChild.appendChild(b)});
+document.querySelectorAll(".sec").forEach(e=>{e.classList.add("ferme");const n=e.querySelectorAll(".step").length;const b=document.createElement("button");b.type="button";b.className="plie";b.innerHTML=n+" ÉTAPES <i></i>";b.addEventListener("click",ev=>{ev.stopPropagation();sel(e,!e.classList.toggle("ferme"))});e.firstElementChild.appendChild(b)});
 document.querySelectorAll(".sheet").forEach(sh=>{const pr=[...sh.querySelectorAll("div")].find(d=>d.nextElementSibling&&d.nextElementSibling.classList.contains("sec")&&!d.classList.contains("sec"));if(pr)pr.insertAdjacentHTML("afterend",'<div class="toutes"><button type="button" data-a="0">TOUT DÉPLIER</button><button type="button" data-a="1">TOUT REPLIER</button></div>')});
 document.querySelectorAll(".toutes button").forEach(b=>b.addEventListener("click",()=>{const f=b.dataset.a==="1";b.closest(".sheet").querySelectorAll(".sec").forEach(e=>e.classList.toggle("ferme",f))}));
 document.querySelector("#barre .go").addEventListener("click",()=>{document.getElementById("plist").scrollIntoView({behavior:"smooth",block:"center"});document.getElementById("barre").style.display="none"});
