@@ -3,10 +3,10 @@
 .tzh{display:flex;align-items:center;gap:16px;margin:2px 4px 14px}
 html body main .tzh h2{font:700 19px/1.2 "InterM",sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#eef2f6!important;margin:0;flex:none;text-shadow:none}
 .tzbar{flex:1;height:14px;border-radius:7px;background:#0b1016;overflow:hidden;min-width:60px}
-.tzbar i,.tfill{display:block;height:100%;width:0;background:linear-gradient(90deg,#43bfae,#17777a);transition:width .45s ease}
+.tzbar i,.tfill{display:block;height:100%;width:0;background:linear-gradient(90deg,#f2a81d,#d47a08);transition:width .45s ease}
 .tzh b{flex:none;font-weight:700;font-size:16px;color:#d6dde4;font-variant-numeric:tabular-nums}
 .t{border:1px solid #6a849e;border-radius:12px;background:#1f2b38;box-shadow:0 8px 18px rgba(0,0,0,.45);overflow:hidden;min-width:0}
-.t.open{border-color:#43bfae}
+.t.open{border-color:#f2a81d}
 html body .tb{position:relative;display:flex;align-items:center;gap:10px;width:100%;min-height:68px;padding:12px 14px;border:0;background:#35495d;color:#fff;text-align:left;font-weight:600;font-size:17px;line-height:1.25;cursor:pointer;overflow:hidden}
 .tfill{position:absolute;left:0;top:0;bottom:0}
 .tb>span{position:relative;text-shadow:0 1px 3px rgba(0,0,0,.85),0 0 2px rgba(0,0,0,.6)}
@@ -22,7 +22,7 @@ html body .tb{position:relative;display:flex;align-items:center;gap:10px;width:1
 html body .sub1{flex:1;min-width:0;display:flex;align-items:center;gap:12px;min-height:48px;border:0;background:none;padding:6px 0;text-align:left;font-size:16px;color:#e3e8ed;cursor:pointer}
 .box{flex:none;width:26px;height:26px;border-radius:7px;border:2px solid #7f97ae;display:flex;align-items:center;justify-content:center}
 .box svg{width:18px;height:18px;stroke:#fff;stroke-width:3.4;fill:none;opacity:0}
-.sub1[aria-checked=true] .box{background:#2d9b94;border-color:#2d9b94}.sub1[aria-checked=true] .box svg{opacity:1}
+.sub1[aria-checked=true] .box{background:#e39113;border-color:#e39113}.sub1[aria-checked=true] .box svg{opacity:1}
 .sub1[aria-checked=true] .st{color:#a5b3c1;text-decoration:line-through}
 .st{overflow-wrap:anywhere;min-width:0}
 html body .x{flex:none;width:44px;height:44px;border:0;background:none;color:#a5b3c1;font-size:22px;cursor:pointer}
@@ -30,18 +30,18 @@ html body .x{flex:none;width:44px;height:44px;border:0;background:none;color:#a5
 .add input,.fld{flex:1;min-width:0;width:100%;min-height:46px;border-radius:9px;border:1px solid #6a849e;background:#10161c;color:#eef2f6;font:500 16px "InterM",sans-serif;padding:8px 12px}
 .add input::placeholder,.fld::placeholder{color:#93a4b4}
 html body .btn{min-height:46px;border-radius:9px;border:1px solid #6a849e;background:#1f2a35;color:#e3e8ed;font-weight:700;font-size:15px;padding:0 16px;cursor:pointer}
-html body .btn.or{border:0;background:linear-gradient(90deg,#43bfae,#17777a);color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6)}
+html body .btn.or{border:0;background:linear-gradient(90deg,#f2a81d,#d47a08);color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6)}
 .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-:is(button,input,textarea):focus-visible{outline:3px solid #a6eadf;outline-offset:2px}
+:is(button,input,textarea):focus-visible{outline:3px solid #ffd98a;outline-offset:2px}
 .tb:focus-visible{outline-offset:-3px}
 .none{color:#bcc6d0;margin:0;padding:10px 4px}
 .tlist{display:flex;flex-direction:column;gap:8px}
 .tlist .tb{min-height:58px}
-.tznew{border-color:#43bfae}.filt{flex-wrap:wrap}
-html body .znew:not(.on){color:#8fded1}
+.tznew{border-color:#f2a81d}.filt{flex-wrap:wrap}
+html body .znew:not(.on){color:#ffc861}
 .filt{display:flex;gap:6px;margin:0 0 12px}
 html body .filt button{min-height:44px;padding:0 16px;border-radius:9px;border:1px solid #4f6479;background:#10161c;color:#bcc6d0;font-weight:700;font-size:15px}
-html body .filt button[aria-pressed=true]{border-color:#43bfae;color:#fff;background:#183a3f}
+html body .filt button[aria-pressed=true]{border-color:#f2a81d;color:#fff;background:#4b3414}
 .tlist .tbody{padding-left:20px;padding-right:20px}
 @media (max-width:600px){.tzh{flex-wrap:wrap;gap:8px 12px}html body main .tzh h2{flex:1}.tzbar{order:3;flex:1 1 100%}.tlist .tn{display:none}}
 @media (prefers-reduced-motion:reduce){.tzbar i,.tfill,.tb svg{transition:none!important}}
