@@ -26,6 +26,37 @@ function tkCharger(cle, taches) {
   return liste;
 }
 
+/* ---- synchro entre appareils ---- */
+// Adresse /exec du script Google de Skw (synchro/script-google.gs). Vide = pas de synchro.
+var TK_SYNC = "";
+function tkScore(f) { return f.deleted ? 1000 : (f.subs || []).filter(function (s) { return s.done; }).length + (f.done ? 100 : f.pct || 0); }
+// À dates égales (coches d'avant les tickets, at = 0), la fiche la plus avancée gagne. Même règle dans le script Google.
+function tkPlusRecente(a, b) { var d = (Number(a.at) || 0) - (Number(b.at) || 0); return d ? d > 0 : tkScore(a) > tkScore(b); }
+function tkValide(f) {
+  return !!f && typeof f === "object" && isFinite(f.at) && (!f.subs || Array.isArray(f.subs) && f.subs.every(function (s) { return s && typeof s.id === "string" && typeof s.title === "string"; }))
+    && (!f.title || typeof f.title === "string");
+}
+// Envoie les fiches de cet appareil, reçoit la fusion. pret() peut refuser de l'appliquer tout de suite
+// (saisie en cours). Rend true si quelque chose a changé ici.
+function tkSynchroniser(cleCoches, pret) {
+  var cle = tkCle(cleCoches);
+  // Content-Type texte : Apps Script ne répond pas aux requêtes de contrôle CORS.
+  return fetch(TK_SYNC, {method: "POST", headers: {"Content-Type": "text/plain;charset=utf-8"}, body: JSON.stringify({k: cle, etat: tkLire(cle)})})
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (rep) {
+      if (!rep || !rep.etat) throw new Error("Réponse inattendue");
+      if (pret && !pret()) return false;
+      // Relu maintenant : un changement a pu être fait pendant l'échange.
+      var ici = tkLire(cle), change = false;
+      Object.keys(rep.etat).forEach(function (id) {
+        var f = rep.etat[id]; if (!tkValide(f)) return;
+        if (ici[id] ? JSON.stringify(ici[id]) !== JSON.stringify(f) && !tkPlusRecente(ici[id], f) : true) { ici[id] = f; change = true; }
+      });
+      if (change) localStorage.setItem(cle, JSON.stringify(ici));
+      return change;
+    });
+}
+
 /* ---- page projet ---- */
 var tkCreation = false, tkCategorie = null, tkOuvert = null, tkRenomme = null, tkFiltre = {}, tkBrouillons = {}, tkLargeurs = {};
 function tkZone(t) { return ZONES.some(function (z) { return z[0] === t.zone; }) ? t.zone : "Général"; }
@@ -33,6 +64,28 @@ function tkRef(t) { return tkZone(t).normalize("NFD").replace(/[^A-Za-z]/g, "").
 function tkEcrire(id, fiche, at) {
   var cle = tkCle(KEY), f = tkLire(cle); fiche.at = at == null ? Date.now() : at; f[id] = fiche;
   try { localStorage.setItem(cle, JSON.stringify(f)); } catch (e) { toast("Impossible d'enregistrer sur cet appareil : ce changement sera perdu à la fermeture."); }
+  if (at == null) tkBientot();
+}
+var tkSource = [], tkEnCours = false, tkEncore = false, tkMinuteur = null, tkEtat = "";
+function tkBientot() { if (!TK_SYNC) return; clearTimeout(tkMinuteur); tkMinuteur = setTimeout(tkSync, 700); }
+function tkTexteEtat() { return TK_SYNC ? tkEtat || "Synchronisation…" : "Tes tickets sont enregistrés sur cet appareil."; }
+function tkSync() {
+  if (!TK_SYNC) return;
+  if (tkEnCours) { tkEncore = true; return; }
+  tkEnCours = true;
+  tkSynchroniser(KEY, function () { var a = document.activeElement; return !(a && a.tagName === "INPUT" && a.value); }).then(function (change) {
+    tkEtat = "Synchronisé à " + new Date().toLocaleTimeString("fr-FR", {hour: "2-digit", minute: "2-digit"}) + ".";
+    if (change) { tkInstaller(); render(); }
+  }).catch(function () { tkEtat = "Pas de connexion à la synchro : tes changements sont gardés ici et partiront plus tard."; }).then(function () {
+    tkEnCours = false; if ($("tketat")) $("tketat").textContent = tkTexteEtat();
+    if (tkEncore) { tkEncore = false; tkBientot(); }
+  });
+}
+function tkDemarrerSync() {
+  if (!TK_SYNC || tkDemarrerSync.fait) return; tkDemarrerSync.fait = true; tkSync();
+  setInterval(function () { if (!document.hidden) tkSync(); }, 20000);
+  document.addEventListener("visibilitychange", function () { tkSync(); });
+  window.addEventListener("online", tkSync);
 }
 function tkSauver(t, at) {
   var f = {n: t.n, subs: t.subs, done: t.done, pct: t.pct, doneAt: t.doneAt};
@@ -48,9 +101,16 @@ function tkNumero(zone) {
 }
 // À appeler une fois donnees.json reçu. Chaque ticket garde ensuite son numéro (at = 0 : numéroter
 // n'est pas une modification, un autre appareil ne doit pas la préférer à la sienne).
-function tkInstaller() {
-  DATA.tasks = tkCharger(KEY, DATA.tasks);
+function tkInstaller(taches) {
+  if (taches) tkSource = taches;
+  DATA.tasks = tkCharger(KEY, tkSource);
   DATA.tasks.sort(byOrder).forEach(function (t) { if (!t.n) { t.n = tkNumero(tkZone(t)); tkSauver(t, 0); } });
+  // Deux appareils hors ligne ont pu donner le même numéro : le ticket le plus récent en prend un autre.
+  var pris = {};
+  DATA.tasks.slice().sort(function (a, b) { return (a.cree || 0) - (b.cree || 0) || (a.id < b.id ? -1 : 1); }).forEach(function (t) {
+    if (pris[tkRef(t)] && t.perso) { t.n = tkNumero(tkZone(t)); tkSauver(t, (tkLire(tkCle(KEY))[t.id].at || 0) + 1); tkBientot(); }
+    pris[tkRef(t)] = true;
+  });
 }
 function tkChanger(t, fn) {
   var avant = tkFini(t); fn();
@@ -164,6 +224,6 @@ function viewTasks() {
     })),
     tkCreation ? tkPanneau() : null,
     ouvertes.length ? ouvertes.map(function (z) { return tkSection(z[0]); }) : tkCreation ? null : h("div", {class: "zhint"}, "Touche une section pour afficher ses tickets."),
-    h("div", {class: "tools"}, h("button", {type: "button", onclick: tkResume}, "Copier l'état des tickets"), "Tes tickets sont enregistrés sur cet appareil.")
+    h("div", {class: "tools"}, h("button", {type: "button", onclick: tkResume}, "Copier l'état des tickets"), h("span", {id: "tketat"}, tkTexteEtat()))
   ];
 }

@@ -110,6 +110,10 @@ function load() {
 }
 document.addEventListener("visibilitychange", function () { if (!document.hidden) load(); });
 load();
+// Les compteurs tiennent compte des tickets faits sur les autres appareils.
+if (TK_SYNC) fetch("projets.json?v=" + Date.now(), {cache: "no-store"}).then(function (r) { return r.json(); }).then(function (list) {
+  return Promise.all(list.map(function (p) { return tkSynchroniser(p.cleCoches).catch(function () { return false; }); }));
+}).then(function (l) { if (l.some(Boolean)) load(); }).catch(function () {});
 </script>
 <!-- fleurons --><style>.bandeau{max-width:900px!important}.bandeau .sub{text-wrap:balance}</style><script>(function(){function fit(){document.querySelectorAll(".bandeau .sub").forEach(function(e){e.style.width="";var r=document.createRange();r.selectNodeContents(e);var w=0;Array.prototype.forEach.call(r.getClientRects(),function(x){w=Math.max(w,x.width)});if(w)e.style.width=Math.ceil(w+2)+"px";});}window.addEventListener("load",fit);window.addEventListener("resize",fit);if(document.fonts)document.fonts.ready.then(fit);new MutationObserver(fit).observe(document.documentElement,{subtree:true,childList:true,characterData:true});})();</script><!-- /fleurons -->
 <!-- lignes-fond --><style>html{background:repeating-linear-gradient(transparent 0 2px,rgba(255,255,255,.035) 2px 3px),radial-gradient(ellipse 90% 60% at 15% 0%,rgba(80,140,195,.45),transparent 65%),linear-gradient(160deg,#1b2a39 0%,#0f161e 55%,#07090c 100%)!important;background-attachment:fixed!important}</style><!-- /lignes-fond -->

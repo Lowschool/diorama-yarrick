@@ -371,7 +371,7 @@ function route() { var id = location.hash.replace("#", ""); tab = TABS.some(func
 window.addEventListener("hashchange", route);
 function load() {
   fetch("donnees.json?v=" + Date.now(), {cache: "no-store"}).then(function (r) { if (!r.ok) throw 0; return r.json(); })
-    .then(function (d) { DATA = d; tkInstaller(); render(); })
+    .then(function (d) { DATA = d; tkInstaller(d.tasks); render(); tkDemarrerSync(); })
     .catch(function () { $("view").innerHTML = '<div class="empty">Impossible de charger les données. Vérifie la connexion puis recharge la page.</div>'; });
 }
 document.addEventListener("visibilitychange", function () { if (!document.hidden) load(); });
