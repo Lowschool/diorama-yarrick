@@ -241,6 +241,28 @@
    "phase": "Peinture",
    "thumb": "photos/P22-mini.jpg",
    "title": "État actuel du décor"
+  },
+  {
+   "id": "p23",
+   "code": "P23",
+   "date": "2026-12-24",
+   "desc": "Le Krieg à capote bleue posé sur le terrain, dans le cadre.",
+   "full": "photos/P23.jpg",
+   "order": 23,
+   "phase": "Peinture",
+   "thumb": "photos/P23-mini.jpg",
+   "title": "Krieg KR-001 sur le terrain"
+  },
+  {
+   "id": "p24",
+   "code": "P24",
+   "date": "2026-12-24",
+   "desc": "Le même Krieg vu de face, avec le bord rocheux au premier plan.",
+   "full": "photos/P24.jpg",
+   "order": 24,
+   "phase": "Peinture",
+   "thumb": "photos/P24-mini.jpg",
+   "title": "Krieg KR-001 : autre angle"
   }
  ],
  "materials": [
