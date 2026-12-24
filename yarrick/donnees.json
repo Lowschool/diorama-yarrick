@@ -628,6 +628,28 @@
    "order": 603,
    "ref": "72.022",
    "section": "Peintures"
+  },
+  {
+   "id": "paint-ak-grime",
+   "brand": "AK Interactive",
+   "family": "Effets",
+   "hex": "#4b3f2c",
+   "hexApprox": true,
+   "name": "Grime",
+   "order": 701,
+   "ref": "AK Interactive",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-white-spirit",
+   "brand": "",
+   "family": "Effets",
+   "hex": "#dfe3e3",
+   "hexApprox": true,
+   "name": "White Spirit",
+   "order": 702,
+   "ref": "Diluant",
+   "section": "Peintures"
   }
  ],
  "advice": [
@@ -842,7 +864,7 @@
    "title": "KR-001",
    "category": "Figurines",
    "order": 1,
-   "intro": "Fiche KR-001 : 7 sections, de Blue Coat à Buttons & Gold.",
+   "intro": "Fiche KR-001 : 8 sections, de Blue Coat à Grime & White Spirit.",
    "images": [],
    "steps": [
     {
@@ -928,13 +950,21 @@
     {
      "ref": "paint-72051",
      "text": ""
+    },
+    {
+     "ref": "paint-ak-grime",
+     "text": ""
+    },
+    {
+     "ref": "paint-white-spirit",
+     "text": ""
     }
    ],
-   "page": "recettes/KR-001.html?v=20261224d",
+   "page": "recettes/KR-001.html?v=20261224e",
    "unit": "Death Korps of Krieg",
    "name": "KR-001",
-   "subtitle": "Krieg capote bleue · 7 sections",
-   "photo": "recettes/KR-001-photo.jpg?v=20261224d"
+   "subtitle": "Krieg capote bleue · 8 sections",
+   "photo": "recettes/KR-001-photo.jpg?v=20261224e"
   }
  ]
 }
