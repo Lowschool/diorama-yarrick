@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Krieg capote bleue — fiche recette</title>
 <style>
-@font-face{font-family:Cinzel;src:url(../../polices/cinzel-latin-700-normal.woff2?v=202612242100);font-weight:700}
-@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-400-normal.woff2?v=202612242100)}
-@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-700-normal.woff2?v=202612242100);font-weight:700}
-@font-face{font-family:Barlow;src:url(../../polices/barlow-latin-700-normal.woff2?v=202612242100);font-weight:700}
+@font-face{font-family:Cinzel;src:url(../../polices/cinzel-latin-700-normal.woff2?v=202612242145);font-weight:700}
+@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-400-normal.woff2?v=202612242145)}
+@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-700-normal.woff2?v=202612242145);font-weight:700}
+@font-face{font-family:Barlow;src:url(../../polices/barlow-latin-700-normal.woff2?v=202612242145);font-weight:700}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#06090d;padding:56px 0 90px;display:flex;flex-direction:column;align-items:center;gap:18px;-webkit-text-size-adjust:100%}
 .sheet{box-shadow:0 10px 30px rgba(0,0,0,.6)}
@@ -56,7 +56,7 @@ body{padding:58px 0 90px;gap:12px}
 .or{color:#f2a81d}.dim{color:#a5b3c1}
 .cur{display:inline-block;width:.62em;height:1.05em;background:#e2e9f0;vertical-align:-.18em;margin-left:3px;animation:blink 1.06s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-.photo{background:url(KR-001-photo.jpg?v=20261224d) center/cover}
+.photo{background:url(KR-001-photo.jpg?v=20261224e) center/cover}
 .step{display:flex;align-items:center;gap:8px;min-height:28px;font-size:12px}
 .tech{width:128px;flex:none;white-space:pre;color:#bcc6d0}
 .note{color:#a5b3c1;opacity:.85;margin-left:auto;font-size:10.5px;white-space:nowrap}
@@ -87,7 +87,8 @@ const P={ // nom : [référence Vallejo Game Color (vide pour Citadel), couleur]
 "Charcoal":["72.155","#363638"],
 "Averland Sunset":["","#fbb81c"],
 "Balor Brown":["","#8b5910"],
-"Yriel Yellow":["","#ffda00"]};
+"Yriel Yellow":["","#ffda00"],
+"Grime AK":["","#4b3f2c"],"White Spirit":["","#dfe3e3"]};
 const MIXDEF={"BC-COAT": [["Ultramarine Blue", 2], ["Electric Blue", 1]], "BC-RED": [["Bloody Red", 1], ["Gory Red", 1]]};
 const R=[
 {n:"BLUE COAT",s:[["Base coat", [["Ultramarine Blue", 2], ["Electric Blue", 1]], "une seule couche"], ["Highlight", [["BC-COAT", 6], ["Glacier Blue", 1]], "général"], ["Glaze", [["BC-COAT", 1]], "après le highlight"]]},
@@ -96,7 +97,8 @@ const R=[
 {n:"MASK",s:[["Base coat", [["Stonewall Grey", 1], ["Cayman Green", 1]]], ["Shade", [["Neutral Grey", 2], ["Cayman Green", 1]]], ["Highlight", [["Elfic Flesh", 3], ["Cayman Green", 1]]]]},
 {n:"PUTTEES",s:[["Base coat", [["Pale Flesh", 1], ["Sombre Grey", 1]]], ["Shade", [["Neutral Grey", 2], ["Charred Brown", 1]]], ["Highlight", [["Off-White", 2], ["Neutral Grey", 1]]]]},
 {n:"BOOTS",s:[["Base coat", [["Dark Flesh Tone", 1], ["Sombre Grey", 1]]], ["Shade", [["Charred Brown", 2], ["Charcoal", 1]]], ["Highlight", [["Dark Flesh Tone", 2], ["Wolf Grey", 1]]]]},
-{n:"BUTTONS & GOLD",s:[["Base coat", [["Averland Sunset", 1]]], ["Shade", [["Balor Brown", 1]]], ["Highlight", [["Yriel Yellow", 1]]]]}];
+{n:"BUTTONS & GOLD",s:[["Base coat", [["Averland Sunset", 1]]], ["Shade", [["Balor Brown", 1]]], ["Highlight", [["Yriel Yellow", 1]]]]},
+{n:"GRIME & WHITE SPIRIT",s:[["Grime",[["Grime AK",1]],"toute la figurine"],["White Spirit",[["White Spirit",1]],"nettoyage partiel"]]}];
 // liste des peintures, dans l'ordre d'apparition
 const LIST=[];R.forEach(s=>s.s.forEach(t=>t[1].forEach(([n])=>{const ns=MIXDEF[n]?MIXDEF[n].map(x=>x[0]):[n];ns.forEach(x=>{if(!LIST.includes(x))LIST.push(x)})})));
 const rgb=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));
@@ -138,7 +140,7 @@ const secHTML=(s,i,mx)=>`<div class="sec" data-i="${i}" data-n="${s.n}" data-pai
 const prompt=(txt,cur=true)=>`<div style="font-size:13px;margin:0 0 10px"><span class="dim">C:\\KRIEG\\KR-001&gt;</span> ${txt}${cur?'<span class="cur"></span>':""}</div>`;
 
 function page1(mx,split){return `<div class="sheet">
-<div style="text-align:center"><img src="../../blason.svg?v=202612242100" alt="" style="height:84px;display:inline-block"><div style="height:1px;background:rgba(165,179,193,.4);margin:8px 80px 6px"></div>
+<div style="text-align:center"><img src="../../blason.svg?v=202612242145" alt="" style="height:84px;display:inline-block"><div style="height:1px;background:rgba(165,179,193,.4);margin:8px 80px 6px"></div>
 <div class="or" style="font:700 14px Cinzel;letter-spacing:7px">DEATH KORPS OF KRIEG</div>
 <div style="font:700 38px Cinzel;letter-spacing:3px;text-shadow:3px 4px 6px rgba(0,0,0,.7)">KRIEG CAPOTE BLEUE</div>
 <div style="height:1px;background:rgba(165,179,193,.4);margin:4px 80px 6px"></div>
@@ -153,7 +155,7 @@ function page1(mx,split){return `<div class="sheet">
 const only="1";
 document.getElementById("out").outerHTML=MIXERS.filter((m,i)=>only==null||+only==i).map(m=>page1(m,R.length)).join("");
 
-document.body.insertAdjacentHTML("afterbegin",'<a id="blason" href="../../" aria-label="Retour à l’accueil"><img src="../../blason.svg?v=202612242100" alt=""></a><a id="retour" href="../index.html#recettes">‹ RETOUR</a><div id="barre"><span id="btxt"></span><button class="go" type="button">VOIR LA LISTE</button><button class="x" type="button">✕</button></div>');
+document.body.insertAdjacentHTML("afterbegin",'<a id="blason" href="../../" aria-label="Retour à l’accueil"><img src="../../blason.svg?v=202612242145" alt=""></a><a id="retour" href="../index.html#recettes">‹ RETOUR</a><div id="barre"><span id="btxt"></span><button class="go" type="button">VOIR LA LISTE</button><button class="x" type="button">✕</button></div>');
 function sel(sec,force){const pl=document.getElementById("plist"),bar=document.getElementById("barre");
  if(sec)sec.classList.toggle("on",force);else document.querySelectorAll(".sec.on").forEach(e=>e.classList.remove("on"));
  const on=[...document.querySelectorAll(".sec.on")],ps=new Set();on.forEach(e=>e.dataset.paints.split("|").forEach(x=>ps.add(x)));
