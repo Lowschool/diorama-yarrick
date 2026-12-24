@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Krieg capote bleue — fiche recette</title>
 <style>
-@font-face{font-family:Cinzel;src:url(../../polices/cinzel-latin-700-normal.woff2?v=202612242011);font-weight:700}
-@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-400-normal.woff2?v=202612242011)}
-@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-700-normal.woff2?v=202612242011);font-weight:700}
-@font-face{font-family:Barlow;src:url(../../polices/barlow-latin-700-normal.woff2?v=202612242011);font-weight:700}
+@font-face{font-family:Cinzel;src:url(../../polices/cinzel-latin-700-normal.woff2?v=202612242036);font-weight:700}
+@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-400-normal.woff2?v=202612242036)}
+@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-700-normal.woff2?v=202612242036);font-weight:700}
+@font-face{font-family:Barlow;src:url(../../polices/barlow-latin-700-normal.woff2?v=202612242036);font-weight:700}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#06090d;padding:56px 0 90px;display:flex;flex-direction:column;align-items:center;gap:18px;-webkit-text-size-adjust:100%}
 .sheet{box-shadow:0 10px 30px rgba(0,0,0,.6)}
@@ -138,7 +138,7 @@ const secHTML=(s,i,mx)=>`<div class="sec" data-i="${i}" data-n="${s.n}" data-pai
 const prompt=(txt,cur=true)=>`<div style="font-size:13px;margin:0 0 10px"><span class="dim">C:\\KRIEG\\KR-001&gt;</span> ${txt}${cur?'<span class="cur"></span>':""}</div>`;
 
 function page1(mx,split){return `<div class="sheet">
-<div style="text-align:center"><img src="../../blason.svg?v=202612242011" alt="" style="height:84px;display:inline-block"><div style="height:1px;background:rgba(165,179,193,.4);margin:8px 80px 6px"></div>
+<div style="text-align:center"><img src="../../blason.svg?v=202612242036" alt="" style="height:84px;display:inline-block"><div style="height:1px;background:rgba(165,179,193,.4);margin:8px 80px 6px"></div>
 <div class="or" style="font:700 14px Cinzel;letter-spacing:7px">DEATH KORPS OF KRIEG</div>
 <div style="font:700 38px Cinzel;letter-spacing:3px;text-shadow:3px 4px 6px rgba(0,0,0,.7)">KRIEG CAPOTE BLEUE</div>
 <div style="height:1px;background:rgba(165,179,193,.4);margin:4px 80px 6px"></div>
@@ -153,7 +153,7 @@ function page1(mx,split){return `<div class="sheet">
 const only="1";
 document.getElementById("out").outerHTML=MIXERS.filter((m,i)=>only==null||+only==i).map(m=>page1(m,R.length)).join("");
 
-document.body.insertAdjacentHTML("afterbegin",'<a id="blason" href="../../" aria-label="Retour à l’accueil"><img src="../../blason.svg?v=202612242011" alt=""></a><a id="retour" href="../index.html#recettes">‹ RETOUR</a><div id="barre"><span id="btxt"></span><button class="go" type="button">VOIR LA LISTE</button><button class="x" type="button">✕</button></div>');
+document.body.insertAdjacentHTML("afterbegin",'<a id="blason" href="../../" aria-label="Retour à l’accueil"><img src="../../blason.svg?v=202612242036" alt=""></a><a id="retour" href="../index.html#recettes">‹ RETOUR</a><div id="barre"><span id="btxt"></span><button class="go" type="button">VOIR LA LISTE</button><button class="x" type="button">✕</button></div>');
 function sel(sec,force){const pl=document.getElementById("plist"),bar=document.getElementById("barre");
  if(sec)sec.classList.toggle("on",force);else document.querySelectorAll(".sec.on").forEach(e=>e.classList.remove("on"));
  const on=[...document.querySelectorAll(".sec.on")],ps=new Set();on.forEach(e=>e.dataset.paints.split("|").forEach(x=>ps.add(x)));
