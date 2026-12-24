@@ -59,8 +59,13 @@ function tkSynchroniser(cleCoches, pret) {
 
 /* ---- page projet ---- */
 var tkCreation = false, tkCategorie = null, tkOuvert = null, tkRenomme = null, tkFiltre = {}, tkBrouillons = {}, tkLargeurs = {};
-function tkZone(t) { return ZONES.some(function (z) { return z[0] === t.zone; }) ? t.zone : "Général"; }
-function tkRef(t) { return tkZone(t).normalize("NFD").replace(/[^A-Za-z]/g, "").slice(0, 3).toUpperCase() + "-" + ("00" + t.n).slice(-3); }
+// ZONES_FUSION (facultatif, dans la page) : catégorie retirée -> catégorie qui affiche ses tickets.
+// Ces tickets gardent leur zone et leur numéro d'origine (TER-001), donc rien à migrer entre appareils.
+function tkFusion(zone) { return (window.ZONES_FUSION || {})[zone]; }
+function tkOrigine(t) { return tkFusion(t.zone) || ZONES.some(function (z) { return z[0] === t.zone; }) ? t.zone : "Général"; }
+function tkZone(t) { return tkFusion(t.zone) || tkOrigine(t); }
+function tkParNumero(a, b) { return !!tkFusion(a.zone) - !!tkFusion(b.zone) || tkOrigine(a).localeCompare(tkOrigine(b)) || a.n - b.n; }
+function tkRef(t) { return tkOrigine(t).normalize("NFD").replace(/[^A-Za-z]/g, "").slice(0, 3).toUpperCase() + "-" + ("00" + t.n).slice(-3); }
 function tkEcrire(id, fiche, at) {
   var cle = tkCle(KEY), f = tkLire(cle); fiche.at = at == null ? Date.now() : at; f[id] = fiche;
   try { localStorage.setItem(cle, JSON.stringify(f)); } catch (e) { toast("Impossible d'enregistrer sur cet appareil : ce changement sera perdu à la fermeture."); }
@@ -95,7 +100,7 @@ function tkSauver(t, at) {
 }
 function tkNumero(zone) {
   var max = 0, f = tkLire(tkCle(KEY));
-  DATA.tasks.forEach(function (t) { if (tkZone(t) === zone) max = Math.max(max, t.n); });
+  DATA.tasks.forEach(function (t) { if (tkOrigine(t) === zone) max = Math.max(max, t.n); });
   Object.keys(f).forEach(function (id) { if (f[id].deleted && f[id].zone === zone) max = Math.max(max, f[id].n || 0); });
   return max + 1;
 }
@@ -104,11 +109,11 @@ function tkNumero(zone) {
 function tkInstaller(taches) {
   if (taches) tkSource = taches;
   DATA.tasks = tkCharger(KEY, tkSource);
-  DATA.tasks.sort(byOrder).forEach(function (t) { if (!t.n) { t.n = tkNumero(tkZone(t)); tkSauver(t, 0); } });
+  DATA.tasks.sort(byOrder).forEach(function (t) { if (!t.n) { t.n = tkNumero(tkOrigine(t)); tkSauver(t, 0); } });
   // Deux appareils hors ligne ont pu donner le même numéro : le ticket le plus récent en prend un autre.
   var pris = {};
   DATA.tasks.slice().sort(function (a, b) { return (a.cree || 0) - (b.cree || 0) || (a.id < b.id ? -1 : 1); }).forEach(function (t) {
-    if (pris[tkRef(t)] && t.perso) { t.n = tkNumero(tkZone(t)); tkSauver(t, (tkLire(tkCle(KEY))[t.id].at || 0) + 1); tkBientot(); }
+    if (pris[tkRef(t)] && t.perso) { t.n = tkNumero(tkOrigine(t)); tkSauver(t, (tkLire(tkCle(KEY))[t.id].at || 0) + 1); tkBientot(); }
     pris[tkRef(t)] = true;
   });
 }
@@ -128,7 +133,7 @@ function tkCreer(zone, titre) {
   try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {}); } catch (e) {}
 }
 function tkSupprimer(t) {
-  DATA.tasks = DATA.tasks.filter(function (x) { return x.id !== t.id; }); tkEcrire(t.id, {deleted: true, n: t.n, zone: tkZone(t)});
+  DATA.tasks = DATA.tasks.filter(function (x) { return x.id !== t.id; }); tkEcrire(t.id, {deleted: true, n: t.n, zone: tkOrigine(t)});
   tkOuvert = null; render();
   tkAnnulable("Ticket supprimé.", function () { DATA.tasks = DATA.tasks.filter(function (x) { return x.id !== t.id; }).concat(t); tkSauver(t); render(); });
 }
@@ -179,7 +184,7 @@ function tkTicket(t) {
 }
 function tkSection(z) {
   var items = DATA.tasks.filter(function (t) { return tkZone(t) === z; }).sort(function (a, b) {
-    return (tkFini(a) && a.id !== tkOuvert) - (tkFini(b) && b.id !== tkOuvert) || a.n - b.n; });
+    return (tkFini(a) && a.id !== tkOuvert) - (tkFini(b) && b.id !== tkOuvert) || tkParNumero(a, b); });
   var filtre = tkFiltre[z] || "ouverts";
   var p = items.length ? Math.floor(items.reduce(function (s, t) { return s + tkPct(t); }, 0) / items.length) : 0;
   var vus = items.filter(function (t) { return filtre === "tous" || t.id === tkOuvert || (filtre === "fermes") === tkFini(t); });
@@ -202,7 +207,7 @@ function tkPanneau() {
 }
 function tkResume() {
   var txt = document.querySelector("h1").textContent + ", état au " + new Date().toLocaleDateString("fr-FR") + " :\n" + ZONES.map(function (z) {
-    return DATA.tasks.filter(function (t) { return tkZone(t) === z[0]; }).sort(function (a, b) { return a.n - b.n; }).map(function (t) {
+    return DATA.tasks.filter(function (t) { return tkZone(t) === z[0]; }).sort(tkParNumero).map(function (t) {
       return "- " + tkRef(t) + " " + t.title + " : " + tkPct(t) + " %" + t.subs.map(function (s) { return "\n    [" + (s.done ? "x" : " ") + "] " + s.title; }).join(""); }).join("\n");
   }).filter(Boolean).join("\n");
   if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function () { toast("Copié. Colle-le dans ta discussion avec Claude."); }, function () { prompt("Copie ce texte :", txt); });
@@ -215,7 +220,7 @@ function viewTasks() {
   return [
     h("div", {class: "zbar", role: "group", "aria-label": "Sections"},
       h("button", {type: "button", class: "zbtn znew" + (tkCreation ? " on" : ""), "aria-expanded": String(tkCreation), onclick: function () {
-        tkCreation = !tkCreation; if (tkCreation && !tkCategorie) tkCategorie = openZones.length ? openZones[openZones.length - 1] : ZONES[0][0];
+        tkCreation = !tkCreation; if (tkCreation && !tkCategorie) tkCategorie = openZones.filter(function (n) { return ZONES.some(function (z) { return z[0] === n; }); }).pop() || ZONES[0][0];
         render(); if (tkCreation) $("new-ticket").focus();
       }}, "+ Nouveau ticket"),
       ZONES.map(function (z) {
