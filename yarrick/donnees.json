@@ -551,6 +551,83 @@
    "order": 108,
    "ref": "72.051",
    "section": "Peintures"
+  },
+  {
+   "id": "paint-72010",
+   "brand": "Vallejo Game Color",
+   "family": "Rouges",
+   "hex": "#d41c1c",
+   "hexApprox": true,
+   "name": "Bloody Red",
+   "order": 251,
+   "ref": "72.010",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72011",
+   "brand": "Vallejo Game Color",
+   "family": "Rouges",
+   "hex": "#7d1f1f",
+   "hexApprox": true,
+   "name": "Gory Red",
+   "order": 252,
+   "ref": "72.011",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-balor-brown",
+   "brand": "Citadel",
+   "family": "Bruns",
+   "hex": "#8b5910",
+   "hexApprox": true,
+   "name": "Balor Brown",
+   "order": 302.5,
+   "ref": "Citadel 22-43",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-yriel-yellow",
+   "brand": "Citadel",
+   "family": "Jaunes",
+   "hex": "#ffda00",
+   "hexApprox": true,
+   "name": "Yriel Yellow",
+   "order": 400.3,
+   "ref": "Citadel 22-01",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-averland-sunset",
+   "brand": "Citadel",
+   "family": "Jaunes",
+   "hex": "#fbb81c",
+   "hexApprox": true,
+   "name": "Averland Sunset",
+   "order": 400.6,
+   "ref": "Citadel 21-01",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72023",
+   "brand": "Vallejo Game Color",
+   "family": "Bleu",
+   "hex": "#4399b2",
+   "hexApprox": true,
+   "name": "Electric Blue",
+   "order": 602,
+   "ref": "72.023",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72022",
+   "brand": "Vallejo Game Color",
+   "family": "Bleu",
+   "hex": "#383967",
+   "hexApprox": true,
+   "name": "Ultramarine Blue",
+   "order": 603,
+   "ref": "72.022",
+   "section": "Peintures"
   }
  ],
  "advice": [
