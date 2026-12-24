@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Blightlord Terminator — fiche recette</title>
 <style>
-@font-face{font-family:Cinzel;src:url(../../polices/cinzel-latin-700-normal.woff2?v=202612242048);font-weight:700}
-@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-400-normal.woff2?v=202612242048)}
-@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-700-normal.woff2?v=202612242048);font-weight:700}
-@font-face{font-family:Barlow;src:url(../../polices/barlow-latin-700-normal.woff2?v=202612242048);font-weight:700}
+@font-face{font-family:Cinzel;src:url(../../polices/cinzel-latin-700-normal.woff2?v=202612242100);font-weight:700}
+@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-400-normal.woff2?v=202612242100)}
+@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-700-normal.woff2?v=202612242100);font-weight:700}
+@font-face{font-family:Barlow;src:url(../../polices/barlow-latin-700-normal.woff2?v=202612242100);font-weight:700}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#06090d;padding:56px 0 90px;display:flex;flex-direction:column;align-items:center;gap:18px;-webkit-text-size-adjust:100%}
 .sheet{box-shadow:0 10px 30px rgba(0,0,0,.6)}
@@ -148,7 +148,7 @@ document.body.style.setProperty("--L","url(logo-dg.png?v=20261221a)");
 const only="1";
 document.getElementById("out").outerHTML=MIXERS.filter((m,i)=>only==null||+only==i).map(m=>page1(m,R.length)).join("");
 
-document.body.insertAdjacentHTML("afterbegin",'<a id="blason" href="../../" aria-label="Retour à l’accueil"><img src="../../blason.svg?v=202612242048" alt=""></a><a id="retour" href="../index.html#recettes">‹ RETOUR</a><div id="barre"><span id="btxt"></span><button class="go" type="button">VOIR LA LISTE</button><button class="x" type="button">✕</button></div>');
+document.body.insertAdjacentHTML("afterbegin",'<a id="blason" href="../../" aria-label="Retour à l’accueil"><img src="../../blason.svg?v=202612242100" alt=""></a><a id="retour" href="../index.html#recettes">‹ RETOUR</a><div id="barre"><span id="btxt"></span><button class="go" type="button">VOIR LA LISTE</button><button class="x" type="button">✕</button></div>');
 const VUES=[["P10","face"],["P11","dos"],["P12","profil"]];
 document.body.insertAdjacentHTML("beforeend",'<div id="lb"><button class="close" type="button">FERMER ✕</button><button class="nav prev" type="button">‹</button><img class="big" alt=""><div class="cap"></div><div class="th">'+VUES.map((v,i)=>'<img data-i="'+i+'" src="../photos/blightlord-terminators/'+v[0]+'-mini.jpg?v=20261219b" alt="'+v[1]+'">').join("")+'</div><button class="nav next" type="button">›</button></div>');
 const lb=document.getElementById("lb");let vi=0;
