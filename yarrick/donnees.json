@@ -759,6 +759,105 @@
      "text": ""
     }
    ]
+  },
+  {
+   "id": "r-kr001",
+   "title": "KR-001",
+   "category": "Figurines",
+   "order": 1,
+   "intro": "Fiche KR-001 : 7 sections, de Blue Coat à Buttons & Gold.",
+   "images": [],
+   "steps": [
+    {
+     "ref": "paint-72010",
+     "text": ""
+    },
+    {
+     "ref": "paint-72011",
+     "text": ""
+    },
+    {
+     "ref": "paint-72009",
+     "text": ""
+    },
+    {
+     "ref": "paint-72045",
+     "text": ""
+    },
+    {
+     "ref": "paint-72044",
+     "text": ""
+    },
+    {
+     "ref": "paint-72003",
+     "text": ""
+    },
+    {
+     "ref": "paint-balor-brown",
+     "text": ""
+    },
+    {
+     "ref": "paint-72098",
+     "text": ""
+    },
+    {
+     "ref": "paint-72049",
+     "text": ""
+    },
+    {
+     "ref": "paint-72101",
+     "text": ""
+    },
+    {
+     "ref": "paint-averland-sunset",
+     "text": ""
+    },
+    {
+     "ref": "paint-yriel-yellow",
+     "text": ""
+    },
+    {
+     "ref": "paint-72067",
+     "text": ""
+    },
+    {
+     "ref": "paint-72023",
+     "text": ""
+    },
+    {
+     "ref": "paint-72048",
+     "text": ""
+    },
+    {
+     "ref": "paint-72095",
+     "text": ""
+    },
+    {
+     "ref": "paint-72022",
+     "text": ""
+    },
+    {
+     "ref": "paint-72047",
+     "text": ""
+    },
+    {
+     "ref": "paint-72050",
+     "text": ""
+    },
+    {
+     "ref": "paint-72155",
+     "text": ""
+    },
+    {
+     "ref": "paint-72051",
+     "text": ""
+    }
+   ],
+   "page": "recettes/KR-001.html?v=20261224a",
+   "unit": "Death Korps of Krieg",
+   "name": "KR-001",
+   "subtitle": "Krieg capote bleue · 7 sections",
+   "photo": "recettes/KR-001-photo.jpg?v=20261224b"
   }
  ]
 }
