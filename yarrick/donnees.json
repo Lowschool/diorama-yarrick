@@ -672,6 +672,17 @@
    "order": 702,
    "ref": "Diluant",
    "section": "Peintures"
+  },
+  {
+   "id": "paint-72020",
+   "brand": "Vallejo Game Color",
+   "family": "Bleu",
+   "hex": "#262a47",
+   "hexApprox": true,
+   "name": "Imperial Blue",
+   "order": 604,
+   "ref": "72.020",
+   "section": "Peintures"
   }
  ],
  "advice": [
@@ -954,6 +965,10 @@
      "text": ""
     },
     {
+     "ref": "paint-72020",
+     "text": ""
+    },
+    {
      "ref": "paint-72022",
      "text": ""
     },
@@ -982,7 +997,7 @@
      "text": ""
     }
    ],
-   "page": "recettes/KR-001.html?v=20261224e",
+   "page": "recettes/KR-001.html?v=20261226a",
    "unit": "Death Korps of Krieg",
    "name": "KR-001",
    "subtitle": "Krieg capote bleue · 8 sections",
