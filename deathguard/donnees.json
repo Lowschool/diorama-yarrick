@@ -994,7 +994,8 @@
    "thumb": "photos/blightlord-terminators/P07-mini.jpg?v=20261219b",
    "title": "Figurine 3 – face",
    "album": "Blightlord Terminators",
-   "cover": true
+   "cover": true,
+   "cadre": "64% 60%"
   },
   {
    "id": "p08",
