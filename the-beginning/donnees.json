@@ -11,7 +11,8 @@
    "thumb": "photos/P01-mini.jpg?v=20261219pro",
    "order": 1,
    "phase": "",
-   "title": "Vue de face"
+   "title": "Vue de face",
+   "cover": true
   },
   {
    "id": "p02",

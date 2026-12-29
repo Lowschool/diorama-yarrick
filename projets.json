@@ -6,7 +6,13 @@
   "dossier": "the-beginning/",
   "couverture": "the-beginning/photos/couverture.jpg?v=20261219pro",
   "statut": "Terminé",
-  "cleCoches": "the-beginning-etat-v1"
+  "cleCoches": "the-beginning-etat-v1",
+  "vitrine": {
+   "photo": "the-beginning/photos/P03.jpg?v=20261219pro",
+   "pos": "50% 40%",
+   "large": "the-beginning/photos/couverture.jpg?v=20261219pro",
+   "posLarge": "50% 50%"
+  }
  },
  {
   "id": "deathguard",
@@ -15,7 +21,12 @@
   "dossier": "deathguard/",
   "statut": "En cours",
   "cleCoches": "death-guard-etat-v1",
-  "couverture": "deathguard/photos/couverture.jpg"
+  "couverture": "deathguard/photos/couverture.jpg",
+  "vitrine": {
+   "photo": "deathguard/photos/blightlord-terminators/P01.jpg?v=20261219b",
+   "pos": "50% 30%",
+   "posLarge": "50% 30%"
+  }
  },
  {
   "id": "yarrick",
@@ -24,6 +35,11 @@
   "dossier": "yarrick/",
   "couverture": "yarrick/photos/couverture.jpg",
   "statut": "En cours",
-  "cleCoches": "diorama-yarrick-etat-v1"
+  "cleCoches": "diorama-yarrick-etat-v1",
+  "vitrine": {
+   "photo": "yarrick/photos/P24.jpg",
+   "pos": "40% 60%",
+   "posLarge": "40% 60%"
+  }
  }
 ]

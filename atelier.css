@@ -1,0 +1,131 @@
+/* Mise en page du site (29/12/2026), chargée après les styles de chaque page. */
+/* Hauteurs en % et non en vh : la tablette est zoomée à 1,1 et vh n'y a pas la même valeur selon le navigateur. */
+
+/* ---- Accueil : photos sur toute la hauteur ---- */
+html:has(>.accueil){height:100%}
+html body.accueil{height:100%;min-height:0;padding-bottom:calc(20px + env(safe-area-inset-bottom))}
+.accueil .wrap{height:100%;display:flex;flex-direction:column}
+.accueil .t8w{margin-top:14px}
+.accueil .grid{flex:1 0 380px;max-height:640px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));grid-auto-rows:minmax(0,1fr)}
+html body .proj{position:relative;min-height:0;background:#151c24!important}
+.proj picture,.proj img{position:absolute;inset:0;width:100%;height:100%}
+.proj img{object-fit:cover;object-position:var(--pos)}
+html body .proj .info{position:absolute;left:0;right:0;bottom:0;padding:90px 18px 16px;background:linear-gradient(transparent,rgba(9,14,20,.82) 45%,rgba(9,14,20,.96))!important}
+html body .proj .info h2{font-size:23px!important}
+html body .proj .info p{color:#c6d0da!important;font-size:15px!important;margin:0 0 8px;text-wrap:balance}
+.etat{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:#e2e9f0}.etat b{color:#ffd98a;font-weight:700}
+@media (orientation:portrait),(max-width:600px){
+.proj img{object-position:var(--pos-large)}
+.accueil .grid{grid-template-columns:1fr;max-height:none;flex-basis:620px}
+}
+@media (max-width:600px){
+.accueil .grid{gap:12px;flex-basis:auto;grid-auto-rows:203px}
+html body.accueil,.accueil .wrap{height:auto}
+.accueil .bandeau{margin-bottom:14px!important}
+html body .proj .info{padding:60px 16px 12px}
+html body .proj .info h2{font-size:19px!important}
+html body .proj .info p{font-size:14px!important;line-height:1.25;margin:2px 0 6px}
+}
+
+/* ---- Pages projet : titre et onglets sur une ligne ---- */
+.projet header{margin:0 -16px!important;padding:14px 16px 12px!important;display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.projet header.defile{background:#141d27!important;box-shadow:0 0 0 100vmax #141d27!important;clip-path:inset(0 -100vmax)}
+.projet .progress{display:none}
+html body.projet .top{flex:1 1 auto;padding:0 0 0 52px;min-height:52px;text-align:left;display:flex!important;flex-direction:column;justify-content:center;align-items:flex-start;gap:3px}
+.projet #blason{top:0}.projet #blason img{height:52px}
+html body.projet .top h1{font-size:25px!important;letter-spacing:.06em!important;line-height:1.1!important;margin:0!important;white-space:nowrap;text-shadow:2px 3px 0 rgba(0,0,0,.6)!important}
+html body.projet .top .bandeau{margin:0!important;padding:0;justify-content:flex-start}
+html body.projet .bandeau::before,html body.projet .bandeau::after{display:none}
+html body.projet .bandeau .sub{width:auto!important;text-align:left;font-size:12.5px!important;letter-spacing:.1em}
+html body.projet #tabs{display:flex!important;flex:0 0 auto;margin:0!important;padding:5px!important;gap:0!important}
+html body.projet #tabs button{flex:1 1 auto;min-height:44px;padding:0 13px;font-size:14px!important;letter-spacing:.04em;color:#b6c0ca!important;white-space:nowrap}
+html body.projet #tabs button[aria-selected=true]{background:linear-gradient(90deg,#f2a81d,#e0901a)!important;color:#142130!important;box-shadow:none!important}
+.projet main{padding-top:4px}
+.crumb .chip{white-space:nowrap}
+html:has(>.projet),body.projet{min-height:0!important}
+@media (min-width:601px) and (max-width:999px){html body.projet .top,html body.projet #tabs{flex-basis:100%}}
+
+/* ---- À faire : une colonne par section ---- */
+.tkbar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 0 12px}
+.tkbar .filt{margin:0;flex-wrap:nowrap;gap:4px}
+html body .btn.or{color:#142130;text-shadow:none}
+html body .tkbar .filt button{border:0;background:none;color:#c6d0da;padding:0 14px}
+html body .tkbar .filt button[aria-pressed=true]{background:#35495d;color:#fff}
+.tkcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.tkcols .tz{border:0;margin:0;background:rgba(16,22,28,.6);padding:12px}
+.tkcols .tzh{justify-content:space-between;margin:2px 2px 12px}
+html body main .tkcols .tzh h2{font-size:17px}
+.tkcols .tzh b{font-size:15px;font-weight:600;color:#a5b3c1}
+.tkcols .t{border-color:transparent;border-radius:9px;box-shadow:none}
+.tkcols .t.open{border-color:#f2a81d}
+html body .tkcols .tb{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:2px 8px;min-height:56px;padding:9px 12px;background:#2a3b4c;font-size:16px}
+html body .tkcols .open>.tb{background:#35495d}
+.tkcols .tb .tn{display:block;grid-column:1/-1;font-size:12.5px;line-height:1.1;color:#ffd98a}
+.tkcols .tb svg{width:16px;height:16px}
+.tkcols .tbody{padding:12px}
+.tkcols .acts{gap:6px}html body .tkcols .acts .btn{padding:0 12px;font-size:14px}
+@media (max-width:999px){.tkcols{grid-template-columns:1fr}}
+
+/* ---- Photos ---- */
+.phj{display:grid;grid-template-columns:minmax(0,41fr) minmax(0,54fr);gap:20px;align-items:start}
+html body .phbig{position:relative;display:block;width:100%;padding:0;border:0;background:#151c24;border-radius:14px;overflow:hidden;aspect-ratio:452/694;text-align:left;cursor:zoom-in}
+@media (min-width:1000px){html body .phbig{position:sticky;top:92px}}
+.phbig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.phcap{position:absolute;left:0;right:0;bottom:0;padding:80px 18px 16px;background:linear-gradient(transparent,rgba(9,14,20,.95) 60%);color:#c6d0da;font-size:15px;line-height:1.35}
+.phcap b{display:block;font-size:21px;line-height:1.2;font-weight:800;color:#eef2f6}
+.phr{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-flow:dense;gap:15px 7px}
+.phg{grid-column:1/-1}.phg.demi{grid-column:span 3}
+html body main .phg h2{font:800 17px/1.1 "InterM",sans-serif;color:#eef2f6;margin:0 0 8px;text-shadow:none;display:flex;gap:9px;align-items:baseline;white-space:nowrap}
+.phg h2 small{font-size:14px;font-weight:400;color:#a5b3c1}
+.phv{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px}
+.demi .phv,.seul .phv{grid-template-columns:repeat(3,minmax(0,1fr))}
+html body .phv button{display:block;width:100%;aspect-ratio:94/102;padding:0;border:0;border-radius:7px;overflow:hidden;background:#1f2832;cursor:pointer}
+.phv img{display:block;width:100%;height:100%;object-fit:cover;object-position:var(--cadre,50% 35%)}
+html body .phv button[aria-pressed=true]{outline:3px solid #f2a81d;outline-offset:1px}
+
+@media (min-width:601px) and (max-width:999px){.phj{grid-template-columns:1fr}html body .phbig{aspect-ratio:1/.8}.phbig img{object-position:50% 70%}html body .phv button{aspect-ratio:1}}
+
+/* ---- Matériaux ---- */
+html body .rpick .chip{border:0;border-radius:9px;background:#2a3b4c;color:#fff;font-weight:700}
+html body .rpick .chip[aria-pressed=true]{background:linear-gradient(90deg,#f2a81d,#e0901a);color:#142130}
+.rpl{font-size:15px;color:#d6dde4}
+.nu{display:grid;gap:8px}
+.nul{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:6px}
+.nuf,.nuf ul{display:contents}
+html body main .nuf h2{font:700 14px/1.2 "InterM",sans-serif;color:#eef2f6;margin:0;align-self:center;text-shadow:none}
+html body main .nuf+.nuf h2{padding-left:8px}
+.nuf li{list-style:none;height:60px;border-radius:6px;padding:5px 6px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);transition:opacity .2s;min-width:0}
+.nuf li b{font-size:12px;line-height:1.08;font-weight:600}.nuf li small{font-size:11px;line-height:1;white-space:nowrap}
+.choix li:not(.dans){opacity:.28}
+@media (max-width:999px){
+.nu,.nul{display:block}.nuf{display:block;margin-bottom:14px}
+html body main .nuf h2,html body main .nuf+.nuf h2{padding:0;margin:0 0 6px;font-size:16px}
+.nuf ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:6px;margin:0;padding:0}
+}
+
+/* ---- Téléphone : onglets en bas ---- */
+@media (max-width:600px){
+html body.projet .crumb strong{font-size:20px;line-height:1.2}
+.projet{padding-bottom:calc(100px + env(safe-area-inset-bottom))!important}
+.projet header{padding-top:16px!important}
+/* un filtre ou un détourage sur l'en-tête empêcherait la barre de rester en bas de l'écran */
+.projet header,.projet header.defile{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;clip-path:none;box-shadow:none!important;background:none!important}
+html body.projet .top{padding-top:0}
+html body.projet .top h1{font-size:26px!important;letter-spacing:.04em!important}
+html body.projet #tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;border:0!important;border-top:1px solid #42576c!important;border-radius:0!important;padding:8px 5px calc(12px + env(safe-area-inset-bottom))!important;background:#10161c!important}
+html body.projet #tabs button{font-size:14px!important;text-transform:none;letter-spacing:0;padding:0 4px;min-height:46px}
+#toast{bottom:calc(84px + env(safe-area-inset-bottom))}
+.tkbar .filt button{white-space:nowrap}html body .tkbar .filt button{padding:0 9px;font-size:15px}html body .tkbar .tknew{padding:0 12px;white-space:nowrap}
+.tkcols{gap:6px}.tkcols .tz{background:none;padding:0;margin-bottom:10px}html body main .tkcols .tzh h2{text-transform:none;letter-spacing:0;font-size:18px}
+html body .tkcols .tb{font-size:17px}
+.phj{display:block}
+html body .phbig{aspect-ratio:358/300;margin-bottom:14px;position:sticky;top:8px;z-index:2;box-shadow:0 0 0 8px #111a24}.phbig img{object-position:50% 75%}
+.phcap{padding:50px 14px 11px}.phcap b{font-size:18px}
+.phg,.phg.demi{margin-bottom:16px}.phr{display:block}
+.phv,.demi .phv{display:flex;overflow-x:auto;gap:7px;padding:4px;margin:0 -4px;scrollbar-width:none}
+html body .phv button{flex:none;width:98px;aspect-ratio:98/74}
+.seul .phv{display:grid;overflow:visible}html body .seul .phv button{width:100%;aspect-ratio:1}
+}
+/* pages sans barre d'onglets fixe trop serrée sur les petits téléphones */
+@media (max-width:374px){html body.projet #tabs button{font-size:13px!important;padding:0 2px}html body.projet .top h1{font-size:22px!important}}
+@media (prefers-reduced-motion:reduce){.nuf li{transition:none}}

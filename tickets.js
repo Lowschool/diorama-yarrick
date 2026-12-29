@@ -58,7 +58,7 @@ function tkSynchroniser(cleCoches, pret) {
 }
 
 /* ---- page projet ---- */
-var tkCreation = false, tkCategorie = null, tkOuvert = null, tkRenomme = null, tkFiltre = {}, tkBrouillons = {}, tkLargeurs = {};
+var tkCreation = false, tkCategorie = null, tkOuvert = null, tkRenomme = null, tkFiltre = "ouverts", tkBrouillons = {}, tkLargeurs = {};
 // ZONES_FUSION (facultatif, dans la page) : catégorie retirée -> catégorie qui affiche ses tickets.
 // Ces tickets gardent leur zone et leur numéro d'origine (TER-001), donc rien à migrer entre appareils.
 function tkFusion(zone) { return (window.ZONES_FUSION || {})[zone]; }
@@ -128,7 +128,7 @@ function tkAnnulable(msg, annuler) {
 }
 function tkCreer(zone, titre) {
   var t = {id: tkId("u"), perso: true, zone: zone, notes: "", cree: Date.now(), order: Date.now(), title: titre, n: tkNumero(zone), subs: [], done: false, pct: 0, doneAt: null};
-  DATA.tasks.push(t); tkOuvert = t.id; if (tkFiltre[zone] === "fermes") tkFiltre[zone] = "ouverts";
+  DATA.tasks.push(t); tkOuvert = t.id; if (tkFiltre === "fermes") tkFiltre = "ouverts";
   tkSauver(t);
   try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {}); } catch (e) {}
 }
@@ -185,14 +185,11 @@ function tkTicket(t) {
 function tkSection(z) {
   var items = DATA.tasks.filter(function (t) { return tkZone(t) === z; }).sort(function (a, b) {
     return (tkFini(a) && a.id !== tkOuvert) - (tkFini(b) && b.id !== tkOuvert) || tkParNumero(a, b); });
-  var filtre = tkFiltre[z] || "ouverts";
   var p = items.length ? Math.floor(items.reduce(function (s, t) { return s + tkPct(t); }, 0) / items.length) : 0;
-  var vus = items.filter(function (t) { return filtre === "tous" || t.id === tkOuvert || (filtre === "fermes") === tkFini(t); });
+  var vus = items.filter(function (t) { return tkFiltre === "tous" || t.id === tkOuvert || (tkFiltre === "fermes") === tkFini(t); });
   return h("section", {class: "tz"},
-    h("div", {class: "tzh"}, h("h2", {}, z), h("div", {class: "tzbar", role: "progressbar", "aria-label": "Avancement " + z, "aria-valuenow": p, "aria-valuemin": 0, "aria-valuemax": 100}, tkBarre("z" + z, p)), h("b", {}, p + " %")),
-    h("div", {class: "filt", role: "group", "aria-label": "Filtre"}, [["ouverts", "Ouverts"], ["fermes", "Fermés"], ["tous", "Tous"]].map(function (f) {
-      return h("button", {type: "button", "aria-pressed": String(filtre === f[0]), onclick: function () { tkFiltre[z] = f[0]; tkOuvert = null; render(); }}, f[1]); })),
-    h("div", {class: "tlist"}, vus.length ? vus.map(tkTicket) : h("p", {class: "none"}, "Aucun ticket ici.")));
+    h("div", {class: "tzh"}, h("h2", {}, z), h("b", {"aria-label": "Avancement " + p + " %"}, p + " %")),
+    h("div", {class: "tlist"}, vus.length ? vus.map(tkTicket) : h("p", {class: "none"}, tkFiltre === "fermes" ? "Aucun ticket fermé." : "Aucun ticket à faire.")));
 }
 // Panneau ouvert par « + Nouveau ticket » : on choisit la catégorie, puis on nomme le ticket.
 function tkPanneau() {
@@ -201,7 +198,7 @@ function tkPanneau() {
     h("div", {class: "filt", role: "group", "aria-label": "Catégorie"}, ZONES.map(function (z) {
       return h("button", {type: "button", "aria-pressed": String(tkCategorie === z[0]), onclick: function () { tkCategorie = z[0]; render(); $("new-ticket").focus(); }}, z[0]); })),
     tkSaisie("new-ticket", "Nom du ticket", "Créer", "", function (v) {
-      var z = tkCategorie; tkCreer(z, v); if (openZones.indexOf(z) < 0) toggleZone(z); else render();
+      var z = tkCategorie; tkCreer(z, v); render();
       toast("Ticket " + tkRef(DATA.tasks[DATA.tasks.length - 1]) + " créé dans " + z + ".");
     }));
 }
@@ -213,22 +210,17 @@ function tkResume() {
   if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function () { toast("Copié. Colle-le dans ta discussion avec Claude."); }, function () { prompt("Copie ce texte :", txt); });
   else prompt("Copie ce texte :", txt);
 }
-var openZones = (function () { try { return JSON.parse(sessionStorage.getItem("zonesOuvertes") || "[]") || []; } catch (e) { return []; } })();
-function toggleZone(n) { var i = openZones.indexOf(n); if (i < 0) openZones.push(n); else openZones.splice(i, 1); try { sessionStorage.setItem("zonesOuvertes", JSON.stringify(openZones)); } catch (e) {} render(); }
 function viewTasks() {
-  var ouvertes = ZONES.filter(function (z) { return openZones.indexOf(z[0]) >= 0; });
   return [
-    h("div", {class: "zbar", role: "group", "aria-label": "Sections"},
-      h("button", {type: "button", class: "zbtn znew" + (tkCreation ? " on" : ""), "aria-expanded": String(tkCreation), onclick: function () {
-        tkCreation = !tkCreation; if (tkCreation && !tkCategorie) tkCategorie = openZones.filter(function (n) { return ZONES.some(function (z) { return z[0] === n; }); }).pop() || ZONES[0][0];
+    h("div", {class: "tkbar"},
+      h("button", {type: "button", class: "btn or tknew", "aria-expanded": String(tkCreation), onclick: function () {
+        tkCreation = !tkCreation; if (tkCreation && !tkCategorie) tkCategorie = ZONES[0][0];
         render(); if (tkCreation) $("new-ticket").focus();
       }}, "+ Nouveau ticket"),
-      ZONES.map(function (z) {
-      var on = openZones.indexOf(z[0]) >= 0;
-      return h("button", {type: "button", class: "zbtn" + (on ? " on" : ""), "aria-pressed": String(on), onclick: function () { toggleZone(z[0]); }}, z[0]);
-    })),
+      h("div", {class: "filt", role: "group", "aria-label": "Tickets affichés"}, [["ouverts", "Ouverts"], ["fermes", "Fermés"], ["tous", "Tous"]].map(function (f) {
+        return h("button", {type: "button", "aria-pressed": String(tkFiltre === f[0]), onclick: function () { tkFiltre = f[0]; tkOuvert = null; render(); }}, f[1]); }))),
     tkCreation ? tkPanneau() : null,
-    ouvertes.length ? ouvertes.map(function (z) { return tkSection(z[0]); }) : tkCreation ? null : h("div", {class: "zhint"}, "Touche une section pour afficher ses tickets."),
+    h("div", {class: "tkcols"}, ZONES.map(function (z) { return tkSection(z[0]); })),
     h("div", {class: "tools"}, h("button", {type: "button", onclick: tkResume}, "Copier l'état des tickets"), h("span", {id: "tketat"}, tkTexteEtat()))
   ];
 }
