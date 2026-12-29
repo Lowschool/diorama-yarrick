@@ -20,7 +20,7 @@ function viewPhotos() {
   function montrer(p) {
     if (vues[choisie.id]) vues[choisie.id].setAttribute("aria-pressed", "false");
     choisie = p; phChoix = p.id; vues[p.id].setAttribute("aria-pressed", "true");
-    img.src = p.full; img.alt = p.title || p.code; titre.textContent = p.title || p.code;
+    img.src = p.full; img.style.objectPosition = p.cadre || ""; img.alt = p.title || p.code; titre.textContent = p.title || p.code;
     info.textContent = [p.code, p.date ? fmtDate(p.date) : ""].filter(Boolean).join(", ") + (p.desc ? ". " + p.desc : "");
   }
   var groupes = etapes.map(function (e) {

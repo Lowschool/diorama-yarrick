@@ -85,6 +85,15 @@ html body .phv button[aria-pressed=true]{outline:3px solid #f2a81d;outline-offse
 
 @media (min-width:601px) and (max-width:999px){.phj{grid-template-columns:1fr}html body .phbig{aspect-ratio:1/.8}.phbig img{object-position:50% 70%}html body .phv button{aspect-ratio:1}}
 
+/* Dossiers : même grande photo que dans le dossier ouvert */
+.albums{grid-template-columns:repeat(auto-fill,calc(43.2% - 11px));gap:20px}
+html body .albums .shot.album{padding:0;aspect-ratio:452/694}
+.albums .shot img{object-position:50% 60%}
+.albums .aname{padding:80px 18px 16px;background:linear-gradient(transparent,rgba(9,14,20,.95) 60%)}
+html body .albums .aname strong{font-size:21px;font-weight:800;color:#eef2f6}.albums .aname small{font-size:15px;color:#c6d0da;opacity:1}
+@media (max-width:999px){.albums{grid-template-columns:1fr}html body .albums .shot.album{aspect-ratio:1/.8}}
+@media (max-width:600px){html body .albums .shot.album{aspect-ratio:358/300}html body .albums .aname strong{font-size:18px}}
+
 /* ---- Matériaux ---- */
 html body .rpick .chip{border:0;border-radius:9px;background:#2a3b4c;color:#fff;font-weight:700}
 html body .rpick .chip[aria-pressed=true]{background:linear-gradient(90deg,#f2a81d,#e0901a);color:#142130}
