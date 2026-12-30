@@ -1617,66 +1617,6 @@
    "thumb": "photos/oeil-du-kraken/P32-mini.jpg?v=202612300100",
    "title": "Fiche 3C complète",
    "album": "Œil du kraken"
-  },
-  {
-   "id": "p33",
-   "code": "P33",
-   "date": "2026-12-30",
-   "desc": "La lumière vient aussi du dessus : les éclaircis du haut sont plus larges et plus colorés.",
-   "full": "photos/oeil-du-kraken/P33.jpg?v=202612301015",
-   "order": 33,
-   "phase": "Mortarion zénithale",
-   "thumb": "photos/oeil-du-kraken/P33-mini.jpg?v=202612301015",
-   "title": "Mortarion zénithale – vue entière",
-   "album": "Œil du kraken"
-  },
-  {
-   "id": "p34",
-   "code": "P34",
-   "date": "2026-12-30",
-   "desc": "",
-   "full": "photos/oeil-du-kraken/P34.jpg?v=202612301015",
-   "order": 34,
-   "phase": "Mortarion zénithale",
-   "thumb": "photos/oeil-du-kraken/P34-mini.jpg?v=202612301015",
-   "title": "Mortarion zénithale – tête et épaulières",
-   "album": "Œil du kraken"
-  },
-  {
-   "id": "p35",
-   "code": "P35",
-   "date": "2026-12-30",
-   "desc": "",
-   "full": "photos/oeil-du-kraken/P35.jpg?v=202612301015",
-   "order": 35,
-   "phase": "Mortarion zénithale",
-   "thumb": "photos/oeil-du-kraken/P35-mini.jpg?v=202612301015",
-   "title": "Mortarion zénithale – aile droite",
-   "album": "Œil du kraken"
-  },
-  {
-   "id": "p36",
-   "code": "P36",
-   "date": "2026-12-30",
-   "desc": "",
-   "full": "photos/oeil-du-kraken/P36.jpg?v=202612301015",
-   "order": 36,
-   "phase": "Mortarion zénithale",
-   "thumb": "photos/oeil-du-kraken/P36-mini.jpg?v=202612301015",
-   "title": "Mortarion zénithale – pans du manteau et socle",
-   "album": "Œil du kraken"
-  },
-  {
-   "id": "p37",
-   "code": "P37",
-   "date": "2026-12-30",
-   "desc": "Fiche d’origine : couleurs, mélanges et placement de la lumière, version zénithale.",
-   "full": "photos/oeil-du-kraken/P37.jpg?v=202612301015",
-   "order": 37,
-   "phase": "Fiche",
-   "thumb": "photos/oeil-du-kraken/P37-mini.jpg?v=202612301015",
-   "title": "Fiche 3C zénithale",
-   "album": "Œil du kraken"
   }
  ],
  "advice": [
