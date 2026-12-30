@@ -1617,6 +1617,30 @@
    "thumb": "photos/oeil-du-kraken/P32-mini.jpg?v=202612300100",
    "title": "Fiche 3C complète",
    "album": "Œil du kraken"
+  },
+  {
+   "id": "p33",
+   "code": "P33",
+   "date": "2026-12-30",
+   "desc": "Fiche « comment peindre » : page 1 sur 2.",
+   "full": "photos/oeil-du-kraken/P33.jpg?v=202612301125",
+   "order": 33,
+   "phase": "Space Marine",
+   "thumb": "photos/oeil-du-kraken/P33-mini.jpg?v=202612301125",
+   "title": "Fiche Space Marine – page 1",
+   "album": "Œil du kraken"
+  },
+  {
+   "id": "p34",
+   "code": "P34",
+   "date": "2026-12-30",
+   "desc": "Fiche « comment peindre » : page 2 sur 2.",
+   "full": "photos/oeil-du-kraken/P34.jpg?v=202612301125",
+   "order": 34,
+   "phase": "Space Marine",
+   "thumb": "photos/oeil-du-kraken/P34-mini.jpg?v=202612301125",
+   "title": "Fiche Space Marine – page 2",
+   "album": "Œil du kraken"
   }
  ],
  "advice": [

@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mortarion — fiche recette</title>
 <style>
-@font-face{font-family:Cinzel;src:url(../../polices/cinzel-latin-700-normal.woff2?v=202612301115);font-weight:700}
-@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-400-normal.woff2?v=202612301115)}
-@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-700-normal.woff2?v=202612301115);font-weight:700}
-@font-face{font-family:Barlow;src:url(../../polices/barlow-latin-700-normal.woff2?v=202612301115);font-weight:700}
+@font-face{font-family:Cinzel;src:url(../../polices/cinzel-latin-700-normal.woff2?v=202612301125);font-weight:700}
+@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-400-normal.woff2?v=202612301125)}
+@font-face{font-family:"JetBrains Mono";src:url(../../polices/jetbrains-mono-latin-700-normal.woff2?v=202612301125);font-weight:700}
+@font-face{font-family:Barlow;src:url(../../polices/barlow-latin-700-normal.woff2?v=202612301125);font-weight:700}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#06090d;padding:56px 0 90px;display:flex;flex-direction:column;align-items:center;gap:18px;-webkit-text-size-adjust:100%}
 .sheet{box-shadow:0 10px 30px rgba(0,0,0,.6)}
@@ -56,7 +56,7 @@ body{padding:58px 0 90px;gap:12px}
 .or{color:#f2a81d}.dim{color:#a5b3c1}
 .cur{display:inline-block;width:.62em;height:1.05em;background:#e2e9f0;vertical-align:-.18em;margin-left:3px;animation:blink 1.06s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-.photo{background:url(DG-006-photo.jpg?v=202612301115) center/cover}
+.photo{background:url(DG-006-photo.jpg?v=202612301125) center/cover}
 .step{display:flex;align-items:center;gap:8px;min-height:28px;font-size:12px}
 .tech{width:112px;flex:none;white-space:pre;color:#bcc6d0}
 .note{color:#a5b3c1;opacity:.85;margin-left:auto;font-size:10.5px;white-space:nowrap}
@@ -136,11 +136,11 @@ document.body.style.setProperty("--L","url(logo-dg.png?v=20261221a)");
 const only="1";
 document.getElementById("out").outerHTML=MIXERS.filter((m,i)=>only==null||+only==i).map(m=>page1(m,R.length)).join("");
 
-document.body.insertAdjacentHTML("afterbegin",'<a id="blason" href="../../" aria-label="Retour à l’accueil"><img src="../../blason.svg?v=202612301115" alt=""></a><a id="retour" href="../index.html#recettes">‹ RETOUR</a><div id="barre"><span id="btxt"></span><button class="go" type="button">VOIR LA LISTE</button><button class="x" type="button">✕</button></div>');
+document.body.insertAdjacentHTML("afterbegin",'<a id="blason" href="../../" aria-label="Retour à l’accueil"><img src="../../blason.svg?v=202612301125" alt=""></a><a id="retour" href="../index.html#recettes">‹ RETOUR</a><div id="barre"><span id="btxt"></span><button class="go" type="button">VOIR LA LISTE</button><button class="x" type="button">✕</button></div>');
 const VUES=[["P27", "vue entière"], ["P28", "tête et épaulières"], ["P29", "aile droite"], ["P30", "pans et socle"]];
-document.body.insertAdjacentHTML("beforeend",'<div id="lb"><button class="close" type="button">FERMER ✕</button><button class="nav prev" type="button">‹</button><img class="big" alt=""><div class="cap"></div><div class="th">'+VUES.map((v,i)=>'<img data-i="'+i+'" src="../photos/oeil-du-kraken/'+v[0]+'-mini.jpg?v=202612301115" alt="'+v[1]+'">').join("")+'</div><button class="nav next" type="button">›</button></div>');
+document.body.insertAdjacentHTML("beforeend",'<div id="lb"><button class="close" type="button">FERMER ✕</button><button class="nav prev" type="button">‹</button><img class="big" alt=""><div class="cap"></div><div class="th">'+VUES.map((v,i)=>'<img data-i="'+i+'" src="../photos/oeil-du-kraken/'+v[0]+'-mini.jpg?v=202612301125" alt="'+v[1]+'">').join("")+'</div><button class="nav next" type="button">›</button></div>');
 const lb=document.getElementById("lb");let vi=0;
-function vue(i){vi=(i+VUES.length)%VUES.length;const v=VUES[vi];lb.querySelector(".big").src="../photos/oeil-du-kraken/"+v[0]+".jpg?v=202612301115";lb.querySelector(".cap").textContent=v[0]+" · "+v[1].toUpperCase()+" · "+(vi+1)+"/"+VUES.length;lb.querySelectorAll(".th img").forEach((t,k)=>t.classList.toggle("on",k===vi))}
+function vue(i){vi=(i+VUES.length)%VUES.length;const v=VUES[vi];lb.querySelector(".big").src="../photos/oeil-du-kraken/"+v[0]+".jpg?v=202612301125";lb.querySelector(".cap").textContent=v[0]+" · "+v[1].toUpperCase()+" · "+(vi+1)+"/"+VUES.length;lb.querySelectorAll(".th img").forEach((t,k)=>t.classList.toggle("on",k===vi))}
 document.getElementById("photo").addEventListener("click",()=>{vue(0);lb.classList.add("on")});
 lb.querySelector(".close").addEventListener("click",()=>lb.classList.remove("on"));
 lb.querySelector(".prev").addEventListener("click",()=>vue(vi-1));lb.querySelector(".next").addEventListener("click",()=>vue(vi+1));
@@ -166,4 +166,4 @@ document.querySelector("#barre .go").addEventListener("click",()=>{document.getE
 document.querySelector("#barre .x").addEventListener("click",()=>sel(null));
 function fit(){const w=document.documentElement.clientWidth;const z=w<=600?1:Math.min(1.25,(w-16)/794);document.querySelectorAll(".sheet").forEach(s=>s.style.zoom=z)}
 fit();addEventListener("resize",fit);
-</script><script src="../../etabli.js?v=202612301115"></script></body></html>
+</script><script src="../../etabli.js?v=202612301125"></script></body></html>
