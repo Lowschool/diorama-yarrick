@@ -4,7 +4,7 @@
    "id": "t01",
    "category": "Peinture figurines",
    "doneAt": null,
-   "notes": "",
+   "notes": "Palette Œil du kraken : fiche DG-006. Le détail est dans les tickets « Mortarion : … ».",
    "order": 1,
    "origin": "Demande de Skw (19/12)",
    "status": "todo",
@@ -48,12 +48,298 @@
    "id": "t05",
    "category": "Peinture figurines",
    "doneAt": null,
-   "notes": "",
+   "notes": "Palette Œil du kraken : fiche DG-007. Le détail est dans le ticket « Plague Marines : couleurs zone par zone ».",
    "order": 5,
    "origin": "Demande de Skw (19/12)",
    "status": "todo",
    "title": "Peindre les Plague Marines",
    "zone": "Figurines"
+  },
+  {
+   "id": "t06",
+   "category": "Œil du kraken",
+   "doneAt": null,
+   "notes": "Œil du kraken. Liste et références dans l’onglet Matériaux.",
+   "order": 6,
+   "origin": "Fiche 3C de Skw (30/12)",
+   "status": "todo",
+   "title": "Préparer les 8 peintures Vallejo",
+   "zone": "Général",
+   "subs": [
+    {
+     "id": "s-t06-1",
+     "title": "72.001 Dead White",
+     "done": false
+    },
+    {
+     "id": "s-t06-2",
+     "title": "72.003 Pale Flesh",
+     "done": false
+    },
+    {
+     "id": "s-t06-3",
+     "title": "72.005 Moon Yellow",
+     "done": false
+    },
+    {
+     "id": "s-t06-4",
+     "title": "72.013 Squid Pink",
+     "done": false
+    },
+    {
+     "id": "s-t06-5",
+     "title": "72.016 Royal Purple",
+     "done": false
+    },
+    {
+     "id": "s-t06-6",
+     "title": "72.019 Night Blue",
+     "done": false
+    },
+    {
+     "id": "s-t06-7",
+     "title": "72.023 Electric Blue",
+     "done": false
+    },
+    {
+     "id": "s-t06-8",
+     "title": "72.076 Alien Purple",
+     "done": false
+    }
+   ]
+  },
+  {
+   "id": "t07",
+   "category": "Œil du kraken",
+   "doneAt": null,
+   "notes": "Œil du kraken. Les proportions de la fiche sont estimées : essai à faire avant de peindre les figurines.",
+   "order": 7,
+   "origin": "Fiche 3C de Skw (30/12)",
+   "status": "todo",
+   "title": "Tester les 7 mélanges",
+   "zone": "Général",
+   "subs": [
+    {
+     "id": "s-t07-1",
+     "title": "Ton 4 : 72.076 Alien Purple + 72.013 Squid Pink, 1:1",
+     "done": false
+    },
+    {
+     "id": "s-t07-2",
+     "title": "Ton 6 : 72.013 Squid Pink + 72.005 Moon Yellow, 1:1",
+     "done": false
+    },
+    {
+     "id": "s-t07-3",
+     "title": "Ton 7 : 72.013 Squid Pink + 72.005 Moon Yellow, 1:8",
+     "done": false
+    },
+    {
+     "id": "s-t07-4",
+     "title": "Ton 10 : 72.005 Moon Yellow + 72.001 Dead White, 1:4",
+     "done": false
+    },
+    {
+     "id": "s-t07-5",
+     "title": "Ton L2 : 72.023 Electric Blue + 72.001 Dead White, 1:1",
+     "done": false
+    },
+    {
+     "id": "s-t07-6",
+     "title": "Ton L3 : 72.023 Electric Blue + 72.001 Dead White, 1:4",
+     "done": false
+    },
+    {
+     "id": "s-t07-7",
+     "title": "Ton L4 : 72.023 Electric Blue + 72.001 Dead White, 1:14",
+     "done": false
+    }
+   ]
+  },
+  {
+   "id": "t08",
+   "category": "Œil du kraken",
+   "doneAt": null,
+   "notes": "Œil du kraken. Fiche DG-006, onglet SCS.",
+   "order": 8,
+   "origin": "Fiche 3C de Skw (30/12)",
+   "status": "todo",
+   "title": "Mortarion : couleurs de base",
+   "zone": "Figurines",
+   "subs": [
+    {
+     "id": "s-t08-1",
+     "title": "Creux et contours : ton 1",
+     "done": false
+    },
+    {
+     "id": "s-t08-2",
+     "title": "Aile droite : tons 6, 7 et 9",
+     "done": false
+    },
+    {
+     "id": "s-t08-3",
+     "title": "Pans du manteau, en descendant : tons 5 et 8",
+     "done": false
+    }
+   ]
+  },
+  {
+   "id": "t09",
+   "category": "Œil du kraken",
+   "doneAt": null,
+   "notes": "Œil du kraken. Fiche DG-006, onglet SCS. Lumière en haut à gauche.",
+   "order": 9,
+   "origin": "Fiche 3C de Skw (30/12)",
+   "status": "todo",
+   "title": "Mortarion : lumière cyan",
+   "zone": "Figurines",
+   "subs": [
+    {
+     "id": "s-t09-1",
+     "title": "Haut de l’aile gauche : L1 et L2",
+     "done": false
+    },
+    {
+     "id": "s-t09-2",
+     "title": "Bord de l’aile gauche : L3 et L4",
+     "done": false
+    },
+    {
+     "id": "s-t09-3",
+     "title": "Cornes, casque et épaulière gauche : L1 à L4",
+     "done": false
+    },
+    {
+     "id": "s-t09-4",
+     "title": "Épaulière droite : les mêmes tons, en moins",
+     "done": false
+    },
+    {
+     "id": "s-t09-5",
+     "title": "Côté gauche des pans : L1 et L2",
+     "done": false
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "category": "Œil du kraken",
+   "doneAt": null,
+   "notes": "Œil du kraken. Fiche DG-007, onglet SCS.",
+   "order": 10,
+   "origin": "Fiche 3C de Skw (30/12)",
+   "status": "todo",
+   "title": "Plague Marines : couleurs zone par zone",
+   "zone": "Figurines",
+   "subs": [
+    {
+     "id": "s-t10-1",
+     "title": "Creux et contours : ton 1",
+     "done": false
+    },
+    {
+     "id": "s-t10-2",
+     "title": "Armure : tons 2 et 3",
+     "done": false
+    },
+    {
+     "id": "s-t10-3",
+     "title": "Arêtes d’armure : ton 8",
+     "done": false
+    },
+    {
+     "id": "s-t10-4",
+     "title": "Bordures : tons 5 et 8",
+     "done": false
+    },
+    {
+     "id": "s-t10-5",
+     "title": "Tissu : tons 5 et 8",
+     "done": false
+    },
+    {
+     "id": "s-t10-6",
+     "title": "Chair, entrailles : tons 4 et 8",
+     "done": false
+    },
+    {
+     "id": "s-t10-7",
+     "title": "Corne : ton 8",
+     "done": false
+    },
+    {
+     "id": "s-t10-8",
+     "title": "Grille, embout : ton 5",
+     "done": false
+    },
+    {
+     "id": "s-t10-9",
+     "title": "Arme : tons 1, 2 et 3",
+     "done": false
+    },
+    {
+     "id": "s-t10-10",
+     "title": "Yeux et voyants : ton 9",
+     "done": false
+    },
+    {
+     "id": "s-t10-11",
+     "title": "Pustules : ton 10",
+     "done": false
+    },
+    {
+     "id": "s-t10-12",
+     "title": "Lumière : L1 à L4",
+     "done": false
+    }
+   ]
+  },
+  {
+   "id": "t11",
+   "category": "Œil du kraken",
+   "doneAt": null,
+   "notes": "Œil du kraken. Fiche DG-006, onglet SCS.",
+   "order": 11,
+   "origin": "Fiche 3C de Skw (30/12)",
+   "status": "todo",
+   "title": "Socle de Mortarion",
+   "zone": "Socles",
+   "subs": [
+    {
+     "id": "s-t11-1",
+     "title": "Socle : tons 2, 3 et 5",
+     "done": false
+    },
+    {
+     "id": "s-t11-2",
+     "title": "Fissures : ton 8",
+     "done": false
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "category": "Œil du kraken",
+   "doneAt": null,
+   "notes": "Œil du kraken. Fiche DG-007, onglet SCS.",
+   "order": 12,
+   "origin": "Fiche 3C de Skw (30/12)",
+   "status": "todo",
+   "title": "Socles des Plague Marines",
+   "zone": "Socles",
+   "subs": [
+    {
+     "id": "s-t12-1",
+     "title": "Socle : ton 2",
+     "done": false
+    },
+    {
+     "id": "s-t12-2",
+     "title": "Fissures : ton 5",
+     "done": false
+    }
+   ]
   }
  ],
  "recipes": [
@@ -908,6 +1194,100 @@
    "name": "DG-005",
    "subtitle": "Blightlord Terminator · 8 sections",
    "photo": "recettes/DG-005-photo.jpg?v=20261221b"
+  },
+  {
+   "id": "r-dg006",
+   "title": "DG-006",
+   "category": "Figurines",
+   "order": 6,
+   "intro": "Mortarion, palette Œil du kraken, lumière cyan.",
+   "images": [],
+   "steps": [
+    {
+     "ref": "paint-72003",
+     "text": ""
+    },
+    {
+     "ref": "paint-72005",
+     "text": ""
+    },
+    {
+     "ref": "paint-72023",
+     "text": ""
+    },
+    {
+     "ref": "paint-72019",
+     "text": ""
+    },
+    {
+     "ref": "paint-72016",
+     "text": ""
+    },
+    {
+     "ref": "paint-72076",
+     "text": ""
+    },
+    {
+     "ref": "paint-72013",
+     "text": ""
+    },
+    {
+     "ref": "paint-72001",
+     "text": ""
+    }
+   ],
+   "page": "recettes/DG-006.html?v=202612300100",
+   "unit": "Œil du kraken",
+   "name": "DG-006",
+   "subtitle": "Mortarion · 7 sections",
+   "photo": "recettes/DG-006-photo.jpg?v=202612300100"
+  },
+  {
+   "id": "r-dg007",
+   "title": "DG-007",
+   "category": "Figurines",
+   "order": 7,
+   "intro": "Plague Marine, palette Œil du kraken, zone par zone.",
+   "images": [],
+   "steps": [
+    {
+     "ref": "paint-72003",
+     "text": ""
+    },
+    {
+     "ref": "paint-72005",
+     "text": ""
+    },
+    {
+     "ref": "paint-72023",
+     "text": ""
+    },
+    {
+     "ref": "paint-72019",
+     "text": ""
+    },
+    {
+     "ref": "paint-72016",
+     "text": ""
+    },
+    {
+     "ref": "paint-72076",
+     "text": ""
+    },
+    {
+     "ref": "paint-72013",
+     "text": ""
+    },
+    {
+     "ref": "paint-72001",
+     "text": ""
+    }
+   ],
+   "page": "recettes/DG-007.html?v=202612300100",
+   "unit": "Œil du kraken",
+   "name": "DG-007",
+   "subtitle": "Plague Marine · 13 sections",
+   "photo": "recettes/DG-007-photo.jpg?v=202612300100"
   }
  ],
  "photos": [
@@ -1164,9 +1544,115 @@
    "thumb": "photos/blightlord-terminators/P26-mini.jpg?v=20261219b",
    "title": "Figurine 5 – post Instagram",
    "album": "Blightlord Terminators"
+  },
+  {
+   "id": "p27",
+   "code": "P27",
+   "date": "2026-12-30",
+   "desc": "Palette Œil du kraken, lumière cyan en haut à gauche.",
+   "full": "photos/oeil-du-kraken/P27.jpg?v=202612300100",
+   "order": 27,
+   "phase": "Mortarion",
+   "thumb": "photos/oeil-du-kraken/P27-mini.jpg?v=202612300100",
+   "title": "Mortarion – vue entière",
+   "album": "Œil du kraken",
+   "cover": true
+  },
+  {
+   "id": "p28",
+   "code": "P28",
+   "date": "2026-12-30",
+   "desc": "",
+   "full": "photos/oeil-du-kraken/P28.jpg?v=202612300100",
+   "order": 28,
+   "phase": "Mortarion",
+   "thumb": "photos/oeil-du-kraken/P28-mini.jpg?v=202612300100",
+   "title": "Mortarion – tête et épaulières",
+   "album": "Œil du kraken"
+  },
+  {
+   "id": "p29",
+   "code": "P29",
+   "date": "2026-12-30",
+   "desc": "",
+   "full": "photos/oeil-du-kraken/P29.jpg?v=202612300100",
+   "order": 29,
+   "phase": "Mortarion",
+   "thumb": "photos/oeil-du-kraken/P29-mini.jpg?v=202612300100",
+   "title": "Mortarion – aile droite",
+   "album": "Œil du kraken"
+  },
+  {
+   "id": "p30",
+   "code": "P30",
+   "date": "2026-12-30",
+   "desc": "",
+   "full": "photos/oeil-du-kraken/P30.jpg?v=202612300100",
+   "order": 30,
+   "phase": "Mortarion",
+   "thumb": "photos/oeil-du-kraken/P30-mini.jpg?v=202612300100",
+   "title": "Mortarion – pans du manteau et socle",
+   "album": "Œil du kraken"
+  },
+  {
+   "id": "p31",
+   "code": "P31",
+   "date": "2026-12-30",
+   "desc": "Une couleur par zone, voir la fiche DG-007.",
+   "full": "photos/oeil-du-kraken/P31.jpg?v=202612300100",
+   "order": 31,
+   "phase": "Plague Marine",
+   "thumb": "photos/oeil-du-kraken/P31-mini.jpg?v=202612300100",
+   "title": "Plague Marine – schéma des couleurs",
+   "album": "Œil du kraken"
+  },
+  {
+   "id": "p32",
+   "code": "P32",
+   "date": "2026-12-30",
+   "desc": "Fiche d’origine : couleurs, mélanges et placement de la lumière.",
+   "full": "photos/oeil-du-kraken/P32.jpg?v=202612300100",
+   "order": 32,
+   "phase": "Fiche",
+   "thumb": "photos/oeil-du-kraken/P32-mini.jpg?v=202612300100",
+   "title": "Fiche 3C complète",
+   "album": "Œil du kraken"
   }
  ],
- "advice": [],
+ "advice": [
+  {
+   "id": "k01",
+   "title": "Le projet",
+   "body": "Mortarion et ses Plague Marines, même palette, lumière en haut à gauche.\nFiches : DG-006 (Mortarion) et DG-007 (Plague Marine), onglet SCS.\nPeintures : Vallejo Game Color, gamme 72.XXX. Creux et contours en ton 1.\nLes mélanges sont estimés, à tester.",
+   "category": "Œil du kraken",
+   "date": "2026-12-30",
+   "order": 1
+  },
+  {
+   "id": "k02",
+   "title": "Les 10 couleurs de base",
+   "body": "Ton 1 : 72.019 Night Blue\nTon 2 : 72.016 Royal Purple\nTon 3 : 72.076 Alien Purple\nTon 4 : 72.076 Alien Purple + 72.013 Squid Pink, 1:1\nTon 5 : 72.013 Squid Pink\nTon 6 : 72.013 Squid Pink + 72.005 Moon Yellow, 1:1\nTon 7 : 72.013 Squid Pink + 72.005 Moon Yellow, 1:8\nTon 8 : 72.003 Pale Flesh\nTon 9 : 72.005 Moon Yellow\nTon 10 : 72.005 Moon Yellow + 72.001 Dead White, 1:4",
+   "category": "Œil du kraken",
+   "date": "2026-12-30",
+   "order": 2
+  },
+  {
+   "id": "k03",
+   "title": "Les 4 tons de lumière",
+   "body": "Ton L1 : 72.023 Electric Blue\nTon L2 : 72.023 Electric Blue + 72.001 Dead White, 1:1\nTon L3 : 72.023 Electric Blue + 72.001 Dead White, 1:4\nTon L4 : 72.023 Electric Blue + 72.001 Dead White, 1:14",
+   "category": "Œil du kraken",
+   "date": "2026-12-30",
+   "order": 3
+  },
+  {
+   "id": "k04",
+   "title": "Où poser la lumière sur Mortarion",
+   "body": "Ailes : L1 et L2 sur le haut de l’aile gauche, L3 et L4 sur son bord. L’aile droite reste en 6, 7 et 9.\nTête et épaules : L1 à L4 sur les cornes, le casque et l’épaulière gauche. L’épaulière droite en reçoit moins.\nBas du corps : L1 et L2 sur le côté gauche des pans, puis 5 et 8 en descendant.\nSocle : il reste en 2, 3 et 5, avec 8 sur les fissures.",
+   "category": "Œil du kraken",
+   "date": "2026-12-30",
+   "order": 4
+  }
+ ],
  "materials": [
   {
    "id": "paint-khorne-red",
@@ -1639,6 +2125,94 @@
    "name": "Reikland Fleshshade",
    "order": 1241,
    "ref": "Shade",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72003",
+   "brand": "Vallejo Game Color",
+   "family": "Chairs & os",
+   "hex": "#f6d3bd",
+   "hexApprox": true,
+   "name": "Pale Flesh",
+   "order": 621,
+   "ref": "72.003",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72005",
+   "brand": "Vallejo Game Color",
+   "family": "Jaunes",
+   "hex": "#fae662",
+   "hexApprox": true,
+   "name": "Moon Yellow",
+   "order": 409,
+   "ref": "72.005",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72023",
+   "brand": "Vallejo Game Color",
+   "family": "Bleus",
+   "hex": "#3ba4c8",
+   "hexApprox": true,
+   "name": "Electric Blue",
+   "order": 829,
+   "ref": "72.023",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72019",
+   "brand": "Vallejo Game Color",
+   "family": "Bleus",
+   "hex": "#1b2444",
+   "hexApprox": true,
+   "name": "Night Blue",
+   "order": 828,
+   "ref": "72.019",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72016",
+   "brand": "Vallejo Game Color",
+   "family": "Violets",
+   "hex": "#3b2c66",
+   "hexApprox": true,
+   "name": "Royal Purple",
+   "order": 929,
+   "ref": "72.016",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72076",
+   "brand": "Vallejo Game Color",
+   "family": "Violets",
+   "hex": "#6b4da3",
+   "hexApprox": true,
+   "name": "Alien Purple",
+   "order": 930,
+   "ref": "72.076",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72013",
+   "brand": "Vallejo Game Color",
+   "family": "Roses",
+   "hex": "#dd7fb4",
+   "hexApprox": true,
+   "name": "Squid Pink",
+   "order": 206,
+   "ref": "72.013",
+   "section": "Peintures"
+  },
+  {
+   "id": "paint-72001",
+   "brand": "Vallejo Game Color",
+   "family": "Neutres",
+   "hex": "#f3f1ea",
+   "hexApprox": true,
+   "name": "Dead White",
+   "order": 1031,
+   "ref": "72.001",
    "section": "Peintures"
   }
  ]

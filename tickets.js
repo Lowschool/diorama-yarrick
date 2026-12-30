@@ -16,8 +16,10 @@ function tkCharger(cle, taches) {
     var f = fiches[t.id], a = anciennes[t.id] || t;
     if (f && f.deleted) return;
     if (!f) f = {done: a.status === "done", doneAt: a.doneAt, pct: a.status === "doing" ? Number(a.pct) || 0 : 0};
+    // Sous-tâches prévues dans donnees.json, tant que Skw n'a pas touché au ticket (at = 0).
+    var subs = f.subs && f.subs.length || Number(f.at) ? f.subs : JSON.parse(JSON.stringify(t.subs || []));
     liste.push({id: t.id, zone: t.zone, notes: t.notes || "", order: Number(t.order) || 0, title: f.title || t.title || "Sans titre", titreModifie: !!f.title,
-      n: f.n || 0, subs: f.subs || [], done: !!f.done, pct: f.pct || 0, doneAt: f.doneAt || null});
+      n: f.n || 0, subs: subs || [], done: !!f.done, pct: f.pct || 0, doneAt: f.doneAt || null});
   });
   Object.keys(fiches).forEach(function (id) {
     var f = fiches[id]; if (!f.perso || f.deleted) return;
